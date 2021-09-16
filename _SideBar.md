@@ -1,6 +1,5 @@
 ﻿# Documentation
-
-- [Home](Home.md)
+- [Home](Home)
 
 ## Functions
 - [Convert-EtwTraceToTxt](Convert-EtwTraceToTxt)
