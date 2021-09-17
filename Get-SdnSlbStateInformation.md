@@ -17,17 +17,17 @@ Get-SdnSlbStateInformation [-NcUri] <Uri> [[-Credential] <PSCredential>] [[-Exec
 
 ### EXAMPLE 1
 ```
-Get-SdnSlbStateInformation
+Get-SdnSlbStateInformation -NcUri "https://nc.contoso.com"
 ```
 
 ### EXAMPLE 2
 ```
-Get-SdnSlbStateInformation -Credential (Get-Credential)
+Get-SdnSlbStateInformation -NcUri "https://nc.contoso.com" -Credential (Get-Credential)
 ```
 
 ### EXAMPLE 3
 ```
-Get-SdnSlbStateInformation -ExecutionTimeout 1200
+Get-SdnSlbStateInformation -NcUri "https://nc.contoso.com" -ExecutionTimeout 1200
 ```
 
 ## PARAMETERS

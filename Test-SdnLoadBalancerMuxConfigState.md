@@ -14,12 +14,15 @@ Test-SdnLoadBalancerMuxConfigState [[-NcUri] <Uri>] [[-NcRestCredential] <PSCred
 
 ## EXAMPLES
 
-### Example 1
-```powershell
-PS C:\> {{ Add example code here }}
+### EXAMPLE 1
+```
+Test-SdnLoadBalancerMuxConfigState
 ```
 
-{{ Add example description here }}
+### EXAMPLE 2
+```
+Test-SdnLoadBalancerMuxConfigState -NcRestCredential (Get-Credential)
+```
 
 ## PARAMETERS
 

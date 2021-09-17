@@ -15,12 +15,25 @@ Convert-EtwTraceToTxt [-FileName] <FileInfo> [[-Destination] <FileInfo>] [[-Over
 
 ## EXAMPLES
 
-### Example 1
-```powershell
-PS C:\> {{ Add example code here }}
+### EXAMPLE 1
+```
+Convert-EtwTraceToTxt -FileName "C:\Temp\CSS_SDN\Trace.etl"
 ```
 
-{{ Add example description here }}
+### EXAMPLE 2
+```
+Convert-EtwTraceToTxt -FileName "C:\Temp\CSS_SDN\Trace.etl" -Destination "C:\Temp\CSS_SDN_NEW\trace.txt"
+```
+
+### EXAMPLE 3
+```
+Convert-EtwTraceToTxt -FileName "C:\Temp\CSS_SDN\Trace.etl" -Overwrite Yes
+```
+
+### EXAMPLE 4
+```
+Convert-EtwTraceToTxt -FileName "C:\Temp\CSS_SDN\Trace.etl" -Report Yes
+```
 
 ## PARAMETERS
 

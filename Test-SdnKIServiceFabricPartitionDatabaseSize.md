@@ -15,12 +15,20 @@ Test-SdnKIServiceFabricPartitionDatabaseSize [[-NetworkController] <String[]>] [
 
 ## EXAMPLES
 
-### Example 1
-```powershell
-PS C:\> {{ Add example code here }}
+### EXAMPLE 1
+```
+Test-SdnKIServiceFabricPartitionDatabaseSize
 ```
 
-{{ Add example description here }}
+### EXAMPLE 2
+```
+Test-SdnKIServiceFabricPartitionDatabaseSize -NetworkController 'NC01','NC02'
+```
+
+### EXAMPLE 3
+```
+Test-SdnKIServiceFabricPartitionDatabaseSize -NetworkController 'NC01','NC02' -Credential (Get-Credential)
+```
 
 ## PARAMETERS
 

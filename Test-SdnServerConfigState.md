@@ -14,12 +14,20 @@ Test-SdnServerConfigState [[-NcUri] <Uri>] [[-NcRestCredential] <PSCredential>] 
 
 ## EXAMPLES
 
-### Example 1
-```powershell
-PS C:\> {{ Add example code here }}
+### EXAMPLE 1
+```
+Test-SdnServerConfigState
 ```
 
-{{ Add example description here }}
+### EXAMPLE 2
+```
+Test-SdnServerConfigState -NcRestCredential (Get-Credential)
+```
+
+### EXAMPLE 3
+```
+Test-SdnServerConfigState -NcUri "https://nc.contoso.com" -NcRestCredential (Get-Credential)
+```
 
 ## PARAMETERS
 

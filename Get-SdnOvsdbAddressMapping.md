@@ -21,12 +21,30 @@ Get-SdnOvsdbAddressMapping -ComputerName <String[]> [-Credential <PSCredential>]
 
 ## EXAMPLES
 
-### Example 1
-```powershell
-PS C:\> {{ Add example code here }}
+### EXAMPLE 1
+```
+Get-SdnOvsdbAddressMapping -ComputerName 'Server01','Server02'
 ```
 
-{{ Add example description here }}
+### EXAMPLE 2
+```
+Get-SdnOvsdbAddressMapping -ComputerName 'Server01','Server02' -Credential (Get-Credential)
+```
+
+### EXAMPLE 3
+```
+Get-SdnOvsdbAddressMapping -ComputerName 'Server01','Server02' -AsJob
+```
+
+### EXAMPLE 4
+```
+Get-SdnOvsdbAddressMapping -ComputerName 'Server01','Server02' -AsJob -PassThru
+```
+
+### EXAMPLE 5
+```
+Get-SdnOvsdbAddressMapping -ComputerName 'Server01','Server02' -AsJob -PassThru -Timeout 600
+```
 
 ## PARAMETERS
 

@@ -15,12 +15,20 @@ Test-SdnKINetworkInterfaceAPIDuplicateMacAddress [[-NcUri] <Uri>] [[-NcRestCrede
 
 ## EXAMPLES
 
-### Example 1
-```powershell
-PS C:\> {{ Add example code here }}
+### EXAMPLE 1
+```
+Test-SdnKINetworkInterfaceAPIDuplicateMacAddress
 ```
 
-{{ Add example description here }}
+### EXAMPLE 2
+```
+Test-SdnKINetworkInterfaceAPIDuplicateMacAddress -NcUri "https://nc.contoso.com"
+```
+
+### EXAMPLE 3
+```
+Test-SdnKINetworkInterfaceAPIDuplicateMacAddress -NcUri "https://nc.contoso.com" -NcRestCredential (Get-Credential)
+```
 
 ## PARAMETERS
 

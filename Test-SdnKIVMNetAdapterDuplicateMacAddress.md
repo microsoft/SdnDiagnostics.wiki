@@ -15,12 +15,15 @@ Test-SdnKIVMNetAdapterDuplicateMacAddress [[-NcUri] <Uri>] [[-Credential] <PSCre
 
 ## EXAMPLES
 
-### Example 1
-```powershell
-PS C:\> {{ Add example code here }}
+### EXAMPLE 1
+```
+Test-SdnKIVMNetAdapterDuplicateMacAddress
 ```
 
-{{ Add example description here }}
+### EXAMPLE 2
+```
+Test-SdnKIVMNetAdapterDuplicateMacAddress -NcUri "https://nc.contoso.com" -Credential (Get-Credential) -NcRestCredential (Get-Credential)
+```
 
 ## PARAMETERS
 

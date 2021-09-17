@@ -14,12 +14,10 @@ Get-SdnNetworkControllerConfigurationState [-OutputDirectory] <FileInfo> [<Commo
 
 ## EXAMPLES
 
-### Example 1
-```powershell
-PS C:\> {{ Add example code here }}
+### EXAMPLE 1
 ```
-
-{{ Add example description here }}
+Get-SdnNetworkControllerConfigurationState -OutputDirectory "C:\Temp\CSS_SDN"
+```
 
 ## PARAMETERS
 

@@ -15,12 +15,20 @@ Test-SdnKINetworkInterfacePlacement [[-NcUri] <Uri>] [[-Credential] <PSCredentia
 
 ## EXAMPLES
 
-### Example 1
-```powershell
-PS C:\> {{ Add example code here }}
+### EXAMPLE 1
+```
+Test-SdnKINetworkInterfacePlacement
 ```
 
-{{ Add example description here }}
+### EXAMPLE 2
+```
+Test-SdnKINetworkInterfacePlacement -Credential (Get-Credential)
+```
+
+### EXAMPLE 3
+```
+Test-SdnKINetworkInterfacePlacement -Credential (Get-Credential) -NcRestCredential (Get-Credential)
+```
 
 ## PARAMETERS
 

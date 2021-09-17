@@ -25,7 +25,7 @@ PS C:\> {{ Add example code here }}
 ## PARAMETERS
 
 ### -NcUri
-{{ Fill NcUri Description }}
+Specifies the Uniform Resource Identifier (URI) of the network controller that all Representational State Transfer (REST) clients use to connect to that controller.
 
 ```yaml
 Type: Uri
@@ -56,9 +56,7 @@ Accept wildcard characters: False
 
 ### -DataCollectionType
 Optional parameter that allows the user to define if they want to collect either Configuration, Logs or None.
-Default is Logs
-    Configuration - Gathers basic configuration details related to SDN infrastructure
-    Logs - Gathers diagnostics logs and event traces, in addition to configuration details
+Default is Logs.
 
 ```yaml
 Type: String
@@ -73,7 +71,8 @@ Accept wildcard characters: False
 ```
 
 ### -Credential
-{{ Fill Credential Description }}
+Specifies a user account that has permission to perform this action.
+The default is the current user.
 
 ```yaml
 Type: PSCredential

@@ -14,12 +14,10 @@ Get-SdnGatewayConfigurationState [-OutputDirectory] <FileInfo> [<CommonParameter
 
 ## EXAMPLES
 
-### Example 1
-```powershell
-PS C:\> {{ Add example code here }}
+### EXAMPLE 1
 ```
-
-{{ Add example description here }}
+Get-SdnGatewayConfigurationState -OutputDirectory "C:\Temp\CSS_SDN"
+```
 
 ## PARAMETERS
 

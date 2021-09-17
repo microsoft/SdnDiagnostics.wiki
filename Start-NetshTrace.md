@@ -16,12 +16,30 @@ Start-NetshTrace [-OutputDirectory] <FileInfo> [[-TraceProviderString] <String>]
 
 ## EXAMPLES
 
-### Example 1
-```powershell
-PS C:\> {{ Add example code here }}
+### EXAMPLE 1
+```
+Start-NetshTrace -OutputDirectory "C:\Temp\CSS_SDN" -Capture Yes
 ```
 
-{{ Add example description here }}
+### EXAMPLE 2
+```
+Start-NetshTrace -OutputDirectory "C:\Temp\CSS_SDN" -TraceProviderString 'provider="{EB171376-3B90-4169-BD76-2FB821C4F6FB}" level=0xff' -Capture No
+```
+
+### EXAMPLE 3
+```
+Start-NetshTrace -OutputDirectory "C:\Temp\CSS_SDN" -TraceProviderString 'provider="{EB171376-3B90-4169-BD76-2FB821C4F6FB}" level=0xff' -Capture Yes
+```
+
+### EXAMPLE 4
+```
+Start-NetshTrace -OutputDirectory "C:\Temp\CSS_SDN" -Capture Yes -MaxTraceSize 2048 -Report Disabled
+```
+
+### EXAMPLE 5
+```
+
+```
 
 ## PARAMETERS
 

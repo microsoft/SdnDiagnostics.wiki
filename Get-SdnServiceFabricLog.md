@@ -14,12 +14,15 @@ Get-SdnServiceFabricLog [-OutputDirectory] <FileInfo> [[-FromDate] <DateTime>] [
 
 ## EXAMPLES
 
-### Example 1
-```powershell
-PS C:\> {{ Add example code here }}
+### EXAMPLE 1
+```
+Get-SdnServiceFabricLog -OutputDirectory "C:\Temp\CSS_SDN\SFLogs"
 ```
 
-{{ Add example description here }}
+### EXAMPLE 2
+```
+Get-SdnServiceFabricLog -OutputDirectory "C:\Temp\CSS_SDN\SFLogs" -FromDate (Get-Date).AddHours(-1)
+```
 
 ## PARAMETERS
 
@@ -41,7 +44,6 @@ Accept wildcard characters: False
 ### -FromDate
 Optional parameter that allows you to control how many hours worth of logs to retrieve from the system for the roles identified.
 Default is 4 hours.
-(Get-Date).AddHours(-4)
 
 ```yaml
 Type: DateTime

@@ -15,12 +15,15 @@ Test-SdnKIVfpDuplicatePort [[-NcUri] <Uri>] [[-Credential] <PSCredential>] [[-Nc
 
 ## EXAMPLES
 
-### Example 1
-```powershell
-PS C:\> {{ Add example code here }}
+### EXAMPLE 1
+```
+Test-SdnKIVfpDuplicatePort
 ```
 
-{{ Add example description here }}
+### EXAMPLE 2
+```
+Test-SdnKIVfpDuplicatePort -NcUri "https://nc.contoso.com" -Credential (Get-Credential) -NcRestCredential (Get-Credential)
+```
 
 ## PARAMETERS
 

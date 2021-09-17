@@ -14,12 +14,10 @@ Test-SdnProviderAddressConnectivity [-ProviderAddress] <String[]> [<CommonParame
 
 ## EXAMPLES
 
-### Example 1
-```powershell
-PS C:\> {{ Add example code here }}
+### EXAMPLE 1
 ```
-
-{{ Add example description here }}
+Test-SdnProviderAddressConnectivity -ProviderAddress (Get-SdnProviderAddress -ComputerName 'Server01','Server02')
+```
 
 ## PARAMETERS
 

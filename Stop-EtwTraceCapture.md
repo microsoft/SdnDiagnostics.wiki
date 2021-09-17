@@ -1,9 +1,13 @@
 # Stop-EtwTraceCapture
 
 ## SYNOPSIS
-Automated network diagnostics and data collection/tracing script.
+Start ETW Trace capture based on Role
 
 ## SYNTAX
+
+```
+Stop-EtwTraceCapture [-Role] <SdnRoles> [[-Providers] <String>] [<CommonParameters>]
+```
 
 ## DESCRIPTION
 {{ Fill in the Description }}
@@ -18,6 +22,37 @@ PS C:\> {{ Add example code here }}
 {{ Add example description here }}
 
 ## PARAMETERS
+
+### -Role
+The SDN Roles
+
+```yaml
+Type: SdnRoles
+Parameter Sets: (All)
+Aliases:
+Accepted values: NetworkController, Gateway, Server, SoftwareLoadBalancer
+
+Required: True
+Position: 1
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -Providers
+Allowed values are Default,Optional And All to control what are the providers needed
+
+```yaml
+Type: String
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: 2
+Default value: Default
+Accept pipeline input: False
+Accept wildcard characters: False
+```
 
 ### CommonParameters
 This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable, -InformationAction, -InformationVariable, -OutVariable, -OutBuffer, -PipelineVariable, -Verbose, -WarningAction, and -WarningVariable. For more information, see [about_CommonParameters](http://go.microsoft.com/fwlink/?LinkID=113216).

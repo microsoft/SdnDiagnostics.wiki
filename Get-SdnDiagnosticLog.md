@@ -14,12 +14,15 @@ Get-SdnDiagnosticLog [-OutputDirectory] <FileInfo> [[-FromDate] <DateTime>] [<Co
 
 ## EXAMPLES
 
-### Example 1
-```powershell
-PS C:\> {{ Add example code here }}
+### EXAMPLE 1
+```
+Get-SdnDiagnosticLog -OutputDirectory "C:\Temp\CSS_SDN"
 ```
 
-{{ Add example description here }}
+### EXAMPLE 2
+```
+Get-SdnDiagnosticLog -OutputDirectory "C:\Temp\CSS_SDN" -FromDate (Get-Date).AddHours(-8)
+```
 
 ## PARAMETERS
 
@@ -41,7 +44,6 @@ Accept wildcard characters: False
 ### -FromDate
 Optional parameter that allows you to control how many hours worth of logs to retrieve from the system for the roles identified.
 Default is 4 hours.
-(Get-Date).AddHours(-4)
 
 ```yaml
 Type: DateTime

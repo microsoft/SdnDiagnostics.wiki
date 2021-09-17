@@ -24,6 +24,11 @@ Test-SdnGatewayConfigState
 Test-SdnGatewayConfigState -NcRestCredential (Get-Credential)
 ```
 
+### EXAMPLE 3
+```
+Test-SdnGatewayConfigState -NcUri "https://nc.contoso.com" -NcRestCredential (Get-Credential)
+```
+
 ## PARAMETERS
 
 ### -NcUri

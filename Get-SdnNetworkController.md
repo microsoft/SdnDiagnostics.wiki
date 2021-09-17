@@ -15,12 +15,15 @@ Get-SdnNetworkController [-NetworkController] <String> [[-Credential] <PSCredent
 
 ## EXAMPLES
 
-### Example 1
-```powershell
-PS C:\> {{ Add example code here }}
+### EXAMPLE 1
+```
+Get-SdnNetworkController
 ```
 
-{{ Add example description here }}
+### EXAMPLE 2
+```
+Get-SdnNetworkController -NetworkController 'NC01' -Credential (Get-Credential)
+```
 
 ## PARAMETERS
 

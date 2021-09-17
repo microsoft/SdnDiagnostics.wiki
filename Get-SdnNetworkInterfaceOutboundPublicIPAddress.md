@@ -15,12 +15,15 @@ Get-SdnNetworkInterfaceOutboundPublicIPAddress [-NcUri] <Uri> [-ResourceId] <Str
 
 ## EXAMPLES
 
-### Example 1
-```powershell
-PS C:\> {{ Add example code here }}
+### EXAMPLE 1
+```
+Get-SdnNetworkInterfaceOutboundPublicIPAddress -NcUri "https://nc.contoso.com" -ResourceId '8f9faf0a-837b-43cd-b4bf-dbe996993514'
 ```
 
-{{ Add example description here }}
+### EXAMPLE 2
+```
+Get-SdnNetworkInterfaceOutboundPublicIPAddress -NcUri "https://nc.contoso.com" -ResourceId '8f9faf0a-837b-43cd-b4bf-dbe996993514' -Credential (Get-Credential)
+```
 
 ## PARAMETERS
 

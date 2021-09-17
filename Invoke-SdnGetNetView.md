@@ -55,8 +55,7 @@ Accept wildcard characters: False
 
 ### -SkipAdminCheck
 If present, skip the check for admin privileges before execution.
-Note that without admin privileges, the scope and
-usefulness of the collected data is limited.
+Note that without admin privileges, the scope and usefulness of the collected data is limited.
 
 ```yaml
 Type: SwitchParameter
@@ -116,7 +115,7 @@ Accept wildcard characters: False
 ```
 
 ### -SkipVm
-{{ Fill SkipVm Description }}
+If present, skip the Virtual Machine (VM) data gather phases.
 
 ```yaml
 Type: SwitchParameter

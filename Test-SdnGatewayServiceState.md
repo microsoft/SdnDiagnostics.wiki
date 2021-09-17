@@ -14,19 +14,25 @@ Test-SdnGatewayServiceState [[-ComputerName] <String[]>] [[-Credential] <PSCrede
 
 ## EXAMPLES
 
-### Example 1
-```powershell
-PS C:\> {{ Add example code here }}
+### EXAMPLE 1
+```
+Test-SdnGatewayServiceState
 ```
 
-{{ Add example description here }}
+### EXAMPLE 2
+```
+Test-SdnGatewayServiceState -ComputerName 'Gateway01','Gateway02'
+```
+
+### EXAMPLE 3
+```
+Test-SdnGatewayServiceState -ComputerName 'Gateway01','Gateway02' -Credential (Get-Credential)
+```
 
 ## PARAMETERS
 
 ### -ComputerName
 Type the NetBIOS name, an IP address, or a fully qualified domain name of one or more remote computers.
-To specify the local computer, type the computer name, localhost, or a dot (.).
-When the computer is in a different domain than the user, the fully qualified domain name is required.
 
 ```yaml
 Type: String[]

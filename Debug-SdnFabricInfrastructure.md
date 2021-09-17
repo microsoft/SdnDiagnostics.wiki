@@ -15,12 +15,15 @@ Debug-SdnFabricInfrastructure [-NetworkController] <String> [[-Credential] <PSCr
 
 ## EXAMPLES
 
-### Example 1
-```powershell
-PS C:\> {{ Add example code here }}
+### EXAMPLE 1
+```
+Debug-SdnFabricInfrastructure
 ```
 
-{{ Add example description here }}
+### EXAMPLE 2
+```
+Debug-SdnFabricInfrastructure -NetworkController 'NC01' -Credential (Get-Credential) -NcRestCredential (Get-Credential)
+```
 
 ## PARAMETERS
 
