@@ -7,7 +7,7 @@ SdnDiagnostics is a PowerShell module that is designed to simplify the diagnosti
 SdnDiagnostics is published to the [PowerShell Gallery](https://www.powershellgallery.com/packages/SdnDiagnostics) as part of a GitHub Action when changes are pushed to main. To install the module on your system, use `Install-Module -Name SdnDiagnostics`. 
  - Note: It's recommended to use the latest version of PackageManagement. `Update-Module -Name PackageManagement`
 
-Once you have installed SdnDiagnostics module to your workstation, you can import the module and seed out the SdnDiagnostics modules to the appropriate nodes within the SDN fabric to ensure all nodes are running the same version of SdnDiagnostics.
+Once you have installed SdnDiagnostics module to your workstation, you can import the module and seed out the SdnDiagnostics module to the appropriate nodes within the SDN fabric to ensure all nodes are running the same version of SdnDiagnostics.
 
 ```powershell
 Import-Module -Name SdnDiagnostics -Force
