@@ -54,7 +54,6 @@
 - [Move-SdnServiceFabricReplica](Move-SdnServiceFabricReplica)
 - [Start-EtwTraceCapture](Start-EtwTraceCapture)
 - [Start-NetshTrace](Start-NetshTrace)
-- [Start-SdnDataCollection](Start-SdnDataCollection)
 - [Stop-EtwTraceCapture](Stop-EtwTraceCapture)
 - [Stop-NetshTrace](Stop-NetshTrace)
 - [Test-SdnEncapOverhead](Test-SdnEncapOverhead)

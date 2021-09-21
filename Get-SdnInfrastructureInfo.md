@@ -8,7 +8,7 @@ The function will update the $Global:SdnDiagnostics.EnvironmentInfo variable.
 
 ```
 Get-SdnInfrastructureInfo [-NetworkController] <String> [[-Credential] <PSCredential>]
- [[-NcRestCredential] <PSCredential>] [<CommonParameters>]
+ [[-NcRestCredential] <PSCredential>] [-Force] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -71,6 +71,21 @@ Aliases:
 Required: False
 Position: 3
 Default value: [System.Management.Automation.PSCredential]::Empty
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -Force
+Switch parameter to force a refresh of the environment cache details
+
+```yaml
+Type: SwitchParameter
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: Named
+Default value: False
 Accept pipeline input: False
 Accept wildcard characters: False
 ```
