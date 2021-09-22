@@ -61,6 +61,7 @@
 - [Test-SdnGatewayServiceState](Test-SdnGatewayServiceState)
 - [Test-SdnKINetworkInterfaceAPIDuplicateMacAddress](Test-SdnKINetworkInterfaceAPIDuplicateMacAddress)
 - [Test-SdnKINetworkInterfacePlacement](Test-SdnKINetworkInterfacePlacement)
+- [Test-SdnKIServerHostId](Test-SdnKIServerHostId)
 - [Test-SdnKIServiceFabricPartitionDatabaseSize](Test-SdnKIServiceFabricPartitionDatabaseSize)
 - [Test-SdnKIVfpDuplicatePort](Test-SdnKIVfpDuplicatePort)
 - [Test-SdnKIVMNetAdapterDuplicateMacAddress](Test-SdnKIVMNetAdapterDuplicateMacAddress)
