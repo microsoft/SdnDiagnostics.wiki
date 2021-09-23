@@ -48,7 +48,7 @@
 - [Get-VfpPortRule](Get-VfpPortRule)
 - [Get-VfpVMSwitchPort](Get-VfpVMSwitchPort)
 - [Get-VMNetworkAdapterPortProfile](Get-VMNetworkAdapterPortProfile)
-- [Install-SdnDiagnostic](Install-SdnDiagnostic)
+- [Install-SdnDiagnostics](Install-SdnDiagnostics)
 - [Invoke-SdnGetNetView](Invoke-SdnGetNetView)
 - [Invoke-SdnServiceFabricCommand](Invoke-SdnServiceFabricCommand)
 - [Move-SdnServiceFabricReplica](Move-SdnServiceFabricReplica)
