@@ -13,7 +13,7 @@ Once you have installed SdnDiagnostics module to your workstation, you can impor
 Import-Module -Name SdnDiagnostics -Force
 
 $environmentDetails = Get-SdnInfrastructureInfo -NetworkController 'NC01'
-Install-SdnDiagnostic -ComputerName $environmentDetails.FabricNodes
+Install-SdnDiagnostics -ComputerName $environmentDetails.FabricNodes
 ```
 
 ### Updates
