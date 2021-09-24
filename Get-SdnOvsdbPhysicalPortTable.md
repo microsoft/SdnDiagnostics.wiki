@@ -1,11 +1,12 @@
 # Get-SdnOvsdbPhysicalPortTable
 
 ## SYNOPSIS
+Gets the physical port table results from OVSDB.
 
 ## SYNTAX
 
 ```
-Get-SdnOvsdbPhysicalPortTable -ComputerName <String[]> [-Credential <PSCredential>] [-AsJob] [-PassThru]
+Get-SdnOvsdbPhysicalPortTable [-ComputerName <String[]>] [-Credential <PSCredential>] [-AsJob] [-PassThru]
  [-Timeout <Int32>] [<CommonParameters>]
 ```
 
@@ -43,15 +44,13 @@ Get-SdnOvsdbPhysicalPortTable -ComputerName 'Server01','Server02' -AsJob -PassTh
 
 ### -ComputerName
 Type the NetBIOS name, an IP address, or a fully qualified domain name of one or more remote computers.
-To specify the local computer, type the computer name, localhost, or a dot (.).
-When the computer is in a different domain than the user, the fully qualified domain name is required
 
 ```yaml
 Type: String[]
 Parameter Sets: (All)
 Aliases:
 
-Required: True
+Required: False
 Position: Named
 Default value: None
 Accept pipeline input: False

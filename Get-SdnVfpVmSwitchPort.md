@@ -1,18 +1,12 @@
 # Get-SdnVfpVmSwitchPort
 
 ## SYNOPSIS
-Returns a list of ports from within VFP
+Returns a list of ports from within virtual filtering platform.
 
 ## SYNTAX
 
-### Default (Default)
 ```
-Get-SdnVfpVmSwitchPort -ComputerName <String[]> [-Credential <PSCredential>] [<CommonParameters>]
-```
-
-### AsJob
-```
-Get-SdnVfpVmSwitchPort -ComputerName <String[]> [-Credential <PSCredential>] [-AsJob] [-PassThru]
+Get-SdnVfpVmSwitchPort [-ComputerName <String[]>] [-Credential <PSCredential>] [-AsJob] [-PassThru]
  [-Timeout <Int32>] [<CommonParameters>]
 ```
 
@@ -50,15 +44,13 @@ Get-SdnVfpVmSwitchPort -ComputerName 'Server01','Server02' -AsJob -PassThru -Tim
 
 ### -ComputerName
 Type the NetBIOS name, an IP address, or a fully qualified domain name of one or more remote computers.
-To specify the local computer, type the computer name, localhost, or a dot (.).
-When the computer is in a different domain than the user, the fully qualified domain name is required
 
 ```yaml
 Type: String[]
 Parameter Sets: (All)
 Aliases:
 
-Required: True
+Required: False
 Position: Named
 Default value: None
 Accept pipeline input: False
@@ -86,7 +78,7 @@ Switch indicating to trigger a background job to perform the operation.
 
 ```yaml
 Type: SwitchParameter
-Parameter Sets: AsJob
+Parameter Sets: (All)
 Aliases:
 
 Required: False
@@ -101,7 +93,7 @@ Switch indicating to wait for background job completes and display results to cu
 
 ```yaml
 Type: SwitchParameter
-Parameter Sets: AsJob
+Parameter Sets: (All)
 Aliases:
 
 Required: False
@@ -117,7 +109,7 @@ If omitted, defaults to 300 seconds.
 
 ```yaml
 Type: Int32
-Parameter Sets: AsJob
+Parameter Sets: (All)
 Aliases:
 
 Required: False

@@ -1,18 +1,12 @@
 # Get-SdnOvsdbAddressMapping
 
 ## SYNOPSIS
-Gets the OVSDB Address Mappings from the servers within the SDN data plane.
+Gets the address mappings from OVSDB.
 
 ## SYNTAX
 
-### Default (Default)
 ```
-Get-SdnOvsdbAddressMapping -ComputerName <String[]> [-Credential <PSCredential>] [<CommonParameters>]
-```
-
-### AsJob
-```
-Get-SdnOvsdbAddressMapping -ComputerName <String[]> [-Credential <PSCredential>] [-AsJob] [-PassThru]
+Get-SdnOvsdbAddressMapping [-ComputerName <String[]>] [-Credential <PSCredential>] [-AsJob] [-PassThru]
  [-Timeout <Int32>] [<CommonParameters>]
 ```
 
@@ -23,25 +17,30 @@ Get-SdnOvsdbAddressMapping -ComputerName <String[]> [-Credential <PSCredential>]
 
 ### EXAMPLE 1
 ```
-Get-SdnOvsdbAddressMapping -ComputerName 'Server01','Server02'
+Get-SdnOvsdbAddressMapping
 ```
 
 ### EXAMPLE 2
 ```
-Get-SdnOvsdbAddressMapping -ComputerName 'Server01','Server02' -Credential (Get-Credential)
+Get-SdnOvsdbAddressMapping -ComputerName 'Server01','Server02'
 ```
 
 ### EXAMPLE 3
 ```
-Get-SdnOvsdbAddressMapping -ComputerName 'Server01','Server02' -AsJob
+Get-SdnOvsdbAddressMapping -ComputerName 'Server01','Server02' -Credential (Get-Credential)
 ```
 
 ### EXAMPLE 4
 ```
-Get-SdnOvsdbAddressMapping -ComputerName 'Server01','Server02' -AsJob -PassThru
+Get-SdnOvsdbAddressMapping -ComputerName 'Server01','Server02' -AsJob
 ```
 
 ### EXAMPLE 5
+```
+Get-SdnOvsdbAddressMapping -ComputerName 'Server01','Server02' -AsJob -PassThru
+```
+
+### EXAMPLE 6
 ```
 Get-SdnOvsdbAddressMapping -ComputerName 'Server01','Server02' -AsJob -PassThru -Timeout 600
 ```
@@ -50,15 +49,13 @@ Get-SdnOvsdbAddressMapping -ComputerName 'Server01','Server02' -AsJob -PassThru 
 
 ### -ComputerName
 Type the NetBIOS name, an IP address, or a fully qualified domain name of one or more remote computers.
-To specify the local computer, type the computer name, localhost, or a dot (.).
-When the computer is in a different domain than the user, the fully qualified domain name is required
 
 ```yaml
 Type: String[]
 Parameter Sets: (All)
 Aliases:
 
-Required: True
+Required: False
 Position: Named
 Default value: None
 Accept pipeline input: False
@@ -86,7 +83,7 @@ Switch indicating to trigger a background job to perform the operation.
 
 ```yaml
 Type: SwitchParameter
-Parameter Sets: AsJob
+Parameter Sets: (All)
 Aliases:
 
 Required: False
@@ -101,7 +98,7 @@ Switch indicating to wait for background job completes and display results to cu
 
 ```yaml
 Type: SwitchParameter
-Parameter Sets: AsJob
+Parameter Sets: (All)
 Aliases:
 
 Required: False
@@ -117,7 +114,7 @@ If omitted, defaults to 300 seconds.
 
 ```yaml
 Type: Int32
-Parameter Sets: AsJob
+Parameter Sets: (All)
 Aliases:
 
 Required: False
