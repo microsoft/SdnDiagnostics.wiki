@@ -24,3 +24,11 @@ Import-Module -Name SdnDiagnostics -Force
 ```
 
 Once you have updated the SdnDiagnostics module, use the steps in [installation](#installation) to seed out the module to the rest of the nodes in the SDN fabric.
+
+### Accounts to run PowerShell
+By default, the PowerShell commands in this module will run as the current logon user. Some of the commands accept the `-Credential` or `-NcRestCredential` parameter to specify different account. There are two type of accounts used by SDN to authorize access. See [NC Security](https://docs.microsoft.com/en-us/windows-server/networking/sdn/security/nc-security#authorization) for more information. 
+
+- `-Credential` is used to specify account that have local admin privilege for the servers like NC, MUX, Gateway and SDN Host. 
+- `-NcRestCredential` is used to specify account that have access NC REST API. It is member of `ClientSecurityGroup` from `Get-NetworkController`
+
+Example usage of the two credential can be found at [Get-SdnInfrastructureInfo](https://github.com/microsoft/SdnDiagnostics/wiki/Get-SdnInfrastructureInfo)
