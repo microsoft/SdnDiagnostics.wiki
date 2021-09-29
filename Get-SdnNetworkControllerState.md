@@ -6,7 +6,7 @@ Gathers the Network Controller State dump files (IMOS) from each of the Network 
 ## SYNTAX
 
 ```
-Get-SdnNetworkControllerState [-NcUri] <Uri> [-NetworkController] <String[]> [-OutputDirectory] <FileInfo>
+Get-SdnNetworkControllerState [-NetworkController] <String> [-OutputDirectory] <FileInfo>
  [[-Credential] <PSCredential>] [[-NcRestCredential] <PSCredential>] [[-ExecutionTimeOut] <Int32>]
  [<CommonParameters>]
 ```
@@ -23,31 +23,16 @@ Get-SdnNcImosDumpFiles -NcUri "https://nc.contoso.com" -NetworkController $Netwo
 
 ## PARAMETERS
 
-### -NcUri
-Specifies the Uniform Resource Identifier (URI) of the network controller that all Representational State Transfer (REST) clients use to connect to that controller.
+### -NetworkController
+The computer name of the Network Controller used to retrieve Infrastructure Info and trigger IMOS generation.
 
 ```yaml
-Type: Uri
+Type: String
 Parameter Sets: (All)
 Aliases:
 
 Required: True
 Position: 1
-Default value: None
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
-### -NetworkController
-The computer name(s) of the Network Controllers that the IMOS dump files need to be collected from
-
-```yaml
-Type: String[]
-Parameter Sets: (All)
-Aliases:
-
-Required: True
-Position: 2
 Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
@@ -63,7 +48,7 @@ Parameter Sets: (All)
 Aliases:
 
 Required: True
-Position: 3
+Position: 2
 Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
@@ -79,7 +64,7 @@ Parameter Sets: (All)
 Aliases:
 
 Required: False
-Position: 4
+Position: 3
 Default value: [System.Management.Automation.PSCredential]::Empty
 Accept pipeline input: False
 Accept wildcard characters: False
@@ -95,7 +80,7 @@ Parameter Sets: (All)
 Aliases:
 
 Required: False
-Position: 5
+Position: 4
 Default value: [System.Management.Automation.PSCredential]::Empty
 Accept pipeline input: False
 Accept wildcard characters: False
@@ -111,7 +96,7 @@ Parameter Sets: (All)
 Aliases:
 
 Required: False
-Position: 6
+Position: 5
 Default value: 300
 Accept pipeline input: False
 Accept wildcard characters: False
