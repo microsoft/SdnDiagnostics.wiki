@@ -7,13 +7,13 @@ Invokes a web request to SDN API for the requested resource.
 
 ### NoResourceRef
 ```
-Get-SdnResource -NcUri <Uri> -ResourceType <SdnApiResource> [-Version <String>] [-Credential <PSCredential>]
+Get-SdnResource -NcUri <Uri> -ResourceType <SdnApiResource> [-ApiVersion <String>] [-Credential <PSCredential>]
  [<CommonParameters>]
 ```
 
 ### ResourceRef
 ```
-Get-SdnResource [-NcUri <Uri>] [-ResourceRef <String>] [-Version <String>] [-Credential <PSCredential>]
+Get-SdnResource [-NcUri <Uri>] [-ResourceRef <String>] [-ApiVersion <String>] [-Credential <PSCredential>]
  [<CommonParameters>]
 ```
 
@@ -92,8 +92,8 @@ Accept pipeline input: False
 Accept wildcard characters: False
 ```
 
-### -Version
-{{ Fill Version Description }}
+### -ApiVersion
+The API version to use when invoking against the NC REST API endpoint.
 
 ```yaml
 Type: String
@@ -102,7 +102,7 @@ Aliases:
 
 Required: False
 Position: Named
-Default value: V1
+Default value: $Global:SdnDiagnostics.EnvironmentInfo.RestApiVersion
 Accept pipeline input: False
 Accept wildcard characters: False
 ```
