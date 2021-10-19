@@ -1,13 +1,22 @@
 # Start-SdnDataCollection
 
 ## SYNOPSIS
-Automated network diagnostics and data collection/tracing script.
+Automated data collection script to pull the current configuration state in conjuction with diagnostic logs and other data points used for debugging.
 
 ## SYNTAX
 
+### Role (Default)
 ```
-Start-SdnDataCollection [-NcUri] <Uri> [[-OutputDirectory] <FileInfo>] [[-DataCollectionType] <String>]
- [[-Credential] <PSCredential>] [<CommonParameters>]
+Start-SdnDataCollection -NetworkController <String> -Role <SdnRoles[]> [-OutputDirectory <FileInfo>]
+ [-IncludeNetView] [-IncludeLogs] [-FromDate <DateTime>] [-Credential <PSCredential>]
+ [-NcRestCredential <PSCredential>] [-Limit <Int32>] [<CommonParameters>]
+```
+
+### Computer
+```
+Start-SdnDataCollection -NetworkController <String> -ComputerName <String[]> [-OutputDirectory <FileInfo>]
+ [-IncludeNetView] [-IncludeLogs] [-FromDate <DateTime>] [-Credential <PSCredential>]
+ [-NcRestCredential <PSCredential>] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -24,23 +33,55 @@ PS C:\> {{ Add example code here }}
 
 ## PARAMETERS
 
-### -NcUri
-Specifies the Uniform Resource Identifier (URI) of the network controller that all Representational State Transfer (REST) clients use to connect to that controller.
+### -NetworkController
+Specifies the name or IP address of the network controller node on which this cmdlet operates.
 
 ```yaml
-Type: Uri
+Type: String
 Parameter Sets: (All)
 Aliases:
 
 Required: True
-Position: 1
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -Role
+The specific SDN role(s) to collect configuration state and logs from.
+
+```yaml
+Type: SdnRoles[]
+Parameter Sets: Role
+Aliases:
+Accepted values: Gateway, NetworkController, Server, SoftwareLoadBalancer
+
+Required: True
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -ComputerName
+Type the NetBIOS name, an IP address, or a fully qualified domain name of one or more remote computers.
+
+```yaml
+Type: String[]
+Parameter Sets: Computer
+Aliases:
+
+Required: True
+Position: Named
 Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
 ```
 
 ### -OutputDirectory
-Specifies a specific path and folder in which to save the files.
+Directory the results will be saved to.
+If ommitted, will default to the current working directory.
 
 ```yaml
 Type: FileInfo
@@ -48,24 +89,55 @@ Parameter Sets: (All)
 Aliases:
 
 Required: False
-Position: 2
-Default value: None
+Position: Named
+Default value: (Get-WorkingDirectory)
 Accept pipeline input: False
 Accept wildcard characters: False
 ```
 
-### -DataCollectionType
-Optional parameter that allows the user to define if they want to collect either Configuration, Logs or None.
-Default is Logs.
+### -IncludeNetView
+If enabled, will execute Get-NetView on the Role(s) or ComputerName(s) defined.
 
 ```yaml
-Type: String
+Type: SwitchParameter
 Parameter Sets: (All)
 Aliases:
 
 Required: False
-Position: 3
-Default value: Logs
+Position: Named
+Default value: False
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -IncludeLogs
+If enabled, will collect the diagnostic logs from the Role(s) or ComputerName(s) defined.
+Works in conjunction with the FromDate parameter.
+
+```yaml
+Type: SwitchParameter
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: Named
+Default value: False
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -FromDate
+Optional parameter that allows you to control how many hours worth of logs to retrieve from the system for the roles identified.
+If ommitted, defaults to 4 hours.
+
+```yaml
+Type: DateTime
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: Named
+Default value: (Get-Date).AddHours(-4)
 Accept pipeline input: False
 Accept wildcard characters: False
 ```
@@ -80,8 +152,40 @@ Parameter Sets: (All)
 Aliases:
 
 Required: False
-Position: 4
+Position: Named
 Default value: [System.Management.Automation.PSCredential]::Empty
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -NcRestCredential
+Specifies a user account that has permission to access the northbound NC API interface.
+The default is the current user.
+
+```yaml
+Type: PSCredential
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: Named
+Default value: [System.Management.Automation.PSCredential]::Empty
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -Limit
+Used in conjuction with the Role parameter to limit how many nodes per role operations are performed against.
+If ommitted, defaults to 16.
+
+```yaml
+Type: Int32
+Parameter Sets: Role
+Aliases:
+
+Required: False
+Position: Named
+Default value: 16
 Accept pipeline input: False
 Accept wildcard characters: False
 ```

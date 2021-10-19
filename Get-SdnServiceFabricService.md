@@ -89,7 +89,7 @@ Aliases:
 
 Required: False
 Position: Named
-Default value: $Global:SdnDiagnostics.EnvironmentInfo.NC
+Default value: $global:SdnDiagnostics.EnvironmentInfo.NetworkController
 Accept pipeline input: False
 Accept wildcard characters: False
 ```

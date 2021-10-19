@@ -2,6 +2,7 @@
 - [Home](Home)
 
 ## Functions
+- [Clear-SdnWorkingDirectory](Clear-SdnWorkingDirectory)
 - [Convert-EtwTraceToTxt](Convert-EtwTraceToTxt)
 - [Debug-SdnFabricInfrastructure](Debug-SdnFabricInfrastructure)
 - [Disable-RasGatewayTracing](Disable-RasGatewayTracing)
@@ -48,6 +49,7 @@
 - [Move-SdnServiceFabricReplica](Move-SdnServiceFabricReplica)
 - [Start-EtwTraceCapture](Start-EtwTraceCapture)
 - [Start-NetshTrace](Start-NetshTrace)
+- [Start-SdnDataCollection](Start-SdnDataCollection)
 - [Stop-EtwTraceCapture](Stop-EtwTraceCapture)
 - [Stop-NetshTrace](Stop-NetshTrace)
 - [Test-SdnEncapOverhead](Test-SdnEncapOverhead)

@@ -33,7 +33,7 @@ The specific SDN role to collect windows event logs from.
 Type: SdnRoles
 Parameter Sets: (All)
 Aliases:
-Accepted values: NetworkController, Gateway, Server, SoftwareLoadBalancer
+Accepted values: Gateway, NetworkController, Server, SoftwareLoadBalancer
 
 Required: True
 Position: 1

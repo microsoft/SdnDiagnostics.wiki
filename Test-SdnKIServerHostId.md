@@ -57,7 +57,7 @@ Aliases:
 
 Required: False
 Position: 2
-Default value: $global:SdnDiagnostics.EnvironmentInfo.Host
+Default value: $global:SdnDiagnostics.EnvironmentInfo.Server
 Accept pipeline input: False
 Accept wildcard characters: False
 ```

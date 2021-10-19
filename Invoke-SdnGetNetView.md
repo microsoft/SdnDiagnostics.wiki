@@ -17,7 +17,7 @@ Invoke-SdnGetNetView [-OutputDirectory] <FileInfo> [[-BackgroundThreads] <Int32>
 
 ### EXAMPLE 1
 ```
-Invoke-SdnGetNetView -ComputerName (Get-SdnServer -NcUri $uri -ManagementAddressOnly)
+Invoke-SdnGetNetView -OutputDirectory "C:\Temp\CSS_SDN"
 ```
 
 ## PARAMETERS
