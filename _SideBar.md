@@ -42,6 +42,7 @@
 - [Get-VfpPortGroup](Get-VfpPortGroup)
 - [Get-VfpPortLayer](Get-VfpPortLayer)
 - [Get-VfpPortRule](Get-VfpPortRule)
+- [Get-VfpPortState](Get-VfpPortState)
 - [Get-VMNetworkAdapterPortProfile](Get-VMNetworkAdapterPortProfile)
 - [Install-SdnDiagnostics](Install-SdnDiagnostics)
 - [Invoke-SdnGetNetView](Invoke-SdnGetNetView)
