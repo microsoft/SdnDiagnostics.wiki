@@ -6,7 +6,7 @@ Install SdnDiagnostic Module to remote computers if not installed or version mis
 ## SYNTAX
 
 ```
-Install-SdnDiagnostics [-ComputerName] <String[]> [[-Credential] <PSCredential>] [<CommonParameters>]
+Install-SdnDiagnostics [-ComputerName] <String[]> [[-Credential] <PSCredential>] [-Force] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -52,6 +52,21 @@ Aliases:
 Required: False
 Position: 2
 Default value: [System.Management.Automation.PSCredential]::Empty
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -Force
+{{ Fill Force Description }}
+
+```yaml
+Type: SwitchParameter
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: Named
+Default value: False
 Accept pipeline input: False
 Accept wildcard characters: False
 ```
