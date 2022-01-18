@@ -38,4 +38,4 @@ Example usage of the two credential can be found at [Get-SdnInfrastructureInfo](
 ## Basic Troubleshooting
 To help facilitate automated troubleshooting, there are two functions that are available.
 - `Debug-SdnFabricInfrastructure`: Executes a series of validation tests to check the current state of the environment. To see full list of parameters supported with the function, review https://github.com/microsoft/SdnDiagnostics/wiki/Debug-SdnFabricInfrastructure.
-- `Test-SdnKnownIssue`: Executes a series of checks to look for common issues. To see full list of parameters supported with the function, review https://github.com/microsoft/SdnDiagnostics/wiki/Debug-SdnFabricInfrastructure.
+- `Test-SdnKnownIssue`: Executes a series of checks to look for common issues. To see full list of parameters supported with the function, review https://github.com/microsoft/SdnDiagnostics/wiki/Test-SdnKnownIssue.
