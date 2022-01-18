@@ -36,6 +36,15 @@ By default, the PowerShell commands in this module will run as the current logon
 Example usage of the two credential can be found at [Get-SdnInfrastructureInfo](https://github.com/microsoft/SdnDiagnostics/wiki/Get-SdnInfrastructureInfo)
 
 ## Basic Troubleshooting
-To help facilitate automated troubleshooting, there are two functions that are available.
+To help facilitate automated troubleshooting, there are several functions that do the bulk of the work.
 - `Debug-SdnFabricInfrastructure`: Executes a series of validation tests to check the current state of the environment. To see full list of parameters supported with the function, review https://github.com/microsoft/SdnDiagnostics/wiki/Debug-SdnFabricInfrastructure.
 - `Test-SdnKnownIssue`: Executes a series of checks to look for common issues. To see full list of parameters supported with the function, review https://github.com/microsoft/SdnDiagnostics/wiki/Test-SdnKnownIssue.
+- `Start-SdnDataCollection`:
+
+### Validating the fabric infrastructure
+
+### Checking for well-known issues
+
+### Collecting logs and configuration Details
+
+
