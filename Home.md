@@ -16,6 +16,8 @@ $environmentDetails = Get-SdnInfrastructureInfo -NetworkController 'NC01'
 Install-SdnDiagnostics -ComputerName $environmentDetails.FabricNodes
 ```
 
+Alternatively, a NuGet package is published every so often to [NuGet](https://www.nuget.org/packages/SdnDiagnostics).
+
 ### Updates
 As mentioned previously, the module published on the PowerShell Gallery updates whenever a push is performed on the main branch, so the module will be updated frequently to push code fixes or add new functionality. To check the latest package that is published on PowerShell Gallery, use `Find-Module -Name SdnDiagnostics` and compare with the results returned for `Get-Module -Name SdnDiagnostics`. To update the module, run:
 ```powershell
@@ -32,3 +34,8 @@ By default, the PowerShell commands in this module will run as the current logon
 - `-NcRestCredential` is used to specify account that have access NC REST API. It is member of `ClientSecurityGroup` from [`Get-NetworkController`](https://docs.microsoft.com/en-us/powershell/module/networkcontroller/get-networkcontroller?view=windowsserver2019-ps)
 
 Example usage of the two credential can be found at [Get-SdnInfrastructureInfo](https://github.com/microsoft/SdnDiagnostics/wiki/Get-SdnInfrastructureInfo)
+
+## Basic Troubleshooting
+To help facilitate automated troubleshooting, there are two functions that are available.
+- `Debug-SdnFabricInfrastructure`: Executes a series of validation tests to check the current state of the environment. To see full list of parameters supported with the function, review https://github.com/microsoft/SdnDiagnostics/wiki/Debug-SdnFabricInfrastructure.
+- `Test-SdnKnownIssue`: Executes a series of checks to look for common issues. To see full list of parameters supported with the function, review https://github.com/microsoft/SdnDiagnostics/wiki/Debug-SdnFabricInfrastructure.
