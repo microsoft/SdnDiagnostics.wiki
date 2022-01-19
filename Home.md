@@ -37,6 +37,7 @@ Example usage of the two credential can be found at [Get-SdnInfrastructureInfo](
 
 ## Basic Troubleshooting
 To help facilitate automated troubleshooting, there are several functions that do the bulk of the work.
+- `Get-SdnInfrastructureInfo`: Connects to Network Controller to then learn about the underlying SDN fabric. This information is then stored into a global cache `$Global:SdnDiagnostics.EnvironmentInfo` that can be referenced later. Other functions will also leverage this cache as well to simplify the overall user experience. To see full list of parameters supported with the function, review https://github.com/microsoft/SdnDiagnostics/wiki/Get-SdnInfrastructureInfo.
 - `Debug-SdnFabricInfrastructure`: Executes a series of validation tests to check the current state of the environment. To see full list of parameters supported with the function, review https://github.com/microsoft/SdnDiagnostics/wiki/Debug-SdnFabricInfrastructure.
     - Example:
         [[images/sdndiagnostics_debug-sdnfabricinfrastructure_example.png]]
