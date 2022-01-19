@@ -45,6 +45,6 @@ To help facilitate automated troubleshooting, there are several functions that d
         ![](.\images\sdndiagnostics_test-sdnknownissue_example.png)
 - `Start-SdnDataCollection`: Performs automated data collection by gathering the appropriate configuration details and logs for the role(s) or computers specified. To see a full list of the parameters supported with the function, review https://github.com/microsoft/SdnDiagnostics/wiki/Start-SdnDataCollection.
     - Example:
-        ![](/images/sdndiagnostics_start-sdndatacollection_example-part1.png)
+        ![](.\images\sdndiagnostics_start-sdndatacollection_example-part1.png)
         ![](.\images\sdndiagnostics_start-sdndatacollection_example-part2.png)
 
