@@ -24,6 +24,7 @@
 - [Get-SdnNetAdapterEncapOverheadConfig](Get-SdnNetAdapterEncapOverheadConfig)
 - [Get-SdnNetAdapterRdmaConfig](Get-SdnNetAdapterRdmaConfig)
 - [Get-SdnNetworkController](Get-SdnNetworkController)
+- [Get-SdnNetworkControllerClusterInfo](Get-SdnNetworkControllerClusterInfo)
 - [Get-SdnNetworkControllerConfigurationState](Get-SdnNetworkControllerConfigurationState)
 - [Get-SdnNetworkControllerState](Get-SdnNetworkControllerState)
 - [Get-SdnNetworkInterfaceOutboundPublicIPAddress](Get-SdnNetworkInterfaceOutboundPublicIPAddress)
