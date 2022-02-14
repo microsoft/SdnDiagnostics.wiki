@@ -7,16 +7,16 @@ Automated data collection script to pull the current configuration state in conj
 
 ### Role (Default)
 ```
-Start-SdnDataCollection -NetworkController <String> -Role <SdnRoles[]> [-OutputDirectory <FileInfo>]
- [-IncludeNetView] [-IncludeLogs] [-FromDate <DateTime>] [-Credential <PSCredential>]
- [-NcRestCredential <PSCredential>] [-Limit <Int32>] [<CommonParameters>]
+Start-SdnDataCollection -NetworkController <String> [-NcUri <Uri>] -Role <SdnRoles[]>
+ [-OutputDirectory <FileInfo>] [-IncludeNetView] [-IncludeLogs] [-FromDate <DateTime>]
+ [-Credential <PSCredential>] [-NcRestCredential <PSCredential>] [-Limit <Int32>] [<CommonParameters>]
 ```
 
 ### Computer
 ```
-Start-SdnDataCollection -NetworkController <String> -ComputerName <String[]> [-OutputDirectory <FileInfo>]
- [-IncludeNetView] [-IncludeLogs] [-FromDate <DateTime>] [-Credential <PSCredential>]
- [-NcRestCredential <PSCredential>] [<CommonParameters>]
+Start-SdnDataCollection -NetworkController <String> [-NcUri <Uri>] -ComputerName <String[]>
+ [-OutputDirectory <FileInfo>] [-IncludeNetView] [-IncludeLogs] [-FromDate <DateTime>]
+ [-Credential <PSCredential>] [-NcRestCredential <PSCredential>] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -55,6 +55,21 @@ Parameter Sets: (All)
 Aliases:
 
 Required: True
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -NcUri
+Specifies the Uniform Resource Identifier (URI) of the network controller that all Representational State Transfer (REST) clients use to connect to that controller.
+
+```yaml
+Type: Uri
+Parameter Sets: (All)
+Aliases:
+
+Required: False
 Position: Named
 Default value: None
 Accept pipeline input: False

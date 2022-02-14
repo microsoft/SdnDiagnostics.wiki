@@ -7,7 +7,7 @@ The function will update the $Global:SdnDiagnostics.EnvironmentInfo variable.
 ## SYNTAX
 
 ```
-Get-SdnInfrastructureInfo [-NetworkController] <String> [[-Credential] <PSCredential>]
+Get-SdnInfrastructureInfo [-NetworkController] <String> [[-Credential] <PSCredential>] [[-NcUri] <Uri>]
  [[-NcRestCredential] <PSCredential>] [-Force] [<CommonParameters>]
 ```
 
@@ -59,6 +59,21 @@ Accept pipeline input: False
 Accept wildcard characters: False
 ```
 
+### -NcUri
+Specifies the Uniform Resource Identifier (URI) of the network controller that all Representational State Transfer (REST) clients use to connect to that controller.
+
+```yaml
+Type: Uri
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: 3
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
 ### -NcRestCredential
 Specifies a user account that has permission to perform this action.
 The default is the current user.
@@ -69,7 +84,7 @@ Parameter Sets: (All)
 Aliases:
 
 Required: False
-Position: 3
+Position: 4
 Default value: [System.Management.Automation.PSCredential]::Empty
 Accept pipeline input: False
 Accept wildcard characters: False
