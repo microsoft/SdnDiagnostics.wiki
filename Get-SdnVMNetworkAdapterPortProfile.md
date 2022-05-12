@@ -7,12 +7,12 @@ Retrieves the port profile applied to the virtual machine network interfaces.
 
 ### SingleVM (Default)
 ```
-Get-SdnVMNetworkAdapterPortProfile -VMName <String> [-PortProfileFeatureId <Guid>] [<CommonParameters>]
+Get-SdnVMNetworkAdapterPortProfile -VMName <String> [-HostVmNic] [<CommonParameters>]
 ```
 
 ### AllVMs
 ```
-Get-SdnVMNetworkAdapterPortProfile [-AllVMs] [-PortProfileFeatureId <Guid>] [<CommonParameters>]
+Get-SdnVMNetworkAdapterPortProfile [-AllVMs] [-HostVmNic] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -62,18 +62,18 @@ Accept pipeline input: False
 Accept wildcard characters: False
 ```
 
-### -PortProfileFeatureId
-Specifies the unique identifier of the feature supported by the virtual switch extension.
-If omitted, defaults to 9940cd46-8b06-43bb-b9d5-93d50381fd56.
+### -HostVmNic
+When true, displays Port Profiles of Host VNics.
+Otherwise displays Port Profiles of Vm VNics.
 
 ```yaml
-Type: Guid
+Type: SwitchParameter
 Parameter Sets: (All)
 Aliases:
 
 Required: False
 Position: Named
-Default value: 9940cd46-8b06-43bb-b9d5-93d50381fd56
+Default value: False
 Accept pipeline input: False
 Accept wildcard characters: False
 ```

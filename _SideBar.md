@@ -60,6 +60,7 @@
 - [Invoke-SdnGetNetView](Invoke-SdnGetNetView)
 - [Invoke-SdnServiceFabricCommand](Invoke-SdnServiceFabricCommand)
 - [Move-SdnServiceFabricReplica](Move-SdnServiceFabricReplica)
+- [Set-SdnVMNetworkAdapterPortProfile](Set-SdnVMNetworkAdapterPortProfile)
 - [Start-EtwTraceCapture](Start-EtwTraceCapture)
 - [Start-NetshTrace](Start-NetshTrace)
 - [Start-SdnDataCollection](Start-SdnDataCollection)
