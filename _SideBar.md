@@ -69,6 +69,7 @@
 - [Test-SdnEncapOverhead](Test-SdnEncapOverhead)
 - [Test-SdnGatewayConfigState](Test-SdnGatewayConfigState)
 - [Test-SdnGatewayServiceState](Test-SdnGatewayServiceState)
+- [Test-SdnKIHostRootStoreNonRootCert](Test-SdnKIHostRootStoreNonRootCert)
 - [Test-SdnKINetworkControllerCertCredential](Test-SdnKINetworkControllerCertCredential)
 - [Test-SdnKINetworkInterfaceAPIDuplicateMacAddress](Test-SdnKINetworkInterfaceAPIDuplicateMacAddress)
 - [Test-SdnKINetworkInterfacePlacement](Test-SdnKINetworkInterfacePlacement)
