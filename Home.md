@@ -4,7 +4,7 @@
 SdnDiagnostics is a PowerShell module that is designed to simplify the diagnostic troubleshooting and data collection process related to Microsoft Software Defined Network.
 
 ## Requirements
-1. PSRemoting must be enabled on the SDN fabric nodes that will be receiving commands. You can set this by running 'Enable-PSRemoting'. For more details around PSRemoting, refer to https://docs.microsoft.com/en-us/powershell/module/microsoft.powershell.core/enable-psremoting?view=powershell-5.1.
+1. PSRemoting must be enabled on the SDN fabric nodes that will be receiving commands. You can set this by running `Enable-PSRemoting`. For more details around PSRemoting, refer to https://docs.microsoft.com/en-us/powershell/module/microsoft.powershell.core/enable-psremoting?view=powershell-5.1.
 
 ## Installation
 SdnDiagnostics is published to the [PowerShell Gallery](https://www.powershellgallery.com/packages/SdnDiagnostics) as part of a GitHub Action when changes are pushed to main. To install the module on your system, use `Install-Module -Name SdnDiagnostics`.
