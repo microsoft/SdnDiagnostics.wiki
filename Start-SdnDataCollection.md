@@ -7,14 +7,14 @@ Automated data collection script to pull the current configuration state in conj
 
 ### Role (Default)
 ```
-Start-SdnDataCollection -NetworkController <String> [-NcUri <Uri>] -Role <SdnRoles[]>
+Start-SdnDataCollection [-NetworkController <String>] [-NcUri <Uri>] -Role <SdnRoles[]>
  [-OutputDirectory <FileInfo>] [-IncludeNetView] [-IncludeLogs] [-FromDate <DateTime>]
  [-Credential <PSCredential>] [-NcRestCredential <PSCredential>] [-Limit <Int32>] [<CommonParameters>]
 ```
 
 ### Computer
 ```
-Start-SdnDataCollection -NetworkController <String> [-NcUri <Uri>] -ComputerName <String[]>
+Start-SdnDataCollection [-NetworkController <String>] [-NcUri <Uri>] -ComputerName <String[]>
  [-OutputDirectory <FileInfo>] [-IncludeNetView] [-IncludeLogs] [-FromDate <DateTime>]
  [-Credential <PSCredential>] [-NcRestCredential <PSCredential>] [<CommonParameters>]
 ```
@@ -48,15 +48,16 @@ Start-SdnDataCollection -NetworkController 'Contoso-NC01' -Role SoftwareLoadBala
 
 ### -NetworkController
 Specifies the name or IP address of the network controller node on which this cmdlet operates.
+The parameter is optional if running on network controller node.
 
 ```yaml
 Type: String
 Parameter Sets: (All)
 Aliases:
 
-Required: True
+Required: False
 Position: Named
-Default value: None
+Default value: $(HostName)
 Accept pipeline input: False
 Accept wildcard characters: False
 ```

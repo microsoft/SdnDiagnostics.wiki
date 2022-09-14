@@ -6,7 +6,7 @@ Executes a series of fabric validation tests to validate the state and health of
 ## SYNTAX
 
 ```
-Debug-SdnFabricInfrastructure [-NetworkController] <String> [[-Credential] <PSCredential>]
+Debug-SdnFabricInfrastructure [[-NetworkController] <String>] [[-Credential] <PSCredential>]
  [[-NcRestCredential] <PSCredential>] [[-Role] <String>] [<CommonParameters>]
 ```
 
@@ -29,15 +29,16 @@ Debug-SdnFabricInfrastructure -NetworkController 'NC01' -Credential (Get-Credent
 
 ### -NetworkController
 Specifies the name or IP address of the network controller node on which this cmdlet operates.
+The parameter is optional if running on network controller node.
 
 ```yaml
 Type: String
 Parameter Sets: (All)
 Aliases:
 
-Required: True
+Required: False
 Position: 1
-Default value: None
+Default value: $(HostName)
 Accept pipeline input: False
 Accept wildcard characters: False
 ```

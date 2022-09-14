@@ -7,7 +7,7 @@ The function will update the $Global:SdnDiagnostics.EnvironmentInfo variable.
 ## SYNTAX
 
 ```
-Get-SdnInfrastructureInfo [-NetworkController] <String> [[-Credential] <PSCredential>] [[-NcUri] <Uri>]
+Get-SdnInfrastructureInfo [[-NetworkController] <String>] [[-Credential] <PSCredential>] [[-NcUri] <Uri>]
  [[-NcRestCredential] <PSCredential>] [-Force] [<CommonParameters>]
 ```
 
@@ -30,15 +30,16 @@ Get-SdnInfrastructureInfo -NetworkController 'NC01' -Credential (Get-Credential)
 
 ### -NetworkController
 Specifies the name or IP address of the network controller node on which this cmdlet operates.
+The parameter is optional if running on network controller node.
 
 ```yaml
 Type: String
 Parameter Sets: (All)
 Aliases:
 
-Required: True
+Required: False
 Position: 1
-Default value: None
+Default value: $(HostName)
 Accept pipeline input: False
 Accept wildcard characters: False
 ```

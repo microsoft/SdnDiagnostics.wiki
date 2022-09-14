@@ -6,7 +6,7 @@ Executes a series of detection scripts to isolate well known issues that may cau
 ## SYNTAX
 
 ```
-Test-SdnKnownIssue [-NetworkController] <String> [[-Credential] <PSCredential>]
+Test-SdnKnownIssue [[-NetworkController] <String>] [[-Credential] <PSCredential>]
  [[-NcRestCredential] <PSCredential>] [[-Test] <String>] [<CommonParameters>]
 ```
 
@@ -17,27 +17,28 @@ Test-SdnKnownIssue [-NetworkController] <String> [[-Credential] <PSCredential>]
 
 ### EXAMPLE 1
 ```
-Debug-SdnFabricInfrastructure
+Test-SdnKnownIssue
 ```
 
 ### EXAMPLE 2
 ```
-Debug-SdnFabricInfrastructure -NetworkController 'NC01' -Credential (Get-Credential) -NcRestCredential (Get-Credential)
+Test-SdnKnownIssue -NetworkController 'NC01' -Credential (Get-Credential) -NcRestCredential (Get-Credential)
 ```
 
 ## PARAMETERS
 
 ### -NetworkController
 Specifies the name or IP address of the network controller node on which this cmdlet operates.
+The parameter is optional if running on network controller node.
 
 ```yaml
 Type: String
 Parameter Sets: (All)
 Aliases:
 
-Required: True
+Required: False
 Position: 1
-Default value: None
+Default value: $(HostName)
 Accept pipeline input: False
 Accept wildcard characters: False
 ```
