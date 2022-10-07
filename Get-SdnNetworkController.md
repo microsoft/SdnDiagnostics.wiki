@@ -1,13 +1,12 @@
 # Get-SdnNetworkController
 
 ## SYNOPSIS
-Returns a list of servers from network controller.
+Gets network controller application settings.
 
 ## SYNTAX
 
 ```
-Get-SdnNetworkController [[-NetworkController] <String>] [[-Credential] <PSCredential>] [-ServerNameOnly]
- [<CommonParameters>]
+Get-SdnNetworkController [[-NetworkController] <String>] [[-Credential] <PSCredential>] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -55,21 +54,6 @@ Aliases:
 Required: False
 Position: 2
 Default value: [System.Management.Automation.PSCredential]::Empty
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
-### -ServerNameOnly
-{{ Fill ServerNameOnly Description }}
-
-```yaml
-Type: SwitchParameter
-Parameter Sets: (All)
-Aliases:
-
-Required: False
-Position: Named
-Default value: False
 Accept pipeline input: False
 Accept wildcard characters: False
 ```
