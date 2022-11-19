@@ -46,6 +46,7 @@
 - [Get-SdnServiceFabricClusterManifest](Get-SdnServiceFabricClusterManifest)
 - [Get-SdnServiceFabricLog](Get-SdnServiceFabricLog)
 - [Get-SdnServiceFabricNode](Get-SdnServiceFabricNode)
+- [Get-SdnServiceFabricPartition](Get-SdnServiceFabricPartition)
 - [Get-SdnServiceFabricReplica](Get-SdnServiceFabricReplica)
 - [Get-SdnServiceFabricService](Get-SdnServiceFabricService)
 - [Get-SdnSlbMuxConfigurationState](Get-SdnSlbMuxConfigurationState)
