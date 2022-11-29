@@ -9,14 +9,15 @@ Automated data collection script to pull the current configuration state in conj
 ```
 Start-SdnDataCollection [-NetworkController <String>] [-NcUri <Uri>] -Role <SdnRoles[]>
  [-OutputDirectory <FileInfo>] [-IncludeNetView] [-IncludeLogs] [-FromDate <DateTime>]
- [-Credential <PSCredential>] [-NcRestCredential <PSCredential>] [-Limit <Int32>] [<CommonParameters>]
+ [-Credential <PSCredential>] [-NcRestCredential <PSCredential>] [-Limit <Int32>] [-ConvertETW <Boolean>]
+ [<CommonParameters>]
 ```
 
 ### Computer
 ```
 Start-SdnDataCollection [-NetworkController <String>] [-NcUri <Uri>] -ComputerName <String[]>
  [-OutputDirectory <FileInfo>] [-IncludeNetView] [-IncludeLogs] [-FromDate <DateTime>]
- [-Credential <PSCredential>] [-NcRestCredential <PSCredential>] [<CommonParameters>]
+ [-Credential <PSCredential>] [-NcRestCredential <PSCredential>] [-ConvertETW <Boolean>] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -215,6 +216,22 @@ Aliases:
 Required: False
 Position: Named
 Default value: 16
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -ConvertETW
+Optional parameter that allows you to specify if .etl trace should be converted.
+By default, set to $true
+
+```yaml
+Type: Boolean
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: Named
+Default value: True
 Accept pipeline input: False
 Accept wildcard characters: False
 ```

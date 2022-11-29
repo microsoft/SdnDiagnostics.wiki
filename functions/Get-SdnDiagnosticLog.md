@@ -6,7 +6,8 @@ Collect the default enabled logs from SdnDiagnostics folder.
 ## SYNTAX
 
 ```
-Get-SdnDiagnosticLog [-OutputDirectory] <FileInfo> [[-FromDate] <DateTime>] [<CommonParameters>]
+Get-SdnDiagnosticLog [-OutputDirectory] <FileInfo> [[-FromDate] <DateTime>] [[-ConvertETW] <Boolean>]
+ [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -53,6 +54,22 @@ Aliases:
 Required: False
 Position: 2
 Default value: (Get-Date).AddHours(-4)
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -ConvertETW
+Optional parameter that allows you to specify if .etl trace should be converted.
+By default, set to $true
+
+```yaml
+Type: Boolean
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: 3
+Default value: True
 Accept pipeline input: False
 Accept wildcard characters: False
 ```

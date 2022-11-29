@@ -6,7 +6,7 @@ Used to convert existing etw (.etl) provider traces into text readable format
 ## SYNTAX
 
 ```
-Convert-SdnEtwTraceToTxt [-FileName] <FileInfo> [[-Destination] <FileInfo>] [[-Overwrite] <String>]
+Convert-SdnEtwTraceToTxt [-FileName] <String> [[-Destination] <String>] [[-Overwrite] <String>]
  [[-Report] <String>] [<CommonParameters>]
 ```
 
@@ -41,7 +41,7 @@ Convert-SdnEtwTraceToTxt -FileName "C:\Temp\CSS_SDN\Trace.etl" -Report Yes
 ETL trace file path and name to convert
 
 ```yaml
-Type: FileInfo
+Type: String
 Parameter Sets: (All)
 Aliases:
 
@@ -57,7 +57,7 @@ Output file name and directory.
 If omitted, will use the FileName path and base name.
 
 ```yaml
-Type: FileInfo
+Type: String
 Parameter Sets: (All)
 Aliases:
 
