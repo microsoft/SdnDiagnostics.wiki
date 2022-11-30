@@ -1,6 +1,6 @@
 ﻿# Documentation
 - [Home](Home)
-
+- [Certificate Rotation](CertificateRotation)
 ## Functions
 - [Clear-SdnWorkingDirectory](Clear-SdnWorkingDirectory)
 - [Convert-SdnEtwTraceToTxt](Convert-SdnEtwTraceToTxt)
