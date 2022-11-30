@@ -62,6 +62,7 @@ The cmdlet support below secenarios:
     - Review the default certificate rotation configuration to confirm if the auto detected certificates are the one you want to use. By default, it will retrieve the latest issued certificate to be used. 
 
         Example:
+        
         [[images/sdndiagnostics_start-sdncertificaterotation_certconfig.png]]
         
         >  **ws22ncx.corp.contoso.com** show the node certificates thumbprint
