@@ -8,9 +8,9 @@
 ## Supported Scenarios
 
 The cmdlet support below secenarios:
-1. [**Auto generated self-signed certificate rotation**](#auto-generated-self-signed-certificate) Let the cmdlet generate all needed self-signed certificate and rotate Network Controller. certificates. 
+1. [**Auto generated self-signed certificate rotation**](#auto-generated-self-signed-certificate) Let the cmdlet generate all needed self-signed certificate and rotate Network Controller certificates. 
 2. [**Bring Your Own Certificate**](#bring-your-own-certificate) You can generate your self-signed ceritifcate or request certificate from CA, then use those certificate for rotation. The cmdlet will install the certificates to all Network Controller nodes and seed to other Infrastructure nodes like SDN Mux Servers, SDN hosts. See [Manage Certificates for SDN](https://learn.microsoft.com/en-us/azure-stack/hci/manage/sdn-manage-certs) for the certificate requirements.
-3. [**Use the pre-installed cerificate on Network Controller**](#use-the-pre-installed-certificate-on-network-controller) You can have the required certificates installed on Network Controller nodes and ensure trusted by other Infrastrucure nodes include SDN Mux Servers, SDN hosts. See [Manage Certificates for SDN](https://learn.microsoft.com/en-us/azure-stack/hci/manage/sdn-manage-certs) for the certificate requirements.
+3. [**Use the pre-installed cerificate on Network Controller**](#use-the-pre-installed-certificate-on-network-controller) You can have the required certificates installed on Network Controller nodes and ensure trusted by other Infrastrucure nodes including SDN Mux Servers, SDN hosts. See [Manage Certificates for SDN](https://learn.microsoft.com/en-us/azure-stack/hci/manage/sdn-manage-certs) for the certificate requirements.
 
 ## Auto Generated Self-Signed Certificate
 
