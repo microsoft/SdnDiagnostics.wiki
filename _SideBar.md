@@ -9,7 +9,7 @@
 - [Enable-SdnRasGatewayTracing](Enable-SdnRasGatewayTracing)
 - [Get-SdnApiResource](Get-SdnApiResource)
 - [Get-SdnCertificate](Get-SdnCertificate)
-- [Get-SdnDiagnosticLog](Get-SdnDiagnosticLog)
+- [Get-SdnDiagnosticLog](functions\Get-SdnDiagnosticLog.md)
 - [Get-SdnEventLog](Get-SdnEventLog)
 - [Get-SdnFabricInfrastructureHealth](Get-SdnFabricInfrastructureHealth)
 - [Get-SdnGateway](Get-SdnGateway)
