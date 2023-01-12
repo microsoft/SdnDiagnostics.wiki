@@ -6,7 +6,8 @@ Gets information for all nodes in a Service Fabric cluster for Network Controlle
 ## SYNTAX
 
 ```
-Get-SdnServiceFabricNode [[-NetworkController] <String[]>] [[-Credential] <PSCredential>] [<CommonParameters>]
+Get-SdnServiceFabricNode [[-NetworkController] <String[]>] [[-Credential] <PSCredential>]
+ [[-NodeName] <String>] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -17,6 +18,16 @@ Get-SdnServiceFabricNode [[-NetworkController] <String[]>] [[-Credential] <PSCre
 ### EXAMPLE 1
 ```
 Get-SdnServiceFabricNode -NetworkController 'Prefix-NC01' -Credential (Get-Credential)
+```
+
+### EXAMPLE 2
+```
+Get-SdnServiceFabricNode -NetworkController 'Prefix-NC01' -Credential (Get-Credential) -NodeName 'Prefix-NC02'
+```
+
+### EXAMPLE 3
+```
+Get-SdnServiceFabricNode -NodeName 'Prefix-NC01'
 ```
 
 ## PARAMETERS
@@ -31,7 +42,7 @@ Aliases:
 
 Required: False
 Position: 1
-Default value: $global:SdnDiagnostics.EnvironmentInfo.NetworkController
+Default value: $env:COMPUTERNAME
 Accept pipeline input: False
 Accept wildcard characters: False
 ```
@@ -48,6 +59,22 @@ Aliases:
 Required: False
 Position: 2
 Default value: [System.Management.Automation.PSCredential]::Empty
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -NodeName
+Specifies the name of the Service Fabric node whose information is being returned.
+If not specified, the cmdlet will return information for all the nodes in the cluster.
+
+```yaml
+Type: String
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: 3
+Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
 ```

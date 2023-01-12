@@ -6,8 +6,8 @@ Returns a list of servers from network controller.
 ## SYNTAX
 
 ```
-Get-SdnNetworkControllerNode [[-NetworkController] <String>] [[-Credential] <PSCredential>] [-ServerNameOnly]
- [<CommonParameters>]
+Get-SdnNetworkControllerNode [[-Name] <String>] [[-NetworkController] <String>] [[-Credential] <PSCredential>]
+ [-ServerNameOnly] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -27,6 +27,22 @@ Get-SdnNetworkControllerNode -NetworkController 'NC01' -Credential (Get-Credenti
 
 ## PARAMETERS
 
+### -Name
+Specifies the friendly name of the node for the network controller.
+If not provided, settings are retrieved for all nodes in the deployment.
+
+```yaml
+Type: String
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: 1
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
 ### -NetworkController
 Specifies the name or IP address of the network controller node on which this cmdlet operates.
 The parameter is optional if running on network controller node.
@@ -37,8 +53,8 @@ Parameter Sets: (All)
 Aliases:
 
 Required: False
-Position: 1
-Default value: $(HostName)
+Position: 2
+Default value: $env:COMPUTERNAME
 Accept pipeline input: False
 Accept wildcard characters: False
 ```
@@ -53,7 +69,7 @@ Parameter Sets: (All)
 Aliases:
 
 Required: False
-Position: 2
+Position: 3
 Default value: [System.Management.Automation.PSCredential]::Empty
 Accept pipeline input: False
 Accept wildcard characters: False

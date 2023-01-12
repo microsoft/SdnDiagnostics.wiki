@@ -5,8 +5,19 @@ Returns a list of the certificates within the given certificate store.
 
 ## SYNTAX
 
+### Default (Default)
 ```
-Get-SdnCertificate [-Path] <String> [<CommonParameters>]
+Get-SdnCertificate -Path <String> [<CommonParameters>]
+```
+
+### Thumbprint
+```
+Get-SdnCertificate -Path <String> [-Thumbprint <String>] [<CommonParameters>]
+```
+
+### Subject
+```
+Get-SdnCertificate -Path <String> [-Subject <String>] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -31,7 +42,37 @@ Parameter Sets: (All)
 Aliases:
 
 Required: True
-Position: 1
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -Subject
+{{ Fill Subject Description }}
+
+```yaml
+Type: String
+Parameter Sets: Subject
+Aliases:
+
+Required: False
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -Thumbprint
+{{ Fill Thumbprint Description }}
+
+```yaml
+Type: String
+Parameter Sets: Thumbprint
+Aliases:
+
+Required: False
+Position: Named
 Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
