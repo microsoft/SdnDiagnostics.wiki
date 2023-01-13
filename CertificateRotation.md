@@ -18,15 +18,15 @@ The cmdlet support below secenarios:
     - Start with default option. By default, the certificate generated will be valid for one year.
         ```powershell
         Import-Module -Name SdnDiagnostics -Force
-        Start-SdnCertificateRotation -GenerateCertificate -CertPassword (Get-Credential).Password
+        Start-SdnCertificateRotation -GenerateCertificate -CertPassword (Get-Credential).Password -Credential (Get-Credential)
         ```
     - To specify a different valid period for the auto generated certificate, use `-NotAfter` parameter. Example below showed valid for 5 years.
         ```powershell
         Import-Module -Name SdnDiagnostics -Force
-        Start-SdnCertificateRotation -GenerateCertificate -CertPassword (Get-Credential).Password -NotAfter (Get-Date).AddYears(5)
+        Start-SdnCertificateRotation -GenerateCertificate -CertPassword (Get-Credential).Password -NotAfter (Get-Date).AddYears(5) -Credential (Get-Credential)
         ```
 
-2. When credential prompt, enter the password to protect the generated certificate. The username part can be anything and won't be used. 
+2. There will be two prompts for credential. For 1st credential enter the password to protect the generated certificate. The username part can be anything and won't be used. For 2nd credential, use a credential have admin access to all NetworkController Nodes.
 3. You will receive below warning after certificates generated. Press **Y** to continue. You can avoid any prompt for confirmation by specify `-Force` in `Start-SdnCertificateRotation`
 
     [[images/sdndiagnostics_start-sdncertificaterotation_certconfirm.png]]
@@ -39,10 +39,10 @@ The cmdlet support below secenarios:
 2. Start the cmdlet:
     ```powershell
     Import-Module -Name SdnDiagnostics -Force
-    Start-SdnCertificateRotation -CertPath "<Path where you put your certificates>" -CertPassword (Get-Credential).Password
+    Start-SdnCertificateRotation -CertPath "<Path where you put your certificates>" -CertPassword (Get-Credential).Password -Credential (Get-Credential)
     ```
 
-3. When credential prompt, enter the password to protect the generated certificate. The username part can be anything and won't be used. 
+3. There will be two prompts for credential. For 1st credential enter the password to protect the generated certificate. The username part can be anything and won't be used. For 2nd credential, use a credential have admin access to all NetworkController Nodes.
 4. You will receive below warning after certificates generated. Press **Y** to continue. You can avoid any prompt for confirmation by specify `-Force` in `Start-SdnCertificateRotation`
 
     [[images/sdndiagnostics_start-sdncertificaterotation_certconfirm.png]]
@@ -75,12 +75,12 @@ The cmdlet support below secenarios:
         ```powershell
         $certConfig.NcRestCert = <new certificate thumbprint>
         ```
-3. Start certificate rotation:
+3. Start certificate rotation, enter the credential that have admin access all Network Controller Nodes.
     ```powershell
     Import-Module -Name SdnDiagnostics -Force
-    Start-SdnCertificateRotation -CertRotateConfig $certConfig
+    Start-SdnCertificateRotation -CertRotateConfig $certConfig -Credential (Get-Credential)
     ```
-
+  
 4. You will receive below warning after certificates generated. Press **Y** to continue. You can avoid any prompt for confirmation by specify `-Force` in `Start-SdnCertificateRotation`
 
     [[images/sdndiagnostics_start-sdncertificaterotation_certconfirm.png]]
@@ -89,7 +89,7 @@ The cmdlet support below secenarios:
 
 
 ## Accounts to run PowerShell
-By default, the PowerShell commands in this module will run as the current logon user. Use `-Credential` or `-NcRestCredential` parameter to specify different account. There are two type of accounts used by SDN to authorize access. See [NC Security](https://docs.microsoft.com/en-us/windows-server/networking/sdn/security/nc-security#authorization) for more information.
+There are two types of accounts used by SDN to authorize access. See [NC Security](https://docs.microsoft.com/en-us/windows-server/networking/sdn/security/nc-security#authorization) for more information.
 
 - `-Credential` is used to specify account that have local admin privilege on Network Controller.
 - `-NcRestCredential` is used to specify account that have access NC REST API. It is member of `ClientSecurityGroup` from [`Get-NetworkController`](https://docs.microsoft.com/en-us/powershell/module/networkcontroller/get-networkcontroller?view=windowsserver2019-ps). This account will be used to call REST API to update credential resource with new certificate.
