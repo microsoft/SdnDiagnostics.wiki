@@ -16,7 +16,7 @@ Test-SdnProviderAddressConnectivity [-ProviderAddress] <String[]> [<CommonParame
 
 ### EXAMPLE 1
 ```
-Test-SdnProviderAddressConnectivity -ProviderAddress (Get-SdnProviderAddress -ComputerName 'Server01','Server02')
+Test-SdnProviderAddressConnectivity -ProviderAddress (Get-SdnProviderAddress -ComputerName 'Server01','Server02').ProviderAddress
 ```
 
 ## PARAMETERS
