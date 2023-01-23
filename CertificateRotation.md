@@ -15,7 +15,7 @@ The cmdlet support below secenarios:
 ## Auto Generated Self-Signed Certificate
 
 1. Start the cmdlet:
-    - Start with default option. By default, the certificate generated will be valid for one year.
+    - Start with default option. By default, the certificate generated will be valid for 3 year.
         ```powershell
         Import-Module -Name SdnDiagnostics -Force
         Start-SdnCertificateRotation -GenerateCertificate -CertPassword (Get-Credential).Password -Credential (Get-Credential)
