@@ -30,7 +30,7 @@ The SDN Roles
 Type: SdnRoles
 Parameter Sets: (All)
 Aliases:
-Accepted values: Gateway, NetworkController, Server, SoftwareLoadBalancer
+Accepted values: Gateway, NetworkController, Server, LoadBalancerMux
 
 Required: True
 Position: 1

@@ -75,7 +75,7 @@ The specific SDN role of the local or remote computer(s) that tracing is being e
 Type: SdnRoles
 Parameter Sets: (All)
 Aliases:
-Accepted values: Gateway, NetworkController, Server, SoftwareLoadBalancer
+Accepted values: Gateway, NetworkController, Server, LoadBalancerMux
 
 Required: True
 Position: Named

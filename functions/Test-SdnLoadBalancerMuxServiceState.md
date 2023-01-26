@@ -42,7 +42,7 @@ Aliases:
 
 Required: False
 Position: 1
-Default value: $global:SdnDiagnostics.EnvironmentInfo.SoftwareLoadBalancer
+Default value: $global:SdnDiagnostics.EnvironmentInfo.LoadBalancerMux
 Accept pipeline input: False
 Accept wildcard characters: False
 ```

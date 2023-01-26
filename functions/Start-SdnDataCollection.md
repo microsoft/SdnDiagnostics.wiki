@@ -27,22 +27,22 @@ Start-SdnDataCollection [-NetworkController <String>] [-NcUri <Uri>] -ComputerNa
 
 ### EXAMPLE 1
 ```
-Start-SdnDataCollection -NetworkController 'Contoso-NC01' -Role Gateway,NetworkController,Server,SoftwareLoadBalancer
+Start-SdnDataCollection -NetworkController 'Contoso-NC01' -Role Gateway,NetworkController,Server,LoadBalancerMux
 ```
 
 ### EXAMPLE 2
 ```
-Start-SdnDataCollection -NetworkController 'Contoso-NC01' -Role Gateway,NetworkController,Server,SoftwareLoadBalancer -IncludeLogs
+Start-SdnDataCollection -NetworkController 'Contoso-NC01' -Role Gateway,NetworkController,Server,LoadBalancerMux -IncludeLogs
 ```
 
 ### EXAMPLE 3
 ```
-Start-SdnDataCollection -NetworkController 'Contoso-NC01' -Role Gateway,Server,SoftwareLoadBalancer -IncludeLogs -FromDate (Get-Date).AddHours(-1) -Credential (Get-Credential)
+Start-SdnDataCollection -NetworkController 'Contoso-NC01' -Role Gateway,Server,LoadBalancerMux -IncludeLogs -FromDate (Get-Date).AddHours(-1) -Credential (Get-Credential)
 ```
 
 ### EXAMPLE 4
 ```
-Start-SdnDataCollection -NetworkController 'Contoso-NC01' -Role SoftwareLoadBalancer -IncludeLogs -IncludeNetView
+Start-SdnDataCollection -NetworkController 'Contoso-NC01' -Role LoadBalancerMux -IncludeLogs -IncludeNetView
 ```
 
 ## PARAMETERS
@@ -85,7 +85,7 @@ The specific SDN role(s) to collect configuration state and logs from.
 Type: SdnRoles[]
 Parameter Sets: Role
 Aliases:
-Accepted values: Gateway, NetworkController, Server, SoftwareLoadBalancer
+Accepted values: Gateway, NetworkController, Server, LoadBalancerMux
 
 Required: True
 Position: Named
