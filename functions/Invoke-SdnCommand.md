@@ -6,7 +6,7 @@ Runs commands on local and remote computers.
 ## SYNTAX
 
 ```
-Invoke-SdnCommand [-ComputerName] <String> [-ScriptBlock] <ScriptBlock> [[-Credential] <PSCredential>]
+Invoke-SdnCommand [-ComputerName] <String[]> [-ScriptBlock] <ScriptBlock> [[-Credential] <PSCredential>]
  [<CommonParameters>]
 ```
 
@@ -28,7 +28,7 @@ PS C:\> {{ Add example code here }}
 Type the NetBIOS name, an IP address, or a fully qualified domain name a remote computer.
 
 ```yaml
-Type: String
+Type: String[]
 Parameter Sets: (All)
 Aliases:
 
