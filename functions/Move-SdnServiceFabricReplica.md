@@ -8,13 +8,13 @@ Moves the Service Fabric primary replica of a stateful service partition on Netw
 ### NamedService (Default)
 ```
 Move-SdnServiceFabricReplica [-ApplicationName <String>] [-ServiceName <String>]
- [-NetworkController <String[]>] [-Credential <PSCredential>] [<CommonParameters>]
+ [-NetworkController <String[]>] [-NodeName <String>] [-Credential <PSCredential>] [<CommonParameters>]
 ```
 
 ### NamedServiceTypeName
 ```
 Move-SdnServiceFabricReplica [-ApplicationName <String>] [-ServiceTypeName <String>]
- [-NetworkController <String[]>] [-Credential <PSCredential>] [<CommonParameters>]
+ [-NetworkController <String[]>] [-NodeName <String>] [-Credential <PSCredential>] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -85,6 +85,22 @@ Aliases:
 Required: False
 Position: Named
 Default value: $global:SdnDiagnostics.EnvironmentInfo.NetworkController
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -NodeName
+Specifies the name of a Service Fabric node.
+The cmdlet moves the primary replica to the node that you specify.
+
+```yaml
+Type: String
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: Named
+Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
 ```
