@@ -8,6 +8,7 @@
 - [Disable-SdnRasGatewayTracing](Disable-SdnRasGatewayTracing)
 - [Enable-SdnRasGatewayTracing](Enable-SdnRasGatewayTracing)
 - [Get-SdnApiEndpoint](Get-SdnApiEndpoint)
+- [Get-SdnAuditLog](Get-SdnAuditLog)
 - [Get-SdnCertificate](Get-SdnCertificate)
 - [Get-SdnDiagnosticLog](Get-SdnDiagnosticLog)
 - [Get-SdnEventLog](Get-SdnEventLog)
