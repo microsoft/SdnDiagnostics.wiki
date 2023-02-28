@@ -3,14 +3,13 @@
 
 ## Requirements
 - The cmdlet must run on one of the Network Controller Node. To install, follow [Install SdnDiagnostics Module](https://github.com/microsoft/SdnDiagnostics/wiki#installation)
-- If the certificates used by Network Controllers has been expired. Please DO NOT remove the expired certificate. If the certificate have been removed from all Network Controller Nodes, the Network Controller cluster cannot be recovered. 
 
 ## Supported Scenarios
 
-The cmdlet support below secenarios:
+The cmdlet support below scenarios:
 1. [**Auto generated self-signed certificate rotation**](#auto-generated-self-signed-certificate) Let the cmdlet generate all needed self-signed certificate and rotate Network Controller certificates. 
-2. [**Bring Your Own Certificate**](#bring-your-own-certificate) You can generate your self-signed ceritifcate or request certificate from CA, then use those certificate for rotation. The cmdlet will install the certificates to all Network Controller nodes and seed to other Infrastructure nodes like SDN Mux Servers, SDN hosts. See [Manage Certificates for SDN](https://learn.microsoft.com/en-us/azure-stack/hci/manage/sdn-manage-certs) for the certificate requirements.
-3. [**Use the pre-installed cerificate on Network Controller**](#use-the-pre-installed-certificate-on-network-controller) You can have the required certificates installed on Network Controller nodes and ensure trusted by other Infrastrucure nodes including SDN Mux Servers, SDN hosts. See [Manage Certificates for SDN](https://learn.microsoft.com/en-us/azure-stack/hci/manage/sdn-manage-certs) for the certificate requirements.
+2. [**Bring Your Own Certificate**](#bring-your-own-certificate) You can generate your self-signed certificate or request certificate from CA, then use those certificates for rotation. The cmdlet will install the certificates to all Network Controller nodes and seed to other Infrastructure nodes like SDN Mux Servers, SDN hosts. See [Manage Certificates for SDN](https://learn.microsoft.com/en-us/azure-stack/hci/manage/sdn-manage-certs) for the certificate requirements.
+3. [**Use the pre-installed certificate on Network Controller**](#use-the-pre-installed-certificate-on-network-controller) You can have the required certificates installed on Network Controller nodes and ensure trusted by other Infrastructure nodes including SDN Mux Servers, SDN hosts. See [Manage Certificates for SDN](https://learn.microsoft.com/en-us/azure-stack/hci/manage/sdn-manage-certs) for the certificate requirements.
 
 ## Auto Generated Self-Signed Certificate
 
@@ -42,7 +41,7 @@ The cmdlet support below secenarios:
     Start-SdnCertificateRotation -CertPath "<Path where you put your certificates>" -CertPassword (Get-Credential).Password -Credential (Get-Credential)
     ```
 
-3. There will be two prompts for credential. For 1st credential enter the password to protect the generated certificate. The username part can be anything and won't be used. For 2nd credential, use a credential have admin access to all NetworkController Nodes.
+3. There will be two prompts for credential. For 1st credential enter the password to protect the generated certificate. The username part can be anything and won't be used. For 2nd credential, use a credential have admin access to all Network Controller Nodes.
 4. You will receive below warning after certificates generated. Press **Y** to continue. You can avoid any prompt for confirmation by specify `-Force` in `Start-SdnCertificateRotation`
 
     [[images/sdndiagnostics_start-sdncertificaterotation_certconfirm.png]]
@@ -51,7 +50,7 @@ The cmdlet support below secenarios:
 
 ### Use The Pre-Installed Certificate on Network Controller
 
-1. Install the certificates use the way you prefered on all Network Controller Nodes and ensure they are trusted by other infrastrucutre nodes include SDN Mux Servers and SDN hosts. 
+1. Install the certificates use the way you preferred on all Network Controller Nodes and ensure they are trusted by other infrastructure nodes include SDN Mux Servers and SDN hosts. 
 2. Create certificate rotation configuration:
     - Generate the default certificate rotation configuration
         ```powershell
