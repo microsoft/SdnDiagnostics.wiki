@@ -1,12 +1,12 @@
-# Get-SdnFabricInfrastructureHealth
+# Get-SdnModuleConfiguration
 
 ## SYNOPSIS
-Returns the results that have been saved to cache as part of running Debug-SdnFabricInfrastructure.
+Returns the configuration data related to the sub modules within SdnDiagnostics.
 
 ## SYNTAX
 
 ```
-Get-SdnFabricInfrastructureHealth [[-Name] <String>] [<CommonParameters>]
+Get-SdnModuleConfiguration [-Role] <SdnModules> [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -14,27 +14,25 @@ Get-SdnFabricInfrastructureHealth [[-Name] <String>] [<CommonParameters>]
 
 ## EXAMPLES
 
-### EXAMPLE 1
-```
-Get-SdnFabricInfrastructureHealth
+### Example 1
+```powershell
+PS C:\> {{ Add example code here }}
 ```
 
-### EXAMPLE 2
-```
-Get-SdnFabricInfrastructureHealth -Name 'Test-NetworkControllerServiceState'
-```
+{{ Add example description here }}
 
 ## PARAMETERS
 
-### -Name
-The name of the known issue test.
+### -Role
+The SDN role that you want to return configuration data for.
 
 ```yaml
-Type: String
+Type: SdnModules
 Parameter Sets: (All)
 Aliases:
+Accepted values: Common, Gateway, NetworkController, Server, LoadBalancerMux, Utilities
 
-Required: False
+Required: True
 Position: 1
 Default value: None
 Accept pipeline input: False

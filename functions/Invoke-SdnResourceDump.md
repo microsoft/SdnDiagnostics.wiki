@@ -1,7 +1,7 @@
 # Invoke-SdnResourceDump
 
 ## SYNOPSIS
-Returns a list of gateways from network controller
+Performs API request to all available northbound endpoints for NC and dumps out the resources to json file.
 
 ## SYNTAX
 

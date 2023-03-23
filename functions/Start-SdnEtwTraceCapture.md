@@ -6,7 +6,7 @@ Start ETW Trace capture based on Role
 ## SYNTAX
 
 ```
-Start-SdnEtwTraceCapture [-Role] <SdnRoles> [-OutputDirectory] <FileInfo> [[-Providers] <String>]
+Start-SdnEtwTraceCapture [-Role] <SdnRoles> [[-OutputDirectory] <String>] [[-Providers] <String>]
  [<CommonParameters>]
 ```
 
@@ -44,13 +44,13 @@ Accept wildcard characters: False
 {{ Fill OutputDirectory Description }}
 
 ```yaml
-Type: FileInfo
+Type: String
 Parameter Sets: (All)
 Aliases:
 
-Required: True
+Required: False
 Position: 2
-Default value: None
+Default value: (Get-WorkingDirectory)
 Accept pipeline input: False
 Accept wildcard characters: False
 ```

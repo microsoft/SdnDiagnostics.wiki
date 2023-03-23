@@ -8,13 +8,13 @@ Configures the port profile applied to the virtual machine network interfaces.
 ### Local (Default)
 ```
 Set-SdnVMNetworkAdapterPortProfile -VMName <String> -MacAddress <String> -ProfileId <Guid>
- [-ProfileData <Int16>] [<CommonParameters>]
+ [-ProfileData <Int32>] [<CommonParameters>]
 ```
 
 ### Remote
 ```
 Set-SdnVMNetworkAdapterPortProfile -VMName <String> -MacAddress <String> -ProfileId <Guid>
- [-ProfileData <Int16>] [-HyperVHost <String>] [-Credential <PSCredential>] [<CommonParameters>]
+ [-ProfileData <Int32>] [-HyperVHost <String>] [-Credential <PSCredential>] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -79,7 +79,7 @@ Accept wildcard characters: False
 If ommited, defaults to 1.
 
 ```yaml
-Type: Int16
+Type: Int32
 Parameter Sets: (All)
 Aliases:
 

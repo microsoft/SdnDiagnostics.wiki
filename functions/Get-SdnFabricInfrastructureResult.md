@@ -1,12 +1,12 @@
-# Test-SdnLoadBalancerMuxConfigState
+# Get-SdnFabricInfrastructureResult
 
 ## SYNOPSIS
-Validate that the configurationState and provisioningState is Success
+Returns the results that have been saved to cache as part of running Debug-SdnFabricInfrastructure.
 
 ## SYNTAX
 
 ```
-Test-SdnLoadBalancerMuxConfigState [[-NcUri] <Uri>] [[-NcRestCredential] <PSCredential>] [<CommonParameters>]
+Get-SdnFabricInfrastructureResult [[-Role] <SdnRoles>] [[-Name] <String>] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -16,43 +16,48 @@ Test-SdnLoadBalancerMuxConfigState [[-NcUri] <Uri>] [[-NcRestCredential] <PSCred
 
 ### EXAMPLE 1
 ```
-Test-SdnLoadBalancerMuxConfigState
+Get-SdnFabricInfrastructureResult
 ```
 
 ### EXAMPLE 2
 ```
-Test-SdnLoadBalancerMuxConfigState -NcRestCredential (Get-Credential)
+Get-SdnFabricInfrastructureResult -Role Server
+```
+
+### EXAMPLE 3
+```
+Get-SdnFabricInfrastructureResult -Role Server -Name 'Test-ServiceState'
 ```
 
 ## PARAMETERS
 
-### -NcUri
-Specifies the Uniform Resource Identifier (URI) of the network controller that all Representational State Transfer (REST) clients use to connect to that controller.
+### -Role
+The name of the SDN role that you want to return test results from within the cache.
 
 ```yaml
-Type: Uri
+Type: SdnRoles
 Parameter Sets: (All)
 Aliases:
+Accepted values: Gateway, NetworkController, Server, LoadBalancerMux
 
 Required: False
 Position: 1
-Default value: $Global:SdnDiagnostics.EnvironmentInfo.NcUrl
+Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
 ```
 
-### -NcRestCredential
-Specifies a user account that has permission to access the northbound NC API interface.
-The default is the current user.
+### -Name
+The name of the test results you want to examine.
 
 ```yaml
-Type: PSCredential
+Type: String
 Parameter Sets: (All)
 Aliases:
 
 Required: False
 Position: 2
-Default value: [System.Management.Automation.PSCredential]::Empty
+Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
 ```

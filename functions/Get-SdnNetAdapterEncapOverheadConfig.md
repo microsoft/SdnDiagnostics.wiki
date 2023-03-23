@@ -1,7 +1,7 @@
 # Get-SdnNetAdapterEncapOverheadConfig
 
 ## SYNOPSIS
-Retrieves the EncapOverhead and JumboPacket properties of each network interface attached to vmswitch
+Retrieves the EncapOverhead and JumboPacket properties of each network interface attached to a vfp enabled vmswitch
 
 ## SYNTAX
 

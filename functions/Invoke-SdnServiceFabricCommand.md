@@ -7,7 +7,7 @@ Connects to the service fabric ring that is used by Network Controller.
 
 ```
 Invoke-SdnServiceFabricCommand [[-NetworkController] <String[]>] [[-Credential] <PSCredential>]
- [-ScriptBlock] <ScriptBlock> [<CommonParameters>]
+ [-ScriptBlock] <ScriptBlock> [[-ArgumentList] <Object[]>] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -54,7 +54,9 @@ Accept wildcard characters: False
 ```
 
 ### -ScriptBlock
-A script block containing the service fabric commands to invoke.
+Specifies the commands to run.
+Enclose the commands in braces ({ }) to create a script block.
+When using Invoke-Command to run a command remotely, any variables in the command are evaluated on the remote computer.
 
 ```yaml
 Type: ScriptBlock
@@ -63,6 +65,23 @@ Aliases:
 
 Required: True
 Position: 3
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -ArgumentList
+Supplies the values of parameters for the scriptblock.
+The parameters in the script block are passed by position from the array value supplied to ArgumentList.
+This is known as array splatting.
+
+```yaml
+Type: Object[]
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: 4
 Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False

@@ -5,9 +5,16 @@ Executes a series of fabric validation tests to validate the state and health of
 
 ## SYNTAX
 
+### Role (Default)
 ```
-Debug-SdnFabricInfrastructure [[-NetworkController] <String>] [[-Credential] <PSCredential>]
- [[-NcRestCredential] <PSCredential>] [[-Role] <String>] [<CommonParameters>]
+Debug-SdnFabricInfrastructure [-NetworkController <String>] [-Role <SdnRoles[]>] [-Credential <PSCredential>]
+ [-NcRestCredential <PSCredential>] [<CommonParameters>]
+```
+
+### ComputerName
+```
+Debug-SdnFabricInfrastructure [-NetworkController <String>] -ComputerName <String[]>
+ [-Credential <PSCredential>] [-NcRestCredential <PSCredential>] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -37,8 +44,40 @@ Parameter Sets: (All)
 Aliases:
 
 Required: False
-Position: 1
+Position: Named
 Default value: $(HostName)
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -Role
+The specific SDN role(s) to perform tests and validations for.
+If ommitted, defaults to all roles.
+
+```yaml
+Type: SdnRoles[]
+Parameter Sets: Role
+Aliases:
+Accepted values: Gateway, NetworkController, Server, LoadBalancerMux
+
+Required: False
+Position: Named
+Default value: ('Gateway','LoadBalancerMux','NetworkController','Server')
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -ComputerName
+Type the NetBIOS name, an IP address, or a fully qualified domain name of one or more remote computers.
+
+```yaml
+Type: String[]
+Parameter Sets: ComputerName
+Aliases:
+
+Required: True
+Position: Named
+Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
 ```
@@ -53,7 +92,7 @@ Parameter Sets: (All)
 Aliases:
 
 Required: False
-Position: 2
+Position: Named
 Default value: [System.Management.Automation.PSCredential]::Empty
 Accept pipeline input: False
 Accept wildcard characters: False
@@ -69,23 +108,8 @@ Parameter Sets: (All)
 Aliases:
 
 Required: False
-Position: 3
+Position: Named
 Default value: [System.Management.Automation.PSCredential]::Empty
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
-### -Role
-{{ Fill Role Description }}
-
-```yaml
-Type: String
-Parameter Sets: (All)
-Aliases:
-
-Required: False
-Position: 4
-Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
 ```
