@@ -44,9 +44,6 @@ To help facilitate automated troubleshooting, there are several functions that d
 - `Debug-SdnFabricInfrastructure`: Executes a series of validation tests to check the current state of the environment. To see full list of parameters supported with the function, review https://github.com/microsoft/SdnDiagnostics/wiki/Debug-SdnFabricInfrastructure.
     - Example:
         [[images/sdndiagnostics_debug-sdnfabricinfrastructure_example.png]]
-- `Test-SdnKnownIssue`: Executes a series of checks to look for common issues. To see full list of parameters supported with the function, review https://github.com/microsoft/SdnDiagnostics/wiki/Test-SdnKnownIssue.
-    - Example:
-        [[images/sdndiagnostics_test-sdnknownissue_example.png]]
 - `Start-SdnDataCollection`: Performs automated data collection by gathering the appropriate configuration details and logs for the role(s) or computers specified. This log bundle can then be provided to Microsoft CSS for further review. To see a full list of the parameters supported with the function, review https://github.com/microsoft/SdnDiagnostics/wiki/Start-SdnDataCollection.
     - Example:
         [[images/sdndiagnostics_start-sdndatacollection_example-part1.png]]
