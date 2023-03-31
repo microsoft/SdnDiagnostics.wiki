@@ -12,7 +12,7 @@
 - [Get-SdnCertificate](Get-SdnCertificate)
 - [Get-SdnDiagnosticLog](Get-SdnDiagnosticLog)
 - [Get-SdnEventLog](Get-SdnEventLog)
-- [Get-SdnFabricInfrastructureHealth](Get-SdnFabricInfrastructureHealth)
+- [Get-SdnFabricInfrastructureResult](Get-SdnFabricInfrastructureResult)
 - [Get-SdnGateway](Get-SdnGateway)
 - [Get-SdnGatewayConfigurationState](Get-SdnGatewayConfigurationState)
 - [Get-SdnInfrastructureInfo](Get-SdnInfrastructureInfo)
