@@ -37,15 +37,3 @@ By default, the PowerShell commands in this module will run as the current logon
 - `-NcRestCredential` is used to specify account that have access NC REST API. It is member of `ClientSecurityGroup` from [`Get-NetworkController`](https://docs.microsoft.com/en-us/powershell/module/networkcontroller/get-networkcontroller?view=windowsserver2019-ps)
 
 Example usage of the two credential can be found at [Get-SdnInfrastructureInfo](https://github.com/microsoft/SdnDiagnostics/wiki/Get-SdnInfrastructureInfo)
-
-## Basic Troubleshooting
-To help facilitate automated troubleshooting, there are several functions that do the bulk of the work.
-- `Get-SdnInfrastructureInfo`: Connects to Network Controller to then learn about the underlying SDN fabric. This information is then stored into a global cache `$Global:SdnDiagnostics.EnvironmentInfo` that can be referenced later. Other functions will also leverage this cache as well to simplify the overall user experience. To see full list of parameters supported with the function, review https://github.com/microsoft/SdnDiagnostics/wiki/Get-SdnInfrastructureInfo.
-- `Debug-SdnFabricInfrastructure`: Executes a series of validation tests to check the current state of the environment. To see full list of parameters supported with the function, review https://github.com/microsoft/SdnDiagnostics/wiki/Debug-SdnFabricInfrastructure.
-    - Example:
-        [[images/sdndiagnostics_debug-sdnfabricinfrastructure_example.png]]
-- `Start-SdnDataCollection`: Performs automated data collection by gathering the appropriate configuration details and logs for the role(s) or computers specified. This log bundle can then be provided to Microsoft CSS for further review. To see a full list of the parameters supported with the function, review https://github.com/microsoft/SdnDiagnostics/wiki/Start-SdnDataCollection.
-    - Example:
-        [[images/sdndiagnostics_start-sdndatacollection_example-part1.png]]
-        [[images/sdndiagnostics_start-sdndatacollection_example-part2.png]]
-
