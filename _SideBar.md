@@ -1,7 +1,7 @@
 ﻿# Documentation
 - [Home](Home)
 - [Certificate Rotation](CertificateRotation)
-- [Basic Troubleshooting and Data Collection](Basic Troubleshooting and Data Collection)
+- [Basic Troubleshooting and Data Collection](Basic-Troubleshooting-and-Data-Collection)
 ## Functions
 - [Clear-SdnWorkingDirectory](Clear-SdnWorkingDirectory)
 - [Convert-SdnEtwTraceToTxt](Convert-SdnEtwTraceToTxt)
