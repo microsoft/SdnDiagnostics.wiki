@@ -3,7 +3,7 @@ Troubleshooting of SDN environment can be complex, as there is extensive areas t
 
 - `Get-SdnInfrastructureInfo`: Connects to Network Controller to then learn about the underlying SDN fabric. This information is then stored into a global cache `$Global:SdnDiagnostics.EnvironmentInfo` that can be referenced later. Other functions will also leverage this cache as well to simplify the overall user experience. You can also use the alias `Get-SdnEnvironmentInfo`. To see full list of parameters supported with the function, review https://github.com/microsoft/SdnDiagnostics/wiki/Get-SdnInfrastructureInfo.
 
-- `Debug-SdnFabricInfrastructure`: Executes a series of validation tests to check the current state of the environment. To see full list of parameters supported with the function, review https://github.com/microsoft/SdnDiagnostics/wiki/Debug-SdnFabricInfrastructure.
+- `Debug-SdnFabricInfrastructure`: Executes a series of validation tests to check the current state of the environment. This is a great starting point to ensure everything related to the fabric is healthy before doing deeper level investigations into resources. To see full list of parameters supported with the function, review https://github.com/microsoft/SdnDiagnostics/wiki/Debug-SdnFabricInfrastructure.
     - Example:
         [[images/sdndiagnostics_debug-sdnfabricinfrastructure_example.png]]
 
