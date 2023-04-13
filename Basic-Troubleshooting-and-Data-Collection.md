@@ -14,7 +14,7 @@ Once you have performed `Debug-SdnFabricInfrastructure`, you can review the resu
 
 To see full list of parameters supported with each function, review https://github.com/microsoft/SdnDiagnostics/wiki/Debug-SdnFabricInfrastructure and https://github.com/microsoft/SdnDiagnostics/wiki/Get-SdnFabricInfrastructureResult.
 
-### Start-SdnDataCollectio
+### Start-SdnDataCollection
 `Start-SdnDataCollection` asists customers and engineers with an automated data collection process. The function will determine the fabric information and collect the appropriate configuration details and logs for the role(s) or computers specified. This log bundle can then be provided to Microsoft CSS for further review. To see a full list of the parameters supported with the function, review https://github.com/microsoft/SdnDiagnostics/wiki/Start-SdnDataCollection.
 
 [[images/sdndiagnostics_start-sdndatacollection_example-part1.png]]
