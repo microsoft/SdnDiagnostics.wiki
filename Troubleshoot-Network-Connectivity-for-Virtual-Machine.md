@@ -7,17 +7,16 @@ When working with Windows Software Defined Networking, there are three planes th
 - **Control Plane**: This is Network Controllers and the related micro-services. The micro-services within Network Controller are responsible for configuring and maintaining the goal state of the resources within the dataplane. The Southbound API (SB API) is used to detect configurations, discover devices, and gather other information about your network. In addition, the Network Controller uses this to push configuration changes that you make via the Management plane.
 - **Data Plane**: This is the Hypervisor layer in which the resources are deployed and configured. 
 
-When troubleshooting, you need to work with the different planes to isolate where the problem may reside.
-
-### Validate Control Plane
 After deployment of your resource, we first need to check the provisioningState and configurationState of the resources within NC NB API.
 - **provisioningState**: This is an indication of the state of the resource within Network Controller. If this resource provisioning failed, then investigation should be pursued within the control plane to understand why Network Controller was not able to allocate the resource.
 - **configurationState**: This is the goal state reported by NCHostAgent to Network Controller. If this configuration state is reporting failures, then investigation would occur within the Dataplane to understand why NCHostAgent or Virtual Filtering Platform (VFP) was not able to program the resource.
 
-1. Verify the NetworkInterface is reporting Success
+### Validate Control Plane
+
+1. Verify the resource with `NetworkInterfaces` is reporting Success
 ```powershell
 $resource = Get-SdnResource -NcUri https://ncnorthbound.sdn.lab -Resource NetworkInterfaces -ResourceId Contoso-VM1_Net_Adapter_0
-$resource. Properties
+$resource.properties
 ```
 ![image](https://user-images.githubusercontent.com/18577812/233476074-e6fc6a7f-534c-4a67-a766-3b9607654317.png)
 
@@ -34,6 +33,24 @@ $resource.properties.ipConfigurations
 |Success|Success|[Validate Data Plane](#validate-data-plane)
 
 ### Validate Data Plane
+To determine which hypervisor host to examine, look within properties field of the `NetworkInterfaces` object.
+```powershell
+$resource.properties.server.resourceRef
+```
+Taking this value, you can then cross-reference with the `Servers`
+```powershell
+$server = Get-SdnResource -NcUri https://ncnorthbound.sdn.lab -ResourceRef $resource.properties.server.resourceRef
+$server.properties.managementAddresses
+```
+
+![image](https://user-images.githubusercontent.com/18577812/233488442-d2b0ea6a-5395-456c-b4c4-f8f761c0d3ac.png)
+> NOTE: You may see multiple values returned under managementAddresses, as there will be a unique object for x509Certificate and UsernamePassword credential types. This may be FQDN or IPAddress of the hypervisor host used for management purposes.
+
+Once you have located the hypervisor host that the virtual machine resides on that is using the network interface, connect to the host.
+1. Verify that the port profile has been configured and enabled. ProfileId should be the same as the InstanceID of the resource within `NetworkInterfaces` and ProfileData should be set to 1 (enabled).
+![image](https://user-images.githubusercontent.com/18577812/233489408-5f8c5a8f-a8a7-44ac-9d12-40d1cc3521eb.png)
+    - If the ProfileID or ProfileData is not set correctly, then Virtual Filtering Platform (VFP) will not be aware that the network adapter should be managed by Network Controller. To correct this, leverage []()
+
 
 ## Confirm the Operating System
 Your virtual machine and corresponding operating system typically have no knowledge they are hosted on a hypervisor platform. This is critical to keep in mind, as normal boot operations such as DHCP are important for SDN to provide the appropriate network configuration to the guest OS. Post boot, the client OS should perform DORA as part of DHCP. In this scenario, a DHCP Proxy acts as a DHCP server within the vSwitch to perform the DORA process and provide the guest OS an IP address, in conjunction with other related configuration settings via DHCP Options.
