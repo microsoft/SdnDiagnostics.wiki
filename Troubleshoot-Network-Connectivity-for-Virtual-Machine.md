@@ -29,11 +29,21 @@ $resource.properties.ipConfigurations
 
 |ProvisioningState|ConfigurationState|Next Steps
 |-|-|-|
-|Failed|--|Refer to [Examine Network Controller Logs](Pending)
+|Failed|--|[Examine Network Controller Logs]()
 |Success|Failed|[Validate Data Plane](#validate-data-plane)
 |Success|Success|[Validate Data Plane](#validate-data-plane)
 
 ### Validate Data Plane
+
+## Confirm the Operating System
+Your virtual machine and corresponding operating system typically have no knowledge they are hosted on a hypervisor platform. This is critical to keep in mind, as normal boot operations such as DHCP are important for SDN to provide the appropriate network configuration to the guest OS. Post boot, the client OS should perform DORA as part of DHCP. In this scenario, a DHCP Proxy acts as a DHCP server within the vSwitch to perform the DORA process and provide the guest OS an IP address, in conjunction with other related configuration settings via DHCP Options.
+
+See [RFC 2131](https://www.rfc-editor.org/rfc/rfc2131) for more details on DHCP.
+
+1. Ensure that the guest OS is fully booted and operational. If not, then troubleshoot the guest OS.
+2. Verify that the network interface within the guest OS is set to Dynamic (DHCP)
+ - Like Azure, you should not configure a static IP address within the virtual machine OS, unless for specific reasons. Even then, there are considerations that must be followed. See [Configure IP addresses for an Azure network interface](https://learn.microsoft.com/en-us/azure/virtual-network/ip-services/virtual-network-network-interface-addresses?tabs=nic-address-portal#private) for additional guidance.
+
 
 ## Network Security Groups
 
