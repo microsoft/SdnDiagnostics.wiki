@@ -2,6 +2,8 @@
 - [Home](Home)
 - [Certificate Rotation](CertificateRotation)
 - [Basic Troubleshooting and Data Collection](Basic-Troubleshooting-and-Data-Collection)
+# Troubleshooting Guides
+- [Troubleshoot Network Connectivity for VM](Troubleshoot-Network-Connectivity-for-Virtual-Machine)
 ## Functions
 - [Clear-SdnWorkingDirectory](Clear-SdnWorkingDirectory)
 - [Convert-SdnEtwTraceToTxt](Convert-SdnEtwTraceToTxt)
