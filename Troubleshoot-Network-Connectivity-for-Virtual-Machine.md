@@ -49,7 +49,8 @@ $server.properties.managementAddresses
 Once you have located the hypervisor host that the virtual machine resides on that is using the network interface, connect to the host.
 1. Verify that the port profile has been configured and enabled. ProfileId should be the same as the InstanceID of the resource within `NetworkInterfaces` and ProfileData should be set to 1 (enabled).
 ![image](https://user-images.githubusercontent.com/18577812/233489408-5f8c5a8f-a8a7-44ac-9d12-40d1cc3521eb.png)
-    - If the ProfileID or ProfileData is not set correctly, then Virtual Filtering Platform (VFP) will not be aware that the network adapter should be managed by Network Controller. To correct this, leverage [Set-SdnVMNetworkAdapterPortProfile](https://github.com/microsoft/SdnDiagnostics/wiki/Set-SdnVMNetworkAdapterPortProfile) to configure this.
+
+- If the ProfileID or ProfileData is not set correctly, then Virtual Filtering Platform (VFP) will not be aware that the network adapter should be managed by Network Controller. To correct this, leverage [Set-SdnVMNetworkAdapterPortProfile](https://github.com/microsoft/SdnDiagnostics/wiki/Set-SdnVMNetworkAdapterPortProfile) to configure this.
 ```powershell
 Set-SdnVMNetworkAdapterPortProfile -VMName 'Contoso-VM1' -MacAddress 001DD8B71C16 -ProfileId 6b798741-5583-4fb5-a96e-a2eaf9a7ff8e
 ```
