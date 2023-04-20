@@ -46,15 +46,10 @@ $server.properties.managementAddresses
 ![image](https://user-images.githubusercontent.com/18577812/233488442-d2b0ea6a-5395-456c-b4c4-f8f761c0d3ac.png)
 > NOTE: You may see multiple values returned under managementAddresses, as there will be a unique object for x509Certificate and UsernamePassword credential types. This may be FQDN or IPAddress of the hypervisor host used for management purposes.
 
-Once you have located the hypervisor host that the virtual machine resides on that is using the network interface, connect to the host. Verify that the port profile has been configured and enabled. ProfileId should be the same as the InstanceID of the resource within `NetworkInterfaces` and ProfileData should be set to 1 (enabled).
+Once you have located the hypervisor host that the virtual machine resides on that is using the network interface, connect to the host. Verify that the port profile settings are correct. If the settings are not correct, then Virtual Filtering Platform (VFP) will not be able to manage or configure policy for the adapter correctly.
 ![image](https://user-images.githubusercontent.com/18577812/233489408-5f8c5a8f-a8a7-44ac-9d12-40d1cc3521eb.png)
 
-If the ProfileID or ProfileData is not set correctly, then Virtual Filtering Platform (VFP) will not be aware that the network adapter should be managed by Network Controller. To correct this, leverage [Set-SdnVMNetworkAdapterPortProfile](https://github.com/microsoft/SdnDiagnostics/wiki/Set-SdnVMNetworkAdapterPortProfile) to configure this.
-```powershell
-# ProfileId should match the instanceID value of the NetworkInterface object from Network Controller
-Set-SdnVMNetworkAdapterPortProfile -VMName 'Contoso-VM1' -MacAddress 001DD8B71C16 -ProfileId 6b798741-5583-4fb5-a96e-a2eaf9a7ff8e
-```
-If for any reason the MacAddress returned does not match what is in `NetworkInterfaces` for the resource, then you will need to use Hyper-V commands to update the MAC address.
+If the MacAddress returned does not match what is in `NetworkInterfaces` for the resource, then you will need to use Hyper-V commands to update the MAC address.
 ```powershell
 # StaticMacAddress should match the MacAddress for the network interface within Network Controller
 $adapter = Get-VMNetworkAdapter -VMName 'Contoso-VM1'
@@ -62,11 +57,18 @@ Set-VMNetworkAdapter -VMNetworkAdapter $adapter -StaticMacAddress '00-1D-D8-B7-1
 ```
 > NOTE: If you have multiple adapters associated with the virtual machine, you will need to specify the specific adapter.
 
+ProfileId should be the same as the InstanceID of the resource within `NetworkInterfaces` and ProfileData should be set to 1 (enabled). If the PortProfile or ProfileId are not set correctly, leverage [Set-SdnVMNetworkAdapterPortProfile](https://github.com/microsoft/SdnDiagnostics/wiki/Set-SdnVMNetworkAdapterPortProfile) to configure this.
+```powershell
+# ProfileId should match the instanceID value of the NetworkInterface object from Network Controller
+Set-SdnVMNetworkAdapterPortProfile -VMName 'Contoso-VM1' -MacAddress 001DD8B71C16 -ProfileId 6b798741-5583-4fb5-a96e-a2eaf9a7ff8e
+```
+
 Check the VFP port state of the resource. This may include useful statistics related to port that is associated with the virtual network adapter, such as Bytes Sent/Received and Ingress/Egress counters. If you see an equal amount of traffic in/out, then it's an indication that traffic is flowing from a datapath perspective.
- ```powershell
- Get-SdnVfpVmSwitchPort -PortName CBCCB203-5576-4070-B1F1-B84E2F83CAF6
- ```
-  
+```powershell
+Get-SdnVfpVmSwitchPort -PortName CBCCB203-5576-4070-B1F1-B84E2F83CAF6
+```
+
+If you made any changes in this section, you will want to re-check the configurationState of the network interface using the steps from [Validate Control Plane](#validate-control-plane) to re-query the NB API.
 
 ## Confirm the Operating System
 Your virtual machine and corresponding operating system typically have no knowledge they are hosted on a hypervisor platform. This is critical to keep in mind, as normal boot operations such as DHCP are important for SDN to provide the appropriate network configuration to the guest OS. Post boot, the client OS should perform DORA as part of DHCP. In this scenario, a DHCP Proxy acts as a DHCP server within the vSwitch to perform the DORA process and provide the guest OS an IP address, in conjunction with other related configuration settings via DHCP Options.
