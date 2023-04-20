@@ -1,5 +1,5 @@
 ## Description
-In this troubleshooting guide, we will focus on troubleshooting connectivity of a private IP address of a resource. This will cover east/west traffic, within the Virtual Network, across Virtual Network peering and Virtual Gateways.
+In this troubleshooting guide, we will focus on troubleshooting connectivity of a private IP address of a resource. 
 
 ## Validate Configuration State
 When working with Windows Software Defined Networking, there are three planes that you should be aware of:
@@ -82,6 +82,5 @@ See [RFC 2131](https://www.rfc-editor.org/rfc/rfc2131) for more details on DHCP.
 4. Ensure there are no firewall or anti-virus rules that would be blocking traffic
 
 ## Network Security Groups
-
 
 ## Data Collection
