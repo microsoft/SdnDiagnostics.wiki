@@ -1,5 +1,3 @@
-> IN PROGRESS
-
 ## Description
 In this troubleshooting guide, we will focus on troubleshooting connectivity of a private IP address of a resource.
 
