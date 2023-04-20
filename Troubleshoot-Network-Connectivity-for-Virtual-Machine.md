@@ -42,7 +42,7 @@ See [RFC 2131](https://www.rfc-editor.org/rfc/rfc2131) for more details on DHCP.
 
 1. Ensure that the guest OS is fully booted and operational. If not, then troubleshoot the guest OS.
 2. Verify that the network interface within the guest OS is set to Dynamic (DHCP)
-    - Like Azure, you should not configure a static IP address within the virtual machine OS, unless for specific reasons. Even then, there are considerations that must be followed. See [Configure IP addresses for an Azure network interface](https://learn.microsoft.com/en-us/azure/virtual-network/ip-services/virtual-network-network-interface-addresses?tabs=nic-address-portal#private) for additional guidance.
+   - Like Azure, you should not configure a static IP address within the virtual machine OS, unless for specific reasons. Even then, there are considerations that must be followed. See [Configure IP addresses for an Azure network interface](https://learn.microsoft.com/en-us/azure/virtual-network/ip-services/virtual-network-network-interface-addresses?tabs=nic-address-portal#private) for additional guidance.
 
 
 ## Network Security Groups
