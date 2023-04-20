@@ -56,6 +56,7 @@ Set-SdnVMNetworkAdapterPortProfile -VMName 'Contoso-VM1' -MacAddress 001DD8B71C1
 ```
 If for any reason the MacAddress returned does not match what is in `NetworkInterfaces` for the resource, then you will need to use Hyper-V commands to update the MAC address.
 ```powershell
+# StaticMacAddress should match the MacAddress for the network interface within Network Controller
 $adapter = Get-VMNetworkAdapter -VMName 'Contoso-VM1'
 Set-VMNetworkAdapter -VMNetworkAdapter $adapter -StaticMacAddress '00-1D-D8-B7-1C-16'
 ```
