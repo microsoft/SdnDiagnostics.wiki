@@ -20,9 +20,10 @@ $resource.properties
 ```
 ![image](https://user-images.githubusercontent.com/18577812/233476074-e6fc6a7f-534c-4a67-a766-3b9607654317.png)
 
-Verify the ipConfigurations are reporting Success
+Verify the ipConfigurations are reporting Success for provisioningState and configurationState
 ```powershell
 $resource.properties.ipConfigurations
+$resource.properties.ipConfigurations.properties
 ```
 ![image](https://user-images.githubusercontent.com/18577812/233476152-e8337eb4-efd9-42f5-aefc-e82945fcd7f2.png)
 
@@ -30,7 +31,6 @@ $resource.properties.ipConfigurations
 |-|-|-|
 |Failed|--|[Examine Network Controller Logs]()
 |Success|Failed|[Validate Data Plane](#validate-data-plane)
-|Success|Success|[Validate Data Plane](#validate-data-plane)
 
 ### Validate Data Plane
 To determine which hypervisor host to examine, look within properties field of the `NetworkInterfaces` object.
