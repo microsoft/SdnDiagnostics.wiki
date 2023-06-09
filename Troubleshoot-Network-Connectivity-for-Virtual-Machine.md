@@ -68,6 +68,16 @@ Check the VFP port state of the resource. This may include useful statistics rel
 Get-SdnVfpVmSwitchPort -PortName CBCCB203-5576-4070-B1F1-B84E2F83CAF6
 ```
 
+Make sure the port is not blocked. You can enumerate the port state by using 
+```powershell
+Get-SdnVfpPortState -PortId 93F3599A-259F-4CC0-ADF5-2BF663B13630
+```
+
+If you see `Blocked:True` within the output, try and restart NcHostAgent service to see if that resolves the issue.
+```powershell
+Restart-Service -Name NcHostAgent -Force
+```
+
 If you made any changes in this section, you will want to re-check the configurationState of the network interface using the steps from [Validate Control Plane](#validate-control-plane) to re-query the NB API.
 
 ## Confirm the Operating System
