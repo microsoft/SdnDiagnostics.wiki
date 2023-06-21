@@ -6,7 +6,8 @@ Enumerates the layers contained within Virtual Filtering Platform (VFP) for spec
 ## SYNTAX
 
 ```
-Get-SdnVfpPortLayer [-PortId] <Guid> [[-Name] <String>] [<CommonParameters>]
+Get-SdnVfpPortLayer [-PortId] <Guid> [[-Name] <String>] [[-ComputerName] <String>]
+ [[-Credential] <PSCredential>] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -24,10 +25,15 @@ Get-SdnVfpPortLayer
 Get-SdnVfpPortLayer -PortId '2152523D-333F-4082-ADE4-107D8CA75F5B'
 ```
 
+### EXAMPLE 3
+```
+Get-SdnVfpPortLayer -PortId '2152523D-333F-4082-ADE4-107D8CA75F5B' -ComputerName SDN-HOST01 -Credential (Get-Credential)
+```
+
 ## PARAMETERS
 
 ### -PortId
-The Port ID GUID for the network interface.
+The Port ID GUID for the network interface
 
 ```yaml
 Type: Guid
@@ -53,6 +59,38 @@ Aliases:
 Required: False
 Position: 2
 Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -ComputerName
+Type the NetBIOS name, an IP address, or a fully qualified domain name of a remote computer.
+The default is the local computer.
+
+```yaml
+Type: String
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: 3
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -Credential
+Specifies a user account that has permission to perform this action.
+The default is the current user.
+
+```yaml
+Type: PSCredential
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: 4
+Default value: [System.Management.Automation.PSCredential]::Empty
 Accept pipeline input: False
 Accept wildcard characters: False
 ```

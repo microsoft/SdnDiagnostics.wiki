@@ -7,12 +7,14 @@ Enumerates the groups contained within the specific Virtual Filtering Platform (
 
 ### Default (Default)
 ```
-Get-SdnVfpPortGroup -PortId <Guid> -Layer <String> [-Direction <String>] [-Type <String>] [<CommonParameters>]
+Get-SdnVfpPortGroup -PortId <Guid> -Layer <String> [-Direction <String>] [-Type <String>]
+ [-ComputerName <String>] [-Credential <PSCredential>] [<CommonParameters>]
 ```
 
 ### Name
 ```
-Get-SdnVfpPortGroup -PortId <Guid> -Layer <String> [-Name <String>] [<CommonParameters>]
+Get-SdnVfpPortGroup -PortId <Guid> -Layer <String> [-Name <String>] [-ComputerName <String>]
+ [-Credential <PSCredential>] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -28,6 +30,26 @@ Get-SdnVfpPortGroup -PortId '2152523D-333F-4082-ADE4-107D8CA75F5B' -Layer 'SLB_N
 ### EXAMPLE 2
 ```
 Get-SdnVfpPortGroup -PortId '2152523D-333F-4082-ADE4-107D8CA75F5B' -Layer 'SLB_NAT_LAYER' -Name 'SLB_GROUP_NAT_IPv4_IN'
+```
+
+### EXAMPLE 3
+```
+Get-SdnVfpPortGroup -PortId '2152523D-333F-4082-ADE4-107D8CA75F5B' -Layer 'SLB_NAT_LAYER' -Direction 'IN'
+```
+
+### EXAMPLE 4
+```
+Get-SdnVfpPortGroup -PortId '2152523D-333F-4082-ADE4-107D8CA75F5B' -Layer 'SLB_NAT_LAYER' -Type 'IPv4'
+```
+
+### EXAMPLE 5
+```
+Get-SdnVfpPortGroup -PortId '2152523D-333F-4082-ADE4-107D8CA75F5B' -Layer 'SLB_NAT_LAYER' -Direction 'IN' -Type 'IPv4'
+```
+
+### EXAMPLE 6
+```
+Get-SdnVfpPortGroup -PortId '2152523D-333F-4082-ADE4-107D8CA75F5B' -Layer 'SLB_NAT_LAYER' -ComputerName 'RemoteComputer' -Credential (Get-Credential)
 ```
 
 ## PARAMETERS
@@ -105,6 +127,38 @@ Aliases:
 Required: False
 Position: Named
 Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -ComputerName
+Type the NetBIOS name, an IP address, or a fully qualified domain name of a remote computer.
+The default is the local computer.
+
+```yaml
+Type: String
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -Credential
+Specifies a user account that has permission to perform this action.
+The default is the current user.
+
+```yaml
+Type: PSCredential
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: Named
+Default value: [System.Management.Automation.PSCredential]::Empty
 Accept pipeline input: False
 Accept wildcard characters: False
 ```

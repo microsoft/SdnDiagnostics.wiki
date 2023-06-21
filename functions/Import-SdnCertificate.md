@@ -1,7 +1,7 @@
 # Import-SdnCertificate
 
 ## SYNOPSIS
-Imports certificates and private keys from a Personal Information Exchange (PFX) file to the destination store.
+Imports certificates (CER) and private keys from a Personal Information Exchange (PFX) file to the destination store.
 
 ## SYNTAX
 
@@ -28,7 +28,7 @@ Import-SdnCertificate -FilePath c:\certs\cert.pfx -CertStore Cert:\LocalMachine\
 ## PARAMETERS
 
 ### -FilePath
-Specifies the full path to the PFX file of the secured file.
+Specifies the full path to the PFX or CER file.
 
 ```yaml
 Type: String

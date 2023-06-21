@@ -7,24 +7,30 @@ Returns a list of ports from within virtual filtering platform.
 
 ### Default (Default)
 ```
-Get-SdnVfpVmSwitchPort [[-ComputerName] <String[]>] [[-Credential] <PSCredential>] [<CommonParameters>]
+Get-SdnVfpVmSwitchPort [-ComputerName <String[]>] [-Credential <PSCredential>] [<CommonParameters>]
 ```
 
 ### Port
 ```
-Get-SdnVfpVmSwitchPort [[-PortName] <String>] [[-ComputerName] <String[]>] [[-Credential] <PSCredential>]
+Get-SdnVfpVmSwitchPort [-PortName <String>] [-ComputerName <String[]>] [-Credential <PSCredential>]
  [<CommonParameters>]
 ```
 
 ### VMID
 ```
-Get-SdnVfpVmSwitchPort [[-VMID] <String>] [[-ComputerName] <String[]>] [[-Credential] <PSCredential>]
+Get-SdnVfpVmSwitchPort [-VMID <String>] [-ComputerName <String[]>] [-Credential <PSCredential>]
  [<CommonParameters>]
 ```
 
 ### VMName
 ```
-Get-SdnVfpVmSwitchPort [[-VMName] <String>] [[-ComputerName] <String[]>] [[-Credential] <PSCredential>]
+Get-SdnVfpVmSwitchPort [-VMName <String>] [-ComputerName <String[]>] [-Credential <PSCredential>]
+ [<CommonParameters>]
+```
+
+### MacAddress
+```
+Get-SdnVfpVmSwitchPort [-MacAddress <String>] [-ComputerName <String[]>] [-Credential <PSCredential>]
  [<CommonParameters>]
 ```
 
@@ -40,7 +46,7 @@ Get-SdnVfpVmSwitchPort -ComputerName 'Server01','Server02'
 
 ### EXAMPLE 2
 ```
-Get-SdnVfpVmSwitchPort -ComputerName 'Server01','Server02' -Credential (Get-Credential)
+Get-SdnVfpVmSwitchPort -ComputerName 'RemoteComputer' -Credential (Get-Credential)
 ```
 
 ### EXAMPLE 3
@@ -64,7 +70,7 @@ Parameter Sets: Port
 Aliases:
 
 Required: False
-Position: 2
+Position: Named
 Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
@@ -79,7 +85,7 @@ Parameter Sets: VMID
 Aliases:
 
 Required: False
-Position: 3
+Position: Named
 Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
@@ -94,7 +100,22 @@ Parameter Sets: VMName
 Aliases:
 
 Required: False
-Position: 4
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -MacAddress
+The MacAddress of the interface
+
+```yaml
+Type: String
+Parameter Sets: MacAddress
+Aliases:
+
+Required: False
+Position: Named
 Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
@@ -109,7 +130,7 @@ Parameter Sets: (All)
 Aliases:
 
 Required: False
-Position: 5
+Position: Named
 Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
@@ -125,7 +146,7 @@ Parameter Sets: (All)
 Aliases:
 
 Required: False
-Position: 5
+Position: Named
 Default value: [System.Management.Automation.PSCredential]::Empty
 Accept pipeline input: False
 Accept wildcard characters: False

@@ -5,8 +5,14 @@ Retrieves the virtual machine network adapters that are allocated on a hyper-v h
 
 ## SYNTAX
 
+### Local (Default)
 ```
-Get-SdnVMNetworkAdapter -ComputerName <String[]> [-VmState <VMState>] [-Credential <PSCredential>] [-AsJob]
+Get-SdnVMNetworkAdapter [-VmState <VMState>] [<CommonParameters>]
+```
+
+### Remote
+```
+Get-SdnVMNetworkAdapter [-ComputerName <String[]>] [-VmState <VMState>] [-Credential <PSCredential>] [-AsJob]
  [-PassThru] [-Timeout <Int32>] [<CommonParameters>]
 ```
 
@@ -49,10 +55,10 @@ When the computer is in a different domain than the user, the fully qualified do
 
 ```yaml
 Type: String[]
-Parameter Sets: (All)
+Parameter Sets: Remote
 Aliases:
 
-Required: True
+Required: False
 Position: Named
 Default value: None
 Accept pipeline input: False
@@ -81,7 +87,7 @@ The default is the current user.
 
 ```yaml
 Type: PSCredential
-Parameter Sets: (All)
+Parameter Sets: Remote
 Aliases:
 
 Required: False
@@ -96,7 +102,7 @@ Switch indicating to trigger a background job to perform the operation.
 
 ```yaml
 Type: SwitchParameter
-Parameter Sets: (All)
+Parameter Sets: Remote
 Aliases:
 
 Required: False
@@ -111,7 +117,7 @@ Switch indicating to wait for background job completes and display results to cu
 
 ```yaml
 Type: SwitchParameter
-Parameter Sets: (All)
+Parameter Sets: Remote
 Aliases:
 
 Required: False
@@ -127,7 +133,7 @@ If omitted, defaults to 600 seconds.
 
 ```yaml
 Type: Int32
-Parameter Sets: (All)
+Parameter Sets: Remote
 Aliases:
 
 Required: False

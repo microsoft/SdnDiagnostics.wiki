@@ -6,23 +6,24 @@ Returns the current VFP port state for a particular port Id.
 ## SYNTAX
 
 ```
-Get-SdnVfpPortState [-PortId] <Guid> [<CommonParameters>]
+Get-SdnVfpPortState [-PortName] <Guid> [[-ComputerName] <String>] [[-Credential] <PSCredential>]
+ [<CommonParameters>]
 ```
 
 ## DESCRIPTION
-Executes 'vfpctrl.exe /get-port-state /port $PortId' to return back the current state of the port specified.
+Executes 'vfpctrl.exe /get-port-state /port $port' to return back the current state of the port specified.
 
 ## EXAMPLES
 
 ### EXAMPLE 1
 ```
-Get-SdnVfpPortState -PortId 3DC59D2B-9BFE-4996-AEB6-2589BD20B559
+Get-SdnVfpPortState -PortName 3DC59D2B-9BFE-4996-AEB6-2589BD20B559
 ```
 
 ## PARAMETERS
 
-### -PortId
-The Port ID GUID for the network interface.
+### -PortName
+The port name to return the state for.
 
 ```yaml
 Type: Guid
@@ -32,6 +33,38 @@ Aliases:
 Required: True
 Position: 1
 Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -ComputerName
+Type the NetBIOS name, an IP address, or a fully qualified domain name of a remote computer.
+The default is the local computer.
+
+```yaml
+Type: String
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: 2
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -Credential
+Specifies a user account that has permission to perform this action.
+The default is the current user.
+
+```yaml
+Type: PSCredential
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: 3
+Default value: [System.Management.Automation.PSCredential]::Empty
 Accept pipeline input: False
 Accept wildcard characters: False
 ```

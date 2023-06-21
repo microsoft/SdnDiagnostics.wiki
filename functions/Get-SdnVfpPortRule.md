@@ -6,7 +6,8 @@ Enumerates the rules contained within the specific group within Virtual Filterin
 ## SYNTAX
 
 ```
-Get-SdnVfpPortRule [-PortId] <Guid> [-Layer] <String> [-Group] <String> [[-Name] <String>] [<CommonParameters>]
+Get-SdnVfpPortRule [-PortId] <Guid> [-Layer] <String> [-Group] <String> [[-Name] <String>]
+ [[-ComputerName] <String>] [[-Credential] <PSCredential>] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -83,6 +84,38 @@ Aliases:
 Required: False
 Position: 4
 Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -ComputerName
+Type the NetBIOS name, an IP address, or a fully qualified domain name of a remote computer.
+The default is the local computer.
+
+```yaml
+Type: String
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: 5
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -Credential
+Specifies a user account that has permission to perform this action.
+The default is the current user.
+
+```yaml
+Type: PSCredential
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: 6
+Default value: [System.Management.Automation.PSCredential]::Empty
 Accept pipeline input: False
 Accept wildcard characters: False
 ```

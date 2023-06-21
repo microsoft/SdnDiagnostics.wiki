@@ -6,8 +6,8 @@ Gets the ucast mac remote table results from OVSDB.
 ## SYNTAX
 
 ```
-Get-SdnOvsdbUcastMacRemoteTable [-ComputerName <String[]>] [-Credential <PSCredential>] [-AsJob] [-PassThru]
- [-Timeout <Int32>] [<CommonParameters>]
+Get-SdnOvsdbUcastMacRemoteTable [[-ComputerName] <String[]>] [[-Credential] <PSCredential>]
+ [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -25,21 +25,6 @@ Get-SdnOvsdbUcastMacRemoteTable -ComputerName 'Server01','Server02'
 Get-SdnOvsdbUcastMacRemoteTable -ComputerName 'Server01','Server02' -Credential (Get-Credential)
 ```
 
-### EXAMPLE 3
-```
-Get-SdnOvsdbUcastMacRemoteTable -ComputerName 'Server01','Server02' -AsJob
-```
-
-### EXAMPLE 4
-```
-Get-SdnOvsdbUcastMacRemoteTable -ComputerName 'Server01','Server02' -AsJob -PassThru
-```
-
-### EXAMPLE 5
-```
-Get-SdnOvsdbUcastMacRemoteTable -ComputerName 'Server01','Server02' -AsJob -PassThru -Timeout 600
-```
-
 ## PARAMETERS
 
 ### -ComputerName
@@ -51,7 +36,7 @@ Parameter Sets: (All)
 Aliases:
 
 Required: False
-Position: Named
+Position: 1
 Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
@@ -67,54 +52,8 @@ Parameter Sets: (All)
 Aliases:
 
 Required: False
-Position: Named
+Position: 2
 Default value: [System.Management.Automation.PSCredential]::Empty
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
-### -AsJob
-Switch indicating to trigger a background job to perform the operation.
-
-```yaml
-Type: SwitchParameter
-Parameter Sets: (All)
-Aliases:
-
-Required: False
-Position: Named
-Default value: False
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
-### -PassThru
-Switch indicating to wait for background job completes and display results to current session.
-
-```yaml
-Type: SwitchParameter
-Parameter Sets: (All)
-Aliases:
-
-Required: False
-Position: Named
-Default value: False
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
-### -Timeout
-Specify the timeout duration to wait before job is automatically terminated.
-If omitted, defaults to 300 seconds.
-
-```yaml
-Type: Int32
-Parameter Sets: (All)
-Aliases:
-
-Required: False
-Position: Named
-Default value: 300
 Accept pipeline input: False
 Accept wildcard characters: False
 ```
