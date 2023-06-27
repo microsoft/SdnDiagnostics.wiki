@@ -6,7 +6,7 @@ Returns the results that have been saved to cache as part of running Debug-SdnFa
 ## SYNTAX
 
 ```
-Get-SdnFabricInfrastructureResult [[-Role] <SdnRoles>] [[-Name] <String>] [<CommonParameters>]
+Get-SdnFabricInfrastructureResult [[-Role] <String>] [[-Name] <String>] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -35,10 +35,9 @@ Get-SdnFabricInfrastructureResult -Role Server -Name 'Test-ServiceState'
 The name of the SDN role that you want to return test results from within the cache.
 
 ```yaml
-Type: SdnRoles
+Type: String
 Parameter Sets: (All)
 Aliases:
-Accepted values: Gateway, NetworkController, Server, LoadBalancerMux
 
 Required: False
 Position: 1
