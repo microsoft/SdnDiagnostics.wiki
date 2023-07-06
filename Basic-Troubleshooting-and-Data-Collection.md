@@ -6,8 +6,8 @@ Troubleshooting of SDN environment can be complex, as there are extensive areas 
 
 ### Debug-SdnFabricInfrastructure
 `Debug-SdnFabricInfrastructure` executes a series of validation tests to check the current state of the environment. This is a great starting point to ensure everything related to the fabric is healthy before doing deeper level investigations into resources.
-![2023-07-06_15-47-05](https://github.com/microsoft/SdnDiagnostics/assets/18577812/55500a43-a99e-4b23-83bb-3af62b22ef1b)
 
+https://github.com/microsoft/SdnDiagnostics/assets/18577812/816d993d-b971-4452-b8d4-4070937f4759
 
 Once you have performed `Debug-SdnFabricInfrastructure`, you can review the results by leveraging `Get-SdnFabricInfrastructureResult` to enumerate the results. In addition, iff you run `Start-SdnDataCollection` after performing `Debug-SdnFabricInfrastructure`, the debug summary and detailed report will be collected automatically.
 
