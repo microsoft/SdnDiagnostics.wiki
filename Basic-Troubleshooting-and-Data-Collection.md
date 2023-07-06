@@ -11,7 +11,7 @@ Troubleshooting of SDN environment can be complex, as there are extensive areas 
 
 Once you have performed `Debug-SdnFabricInfrastructure`, you can review the results by leveraging `Get-SdnFabricInfrastructureResult` to enumerate the results. In addition, iff you run `Start-SdnDataCollection` after performing `Debug-SdnFabricInfrastructure`, the debug summary and detailed report will be collected automatically.
 
-![2023-04-13_17-11-23](https://user-images.githubusercontent.com/18577812/231894721-77b23ad2-f65b-4a9e-ba34-859a08cbfa77.gif)
+https://github.com/microsoft/SdnDiagnostics/assets/18577812/60dad4b7-1569-4d0a-9969-22ea2afa3e33
 
 To see full list of parameters supported with each function, review https://github.com/microsoft/SdnDiagnostics/wiki/Debug-SdnFabricInfrastructure and https://github.com/microsoft/SdnDiagnostics/wiki/Get-SdnFabricInfrastructureResult.
 
