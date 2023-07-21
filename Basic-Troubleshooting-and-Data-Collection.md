@@ -1,7 +1,7 @@
 ## Overview
 Troubleshooting of SDN environment can be complex, as there are extensive areas to examine, depending on the resources that you are troubleshooting. To help facilitate automated troubleshooting, there are several functions that do the bulk of the work.
 
-### Get-SdnInfrastructureInfo 
+### Get-SdnInfrastructureInfo
 `Get-SdnInfrastructure` or `Get-SdnEnvironmentInfo` connects to Network Controller to then learn about the underlying SDN fabric. This information is then stored into a global cache `$Global:SdnDiagnostics.EnvironmentInfo` that can be referenced later and is used natively by other functions within the SdnDiagnostics module. To see full list of parameters supported with the function, review https://github.com/microsoft/SdnDiagnostics/wiki/Get-SdnInfrastructureInfo.
 
 ### Debug-SdnFabricInfrastructure
@@ -20,3 +20,5 @@ To see full list of parameters supported with each function, review https://gith
 
 [[images/sdndiagnostics_start-sdndatacollection_example-part1.png]]
 [[images/sdndiagnostics_start-sdndatacollection_example-part2.png]]
+
+For more advanced scenarios for data collection, please refer to [Gather Network Traces and Logs](/Gather-Network-Traces-and-Logs.md).

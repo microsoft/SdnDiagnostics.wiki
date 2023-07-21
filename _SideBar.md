@@ -2,6 +2,7 @@
 - [Home](Home)
 - [Certificate Rotation](CertificateRotation)
 - [Basic Troubleshooting and Data Collection](Basic-Troubleshooting-and-Data-Collection)
+- [Gather Network Traces and Logs](Gather-Network-Traces-and-Logs)
 # Troubleshooting Guides
 - [Troubleshoot Network Connectivity for VM](Troubleshoot-Network-Connectivity-for-Virtual-Machine)
 ## Functions
