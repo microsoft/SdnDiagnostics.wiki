@@ -12,6 +12,7 @@
 - [Debug-SdnFabricInfrastructure](Debug-SdnFabricInfrastructure)
 - [Disable-SdnRasGatewayTracing](Disable-SdnRasGatewayTracing)
 - [Enable-SdnRasGatewayTracing](Enable-SdnRasGatewayTracing)
+- [Enable-SdnVipTrace](Enable-SdnVipTrace)
 - [Get-SdnApiEndpoint](Get-SdnApiEndpoint)
 - [Get-SdnAuditLog](Get-SdnAuditLog)
 - [Get-SdnCertificate](Get-SdnCertificate)
