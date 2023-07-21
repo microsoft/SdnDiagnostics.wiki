@@ -5,8 +5,21 @@ Returns a list of gateways from network controller.
 
 ## SYNTAX
 
+### Default (Default)
 ```
-Get-SdnGateway [-NcUri] <Uri> [[-Credential] <PSCredential>] [-ManagementAddressOnly] [<CommonParameters>]
+Get-SdnGateway -NcUri <Uri> [-Credential <PSCredential>] [-ManagementAddressOnly] [<CommonParameters>]
+```
+
+### ResourceRef
+```
+Get-SdnGateway -NcUri <Uri> -ResourceRef <String> [-Credential <PSCredential>] [-ManagementAddressOnly]
+ [<CommonParameters>]
+```
+
+### ResourceId
+```
+Get-SdnGateway -NcUri <Uri> -ResourceId <String> [-Credential <PSCredential>] [-ManagementAddressOnly]
+ [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -14,12 +27,35 @@ Get-SdnGateway [-NcUri] <Uri> [[-Credential] <PSCredential>] [-ManagementAddress
 
 ## EXAMPLES
 
-### Example 1
-```powershell
-PS C:\> {{ Add example code here }}
+### EXAMPLE 1
+```
+Get-SdnGateway -NcUri 'https://NC.FQDN' -Credential (Get-Credential)
 ```
 
-{{ Add example description here }}
+### EXAMPLE 2
+```
+Get-SdnGateway -NcUri 'https://NC.FQDN' -Credential (Get-Credential) -ManagementAddressOnly
+```
+
+### EXAMPLE 3
+```
+Get-SdnGateway -NcUri 'https://NC.FQDN' -Credential (Get-Credential) -ResourceId 'f5e3b3e0-1b7a-4b9e-8b9e-5b5e3b3e0f5e'
+```
+
+### EXAMPLE 4
+```
+Get-SdnGateway -NcUri 'https://NC.FQDN' -Credential (Get-Credential) -ResourceRef 'gateways/f5e3b3e0-1b7a-4b9e-8b9e-5b5e3b3e0f5e'
+```
+
+### EXAMPLE 5
+```
+Get-SdnGateway -NcUri 'https://NC.FQDN' -Credential (Get-Credential) -ResourceId 'f5e3b3e0-1b7a-4b9e-8b9e-5b5e3b3e0f5e' -ManagementAddressOnly
+```
+
+### EXAMPLE 6
+```
+Get-SdnGateway -NcUri 'https://NC.FQDN' -Credential (Get-Credential) -ResourceRef 'gateways/f5e3b3e0-1b7a-4b9e-8b9e-5b5e3b3e0f5e' -ManagementAddressOnly
+```
 
 ## PARAMETERS
 
@@ -32,7 +68,37 @@ Parameter Sets: (All)
 Aliases:
 
 Required: True
-Position: 1
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -ResourceId
+Specifies the unique identifier for the resource.
+
+```yaml
+Type: String
+Parameter Sets: ResourceId
+Aliases:
+
+Required: True
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -ResourceRef
+Specifies the resource reference for the resource.
+
+```yaml
+Type: String
+Parameter Sets: ResourceRef
+Aliases:
+
+Required: True
+Position: Named
 Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
@@ -48,7 +114,7 @@ Parameter Sets: (All)
 Aliases:
 
 Required: False
-Position: 2
+Position: Named
 Default value: [System.Management.Automation.PSCredential]::Empty
 Accept pipeline input: False
 Accept wildcard characters: False
