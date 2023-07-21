@@ -5,6 +5,7 @@ This troubleshooting guide will cover the basics of understanding what tools are
 - [Network DataPath Troubleshooting](#network-datapath-troubleshooting)
     - [Troubleshooting Virtual Gateway (L3 / GRE / IPsec)](#troubleshooting-virtual-gateway-l3--gre--ipsec)
     - [Troubleshooting Load Balancer VIP or Inbound/Outbound NAT](#troubleshooting-load-balancer-vip-or-inboundoutbound-nat)
+    - [Troubleshooting East/West Traffic Flow](#troubleshooting-eastwest-traffic-flow)
 - [Provisioning or Configuration State Failures](#provisioning-or-configuration-state-failures)
 
 # Network DataPath Troubleshooting
@@ -84,6 +85,8 @@ Once the tracing has completed, you can pick up the trace files manually using [
 ```powershell
 Start-SdnDataCollection -Role NetworkController,Server -IncludeLogs -FromDate (Get-Date).AddHours(-1)
 ```
+
+[Back to the top](#overview)
 
 # Provisioning or Configuration State Failures
 In any scenario where the Network Controller is reporting a state != to Success, you will want to examine the Network Controller logs to understand why it's not able to provision or achieve the desired configuration state.
