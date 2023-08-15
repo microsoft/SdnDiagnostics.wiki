@@ -4,7 +4,7 @@
 - [Basic Troubleshooting and Data Collection](Basic-Troubleshooting-and-Data-Collection)
 # How To Guides:
 - [Gather Network Traces and Logs](Gather-Network-Traces-and-Logs)
-- [Gather SdnDiagnostics logs from large SDN cluster](Gather-SdnDiagnostics-logs-from-large-SDN-cluster)
+- [Gather logs from large SDN clusters](Gather-logs-from-large-SDN-clusters)
 # Troubleshooting Guides
 - [Troubleshoot Network Connectivity for VM](Troubleshoot-Network-Connectivity-for-Virtual-Machine)
 ## Functions
