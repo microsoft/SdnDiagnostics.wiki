@@ -14,5 +14,5 @@ $computers = @()
 $computers += $Global:SdnDiagnostics.EnvironmentInfo.NetworkController # will add all the network controllers
 $computers += 'Host01','Host02' # will add specific computers
 
-Start-SdnDataCollection -ComputerName $computers -IncludeLogs
+Start-SdnDataCollection -ComputerName $computers -IncludeLogs -FromDate (Get-Date).AddHours(-2)
 ```
