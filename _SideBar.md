@@ -3,6 +3,7 @@
 - [Certificate Rotation](CertificateRotation)
 - [Basic Troubleshooting and Data Collection](Basic-Troubleshooting-and-Data-Collection)
 - [Gather Network Traces and Logs](Gather-Network-Traces-and-Logs)
+- [HowTo: Gather SdnDiagnostics logs from large SDN cluster](Gather-SdnDiagnostics-logs-from-large-SDN-cluster)
 # Troubleshooting Guides
 - [Troubleshoot Network Connectivity for VM](Troubleshoot-Network-Connectivity-for-Virtual-Machine)
 ## Functions
