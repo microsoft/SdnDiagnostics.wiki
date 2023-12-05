@@ -6,7 +6,8 @@ Install SdnDiagnostic Module to remote computers if not installed or version mis
 ## SYNTAX
 
 ```
-Install-SdnDiagnostics [-ComputerName] <String[]> [[-Credential] <PSCredential>] [-Force] [<CommonParameters>]
+Install-SdnDiagnostics [-ComputerName] <String[]> [[-Credential] <PSCredential>] [[-Path] <String>] [-Force]
+ [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -56,8 +57,24 @@ Accept pipeline input: False
 Accept wildcard characters: False
 ```
 
+### -Path
+Specifies the path to the module where it should be installed.
+If not specified, the default path will be used.
+
+```yaml
+Type: String
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: 3
+Default value: $Script:SdnDiagnostics_Utilities.Config.DefaultModuleDirectory
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
 ### -Force
-{{ Fill Force Description }}
+Forces a cleanup and re-install of the module on the remote computer.
 
 ```yaml
 Type: SwitchParameter

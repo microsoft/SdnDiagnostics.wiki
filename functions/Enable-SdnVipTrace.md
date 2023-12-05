@@ -6,8 +6,8 @@ Enables network tracing on the SDN fabric infrastructure related to the specifie
 ## SYNTAX
 
 ```
-Enable-SdnVipTrace -VirtualIP <String> -NcUri <Uri> [-NcRestCredential <PSCredential>]
- [-Credential <PSCredential>] [-MaxTraceSize <Int32>] [<CommonParameters>]
+Enable-SdnVipTrace -VirtualIP <String> -NcUri <Uri> [-OutputDirectory <String>]
+ [-NcRestCredential <PSCredential>] [-Credential <PSCredential>] [-MaxTraceSize <Int32>] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -50,6 +50,22 @@ Aliases:
 Required: True
 Position: Named
 Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -OutputDirectory
+Optional.
+Specifies a specific path and folder in which to save the files.
+
+```yaml
+Type: String
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: Named
+Default value: "$(Get-WorkingDirectory)\NetworkTraces"
 Accept pipeline input: False
 Accept wildcard characters: False
 ```

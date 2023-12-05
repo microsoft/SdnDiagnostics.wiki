@@ -6,7 +6,8 @@ Collect the Windows Event Logs for different SDN Roles.
 ## SYNTAX
 
 ```
-Get-SdnEventLog [-Role] <SdnRoles> [-OutputDirectory] <FileInfo> [[-FromDate] <DateTime>] [<CommonParameters>]
+Get-SdnEventLog [-Role] <SdnRoles> [-OutputDirectory] <FileInfo> [[-FromDate] <DateTime>]
+ [[-ToDate] <DateTime>] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -58,8 +59,8 @@ Accept wildcard characters: False
 ```
 
 ### -FromDate
-Optional parameter that allows you to control how many hours worth of logs to retrieve from the system for the roles identified.
-Default is 1 day.
+Determines the start time of what logs to collect.
+If omitted, defaults to the last 1 day.
 
 ```yaml
 Type: DateTime
@@ -69,6 +70,22 @@ Aliases:
 Required: False
 Position: 3
 Default value: (Get-Date).AddDays(-1)
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -ToDate
+Determines the end time of what logs to collect.
+Optional parameter that if ommitted, defaults to current time.
+
+```yaml
+Type: DateTime
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: 4
+Default value: (Get-Date)
 Accept pipeline input: False
 Accept wildcard characters: False
 ```

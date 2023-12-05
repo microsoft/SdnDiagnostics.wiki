@@ -30,7 +30,7 @@ The SDN role that you want to return configuration data for.
 Type: SdnModules
 Parameter Sets: (All)
 Aliases:
-Accepted values: Common, Gateway, NetworkController, Server, LoadBalancerMux, Utilities
+Accepted values: Common, Gateway, LoadBalancerMux, NetworkController, Server, Utilities
 
 Required: True
 Position: 1

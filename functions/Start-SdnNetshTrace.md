@@ -8,14 +8,14 @@ Enables netsh tracing based on pre-configured trace providers.
 ### Local (Default)
 ```
 Start-SdnNetshTrace -Role <SdnRoles> [-OutputDirectory <String>] [-MaxTraceSize <Int32>] [-Capture <String>]
- [-Overwrite <String>] [-Report <String>] [-Providers <String>] [<CommonParameters>]
+ [-Overwrite <String>] [-Correlation <String>] [-Report <String>] [-Providers <String>] [<CommonParameters>]
 ```
 
 ### Remote
 ```
 Start-SdnNetshTrace -Role <SdnRoles> [-OutputDirectory <String>] [-MaxTraceSize <Int32>] [-Capture <String>]
- [-Overwrite <String>] [-Report <String>] [-Providers <String>] [-ComputerName <String[]>]
- [-Credential <PSCredential>] [<CommonParameters>]
+ [-Overwrite <String>] [-Correlation <String>] [-Report <String>] [-Providers <String>]
+ [-ComputerName <String[]>] [-Credential <PSCredential>] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -113,6 +113,23 @@ Aliases:
 Required: False
 Position: Named
 Default value: Yes
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -Correlation
+Optional.
+Specifies whether related events will be correlated and grouped together.
+If unspecified, the default is No.
+
+```yaml
+Type: String
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: Named
+Default value: No
 Accept pipeline input: False
 Accept wildcard characters: False
 ```

@@ -8,7 +8,7 @@ Automated data collection script to pull the current configuration state in conj
 ### Role (Default)
 ```
 Start-SdnDataCollection [-NetworkController <String>] [-NcUri <Uri>] -Role <SdnRoles[]>
- [-OutputDirectory <FileInfo>] [-IncludeNetView] [-IncludeLogs] [-FromDate <DateTime>]
+ [-OutputDirectory <FileInfo>] [-IncludeNetView] [-IncludeLogs] [-FromDate <DateTime>] [-ToDate <DateTime>]
  [-Credential <PSCredential>] [-NcRestCredential <PSCredential>] [-Limit <Int32>] [-ConvertETW <Boolean>]
  [<CommonParameters>]
 ```
@@ -16,7 +16,7 @@ Start-SdnDataCollection [-NetworkController <String>] [-NcUri <Uri>] -Role <SdnR
 ### Computer
 ```
 Start-SdnDataCollection [-NetworkController <String>] [-NcUri <Uri>] -ComputerName <String[]>
- [-OutputDirectory <FileInfo>] [-IncludeNetView] [-IncludeLogs] [-FromDate <DateTime>]
+ [-OutputDirectory <FileInfo>] [-IncludeNetView] [-IncludeLogs] [-FromDate <DateTime>] [-ToDate <DateTime>]
  [-Credential <PSCredential>] [-NcRestCredential <PSCredential>] [-ConvertETW <Boolean>] [<CommonParameters>]
 ```
 
@@ -42,7 +42,7 @@ Start-SdnDataCollection -NetworkController 'Contoso-NC01' -Role Gateway,Server,L
 
 ### EXAMPLE 4
 ```
-Start-SdnDataCollection -NetworkController 'Contoso-NC01' -Role LoadBalancerMux -IncludeLogs -IncludeNetView
+Start-SdnDataCollection -NetworkController 'Contoso-NC01' -Role LoadBalancerMux -IncludeLogs -IncludeNetView -FromDate '2023-08-11 10:00:00 AM' -ToDate '2023-08-11 11:30:00 AM'
 ```
 
 ## PARAMETERS
@@ -157,8 +157,8 @@ Accept wildcard characters: False
 ```
 
 ### -FromDate
-Optional parameter that allows you to control how many hours worth of logs to retrieve from the system for the roles identified.
-If ommitted, defaults to 4 hours.
+Determines the start time of what logs to collect.
+If omitted, defaults to the last 4 hours.
 
 ```yaml
 Type: DateTime
@@ -168,6 +168,22 @@ Aliases:
 Required: False
 Position: Named
 Default value: (Get-Date).AddHours(-4)
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -ToDate
+Determines the end time of what logs to collect.
+Optional parameter that if ommitted, defaults to current time.
+
+```yaml
+Type: DateTime
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: Named
+Default value: (Get-Date)
 Accept pipeline input: False
 Accept wildcard characters: False
 ```

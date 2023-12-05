@@ -7,14 +7,14 @@ Configures the port profile applied to the virtual machine network interfaces.
 
 ### Local (Default)
 ```
-Set-SdnVMNetworkAdapterPortProfile -VMName <String> -MacAddress <String> -ProfileId <Guid>
- [-ProfileData <Int32>] [<CommonParameters>]
+Set-SdnVMNetworkAdapterPortProfile -VMName <String> -MacAddress <String> [-ProfileId <Guid>]
+ [-ProfileData <Int32>] [-HostVmNic] [<CommonParameters>]
 ```
 
 ### Remote
 ```
-Set-SdnVMNetworkAdapterPortProfile -VMName <String> -MacAddress <String> -ProfileId <Guid>
- [-ProfileData <Int32>] [-HyperVHost <String>] [-Credential <PSCredential>] [<CommonParameters>]
+Set-SdnVMNetworkAdapterPortProfile -VMName <String> -MacAddress <String> [-ProfileId <Guid>]
+ [-ProfileData <Int32>] [-HostVmNic] [-HyperVHost <String>] [-Credential <PSCredential>] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -24,7 +24,12 @@ Set-SdnVMNetworkAdapterPortProfile -VMName <String> -MacAddress <String> -Profil
 
 ### EXAMPLE 1
 ```
-Set-SdnVMNetworkAdapterPortProfile -VMName 'TestVM01' -MacAddress 001DD826100E
+-ProfileData 1
+```
+
+### EXAMPLE 2
+```
+Set-SdnVMNetworkAdapterPortProfile -VMName 'TestVM01' -MacAddress 001DD826100E -ProfileData 2
 ```
 
 ## PARAMETERS
@@ -61,15 +66,16 @@ Accept wildcard characters: False
 
 ### -ProfileId
 The InstanceID of the Network Interface taken from Network Controller.
+If ommited, defaults to an empty GUID to enable network connectivity for non-NC managed VMs.
 
 ```yaml
 Type: Guid
 Parameter Sets: (All)
 Aliases:
 
-Required: True
+Required: False
 Position: Named
-Default value: None
+Default value: [System.Guid]::Empty
 Accept pipeline input: False
 Accept wildcard characters: False
 ```
@@ -86,6 +92,22 @@ Aliases:
 Required: False
 Position: Named
 Default value: 1
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -HostVmNic
+Indicates if NIC is a host NIC.
+If ommited, defaults to false.
+
+```yaml
+Type: SwitchParameter
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: Named
+Default value: False
 Accept pipeline input: False
 Accept wildcard characters: False
 ```
