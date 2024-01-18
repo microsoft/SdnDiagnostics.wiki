@@ -7,6 +7,8 @@
 - [Gather logs from large SDN clusters](Gather-logs-from-large-SDN-clusters)
 # Troubleshooting Guides
 - [Troubleshoot Network Connectivity for VM](Troubleshoot-Network-Connectivity-for-Virtual-Machine)
+# Learning
+- [Dynamic vs Static NB Rest API](Dynamic-vs-Static-RestName)
 ## Functions
 - [Clear-SdnWorkingDirectory](Clear-SdnWorkingDirectory)
 - [Convert-SdnEtwTraceToTxt](Convert-SdnEtwTraceToTxt)
