@@ -52,7 +52,7 @@ RestName = "NC.FQDN"
 Within SdnDiagnostics, there is a new cmdlet implemented called `Set-SdnNetworkController` that allows you to specify the `-RestName` or `-RestIPAddress` which will handle the operation to configure Network Controller with the appropriate settings. More information regarding the function can be found [here](Set-SdnNetworkController).
 
 ## Change from RestName to RestIPAddress
-Before performing the update, ensure that the customer has created the Static IP address within their DNS that matches the NB API FQDN. The IP address must be within the same subnet as the existing network controller node(s) and must not be already in use. If the network controller node(s) are using an IP address of xx.xx.xx.24/27, xx.xx.xx.25/27 and xx.xx.xx.26/27, then you would want to use xx.xx.xx.27/27 if (available)
+Before performing the update, ensure that you have created the Static IP address within DNS for what you want the NB API FQDN to resolve to. The IP address must be within the same subnet as the existing network controller node(s) and must not be already in use. If the network controller node(s) are using an IP address of xx.xx.xx.24/27, xx.xx.xx.25/27 and xx.xx.xx.26/27, then you would want to use xx.xx.xx.27/27 if available.
 
 ```powershell
 Set-SdnNetworkController -RestIPAddress 10.127.131.13/25
