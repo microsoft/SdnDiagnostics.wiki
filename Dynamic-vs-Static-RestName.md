@@ -1,5 +1,7 @@
 During deployment, you can specify if using RestName or RestIPAddress which will determine how the NC Northbound API endpoint will be registered into your DNS for name resolution. To determine what you have configured, leverage `Get-NetworkController` on your Network Controller.
 
+![image](images/get-networkcontroller-results.png)
+
 # Dynamic
 If within `Get-NetworkController` you have the RestName populated, you are going to leverage Dynamic DNS. When deploying and leveraging Dynamic DNS, you need to ensure that the instructions in [Plan to deploy Network Controller - Azure Stack HCI | Microsoft Learn](https://learn.microsoft.com/en-us/azure-stack/hci/concepts/network-controller#dynamic-dns-updates) have been followed.
 
@@ -47,7 +49,7 @@ RestName = "NC.FQDN"
 ```
 
 # Changing between Dynamic and Static post deployment
-Within SdnDiagnostics, there is a new cmdlet implemented called `Set-SdnNetworkController` that allows you to specify the `-RestName` or `-RestIPAddress` which will handle the operation to configure Network Controller with the appropriate settings.
+Within SdnDiagnostics, there is a new cmdlet implemented called `Set-SdnNetworkController` that allows you to specify the `-RestName` or `-RestIPAddress` which will handle the operation to configure Network Controller with the appropriate settings. More information regarding the function can be found [here](Set-SdnNetworkController).
 
 ## Change from RestName to RestIPAddress
 Before performing the update, ensure that the customer has created the Static IP address within their DNS that matches the NB API FQDN. The IP address must be within the same subnet as the existing network controller node(s) and must not be already in use. If the network controller node(s) are using an IP address of xx.xx.xx.24/27, xx.xx.xx.25/27 and xx.xx.xx.26/27, then you would want to use xx.xx.xx.27/27 if (available)
@@ -63,5 +65,5 @@ If for any reason you want to switch from static IP address to Dynamic DNS, then
 Set-SdnNetworkController -RestName
 ```
 
-After the operation, you may need to delete the static IP address and ensure that you have performed the steps in 
+After the operation, you may need to delete the static IP address and ensure that you have performed the steps in
 https://learn.microsoft.com/en-us/azure-stack/hci/concepts/network-controller#dynamic-dns-updates to ensure that your environment will allow dynamic DNS registration.
