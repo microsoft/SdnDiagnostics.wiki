@@ -1,6 +1,6 @@
 During deployment, you can specify if using RestName or RestIPAddress which will determine how the NC Northbound API endpoint will be registered into your DNS for name resolution. To determine what you have configured, leverage `Get-NetworkController` on your Network Controller.
 
-![image](images/get-networkcontroller-results.png)
+![image](images/get-networkcontroller-result.png)
 
 # Dynamic
 If within `Get-NetworkController` you have the RestName populated, you are going to leverage Dynamic DNS. When deploying and leveraging Dynamic DNS, you need to ensure that the instructions in [Plan to deploy Network Controller - Azure Stack HCI | Microsoft Learn](https://learn.microsoft.com/en-us/azure-stack/hci/concepts/network-controller#dynamic-dns-updates) have been followed.
