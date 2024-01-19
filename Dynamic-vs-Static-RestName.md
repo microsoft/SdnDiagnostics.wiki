@@ -21,7 +21,10 @@ If within `Get-NetworkController` you have the RestIPAddress populated, you are 
 
 In the decoded SdnDiagnostics.#######.etl file(s) taken from the NC node where ApiService is primary, you would see the following operations:
 ```text
-PENDING
+[Microsoft-Windows-NetworkController-Framework]This instance of API service has added the virtual IP address 10.184.108.12 because of change in role to primary
+[Microsoft-Windows-NetworkController-SDNAPIEvents]0,PRI,FloatingIPUtil.cs#89 Entering CheckForDuplicateAddress
+[Microsoft-Windows-NetworkController-SDNAPIEvents]0,PRI,FloatingIPUtil.cs#98 CheckForDuplicateAddress: IP is good to use
+[Microsoft-Windows-NetworkController-SDNAPIEvents]0,PRI,FloatingIP.cs#293 SetPrimaryIP restarting timer and exiting ...
 ```
 
 # Define Dynamic or Static at Deployment using SdnExpress
