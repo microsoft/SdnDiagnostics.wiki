@@ -27,7 +27,7 @@ PENDING
 # Define Dynamic or Static at Deployment using SdnExpress
 When leveraging SdnExpress to deploy a new SDN environment, you can specify within the configuration .psd1 file what you want to leverage.
 
-> Ensure that you are using the most recent version of SdnExpress as older versions only supported RestName.
+> NOTE: Ensure that you are using the most recent version of SdnExpress as older versions only supported RestName.
 
 ## Deploy by IP Address
 ```powershell
@@ -41,7 +41,7 @@ RestName = "NC.FQDN"
 RestIPAddress = "10.127.131.13/25"
 ```
 
-> You must ensure that the static DNS entry is registered prior to deployment or the deployment will fail.
+> NOTE: You must ensure that the static DNS entry is registered prior to deployment or the deployment will fail.
 
 ## Deploy by Dynamic DNS
 ```powershell
@@ -58,6 +58,9 @@ Before performing the update, ensure that you have created the Static IP address
 ```powershell
 Set-SdnNetworkController -RestIPAddress 10.127.131.13/25
 ```
+
+> NOTE: Operation will take 15 to 20 minutes to complete.
+
 
 https://github.com/microsoft/SdnDiagnostics/assets/18577812/ba6fcee1-cae2-4348-b8d7-aca05e4baabb
 
