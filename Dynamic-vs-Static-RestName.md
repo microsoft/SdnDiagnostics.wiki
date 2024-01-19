@@ -54,9 +54,13 @@ Within SdnDiagnostics, there is a new cmdlet implemented called `Set-SdnNetworkC
 ## Change from RestName to RestIPAddress
 Before performing the update, ensure that you have created the Static IP address within DNS for what you want the NB API FQDN to resolve to. The IP address must be within the same subnet as the existing network controller node(s) and must not be already in use. If the network controller node(s) are using an IP address of xx.xx.xx.24/27, xx.xx.xx.25/27 and xx.xx.xx.26/27, then you would want to use xx.xx.xx.27/27 if available.
 
+
 ```powershell
 Set-SdnNetworkController -RestIPAddress 10.127.131.13/25
 ```
+
+https://github.com/microsoft/SdnDiagnostics/assets/18577812/ba6fcee1-cae2-4348-b8d7-aca05e4baabb
+
 
 ## Change from RestIPAddress to RestName
 If for any reason you want to switch from static IP address to Dynamic DNS, then you can leverage the following command that will revert from using a static IP address and instead will configure the RestName property. This is just a switch parameter, as it will automatically set the RestName to the FQDN of the network controller encryption certificate subject.
