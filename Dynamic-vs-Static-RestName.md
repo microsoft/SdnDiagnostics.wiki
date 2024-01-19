@@ -61,6 +61,11 @@ Set-SdnNetworkController -RestIPAddress 10.127.131.13/25
 
 https://github.com/microsoft/SdnDiagnostics/assets/18577812/ba6fcee1-cae2-4348-b8d7-aca05e4baabb
 
+After you have configured the RestIPAddress, you can then confirm the configuration settings.
+1. Leverage `Get-SdnServiceFabricReplica -ServiceTypeName 'ApiService' -Primary` to locate the primary replica. This is important when running a multi-node NC cluster.
+2. Check the IP configuration details to confirm a secondary IP address has been configured that matches the IP Address and Subnet you specified.
+
+https://github.com/microsoft/SdnDiagnostics/assets/18577812/eca939ea-09b9-45a6-8fd5-711e1afc7a01
 
 ## Change from RestIPAddress to RestName
 If for any reason you want to switch from static IP address to Dynamic DNS, then you can leverage the following command that will revert from using a static IP address and instead will configure the RestName property. This is just a switch parameter, as it will automatically set the RestName to the FQDN of the network controller encryption certificate subject.
