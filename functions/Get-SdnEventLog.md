@@ -6,7 +6,7 @@ Collect the Windows Event Logs for different SDN Roles.
 ## SYNTAX
 
 ```
-Get-SdnEventLog [-Role] <SdnRoles> [-OutputDirectory] <FileInfo> [[-FromDate] <DateTime>]
+Get-SdnEventLog [-Role] <String[]> [-OutputDirectory] <FileInfo> [[-FromDate] <DateTime>]
  [[-ToDate] <DateTime>] [<CommonParameters>]
 ```
 
@@ -31,10 +31,9 @@ Get-SdnEventLog -OutputDirectory "C:\Temp\CSS_SDN" -FromDate (Get-Date).AddHours
 The specific SDN role to collect windows event logs from.
 
 ```yaml
-Type: SdnRoles
+Type: String[]
 Parameter Sets: (All)
 Aliases:
-Accepted values: Gateway, NetworkController, Server, LoadBalancerMux
 
 Required: True
 Position: 1

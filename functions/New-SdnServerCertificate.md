@@ -49,7 +49,7 @@ Aliases:
 
 Required: False
 Position: 2
-Default value: "$(Get-WorkingDirectory)\MuxCert_{0}" -f (Get-FormattedDateTimeUTC)
+Default value: "$(Get-WorkingDirectory)\ServerCert_{0}" -f (Get-FormattedDateTimeUTC)
 Accept pipeline input: False
 Accept wildcard characters: False
 ```

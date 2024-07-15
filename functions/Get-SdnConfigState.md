@@ -1,12 +1,12 @@
-# Get-SdnServerConfigurationState
+# Get-SdnConfigState
 
 ## SYNOPSIS
-Outputs a set of configuration state files for the server role.
+Gets the configuration state of the computer.
 
 ## SYNTAX
 
 ```
-Get-SdnServerConfigurationState [-OutputDirectory] <FileInfo> [<CommonParameters>]
+Get-SdnConfigState [-Role] <String> [-OutputDirectory] <FileInfo> [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -16,13 +16,28 @@ Get-SdnServerConfigurationState [-OutputDirectory] <FileInfo> [<CommonParameters
 
 ### EXAMPLE 1
 ```
-Get-SdnServerConfigurationState -OutputDirectory "C:\Temp\CSS_SDN"
+Get-SdnConfigState -Role Server -OutputDirectory C:\Temp
 ```
 
 ## PARAMETERS
 
+### -Role
+The SDN role of the computer.
+
+```yaml
+Type: String
+Parameter Sets: (All)
+Aliases:
+
+Required: True
+Position: 1
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
 ### -OutputDirectory
-Specifies a specific path and folder in which to save the files.
+The directory to output the configuration state to.
 
 ```yaml
 Type: FileInfo
@@ -30,7 +45,7 @@ Parameter Sets: (All)
 Aliases:
 
 Required: True
-Position: 1
+Position: 2
 Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False

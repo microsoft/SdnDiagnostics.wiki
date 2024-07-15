@@ -1,13 +1,13 @@
 # Get-SdnSlbStateInformation
 
 ## SYNOPSIS
-Generates an aggregated report of Virtual IPs (VIPs) in the environment and their current status as reported by the MUXes.
+Generates an aggregated report of Virtual IPs (VIPs) in the environment and their current status as reported by Software Load Balancer and MUXes.
 
 ## SYNTAX
 
 ```
-Get-SdnSlbStateInformation [-NcUri] <Uri> [[-Credential] <PSCredential>] [[-ExecutionTimeOut] <Int32>]
- [[-PollingInterval] <Int32>] [<CommonParameters>]
+Get-SdnSlbStateInformation [-NcUri] <Uri> [[-VirtualIPAddress] <IPAddress>] [[-Credential] <PSCredential>]
+ [[-ExecutionTimeOut] <Int32>] [[-PollingInterval] <Int32>] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -22,10 +22,15 @@ Get-SdnSlbStateInformation -NcUri "https://nc.contoso.com"
 
 ### EXAMPLE 2
 ```
-Get-SdnSlbStateInformation -NcUri "https://nc.contoso.com" -Credential (Get-Credential)
+Get-SdnSlbStateInformation -NcUri "https://nc.contoso.com" -VirtualIPAddress 41.40.40.1
 ```
 
 ### EXAMPLE 3
+```
+Get-SdnSlbStateInformation -NcUri "https://nc.contoso.com" -Credential (Get-Credential)
+```
+
+### EXAMPLE 4
 ```
 Get-SdnSlbStateInformation -NcUri "https://nc.contoso.com" -ExecutionTimeout 1200
 ```
@@ -33,7 +38,7 @@ Get-SdnSlbStateInformation -NcUri "https://nc.contoso.com" -ExecutionTimeout 120
 ## PARAMETERS
 
 ### -NcUri
-{{ Fill NcUri Description }}
+Specifies the Uniform Resource Identifier (URI) of the network controller that all Representational State Transfer (REST) clients use to connect to that controller.
 
 ```yaml
 Type: Uri
@@ -42,6 +47,22 @@ Aliases:
 
 Required: True
 Position: 1
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -VirtualIPAddress
+Specifies the VIP address to return information for.
+If omitted, returns all VIPs.
+
+```yaml
+Type: IPAddress
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: 2
 Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
@@ -57,7 +78,7 @@ Parameter Sets: (All)
 Aliases:
 
 Required: False
-Position: 2
+Position: 3
 Default value: [System.Management.Automation.PSCredential]::Empty
 Accept pipeline input: False
 Accept wildcard characters: False
@@ -73,7 +94,7 @@ Parameter Sets: (All)
 Aliases:
 
 Required: False
-Position: 3
+Position: 4
 Default value: 600
 Accept pipeline input: False
 Accept wildcard characters: False
@@ -88,7 +109,7 @@ Parameter Sets: (All)
 Aliases:
 
 Required: False
-Position: 4
+Position: 5
 Default value: 5
 Accept pipeline input: False
 Accept wildcard characters: False

@@ -7,7 +7,7 @@ Automated data collection script to pull the current configuration state in conj
 
 ### Role (Default)
 ```
-Start-SdnDataCollection [-NetworkController <String>] [-NcUri <Uri>] -Role <SdnRoles[]>
+Start-SdnDataCollection [-NetworkController <String>] [-NcUri <Uri>] -Role <String[]>
  [-OutputDirectory <FileInfo>] [-IncludeNetView] [-IncludeLogs] [-FromDate <DateTime>] [-ToDate <DateTime>]
  [-Credential <PSCredential>] [-NcRestCredential <PSCredential>] [-Limit <Int32>] [-ConvertETW <Boolean>]
  [<CommonParameters>]
@@ -58,7 +58,7 @@ Aliases:
 
 Required: False
 Position: Named
-Default value: $(HostName)
+Default value: $env:COMPUTERNAME
 Accept pipeline input: False
 Accept wildcard characters: False
 ```
@@ -82,10 +82,9 @@ Accept wildcard characters: False
 The specific SDN role(s) to collect configuration state and logs from.
 
 ```yaml
-Type: SdnRoles[]
+Type: String[]
 Parameter Sets: Role
 Aliases:
-Accepted values: Gateway, NetworkController, Server, LoadBalancerMux
 
 Required: True
 Position: Named

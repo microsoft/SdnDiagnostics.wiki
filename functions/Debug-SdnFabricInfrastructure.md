@@ -7,7 +7,7 @@ Executes a series of fabric validation tests to validate the state and health of
 
 ### Role (Default)
 ```
-Debug-SdnFabricInfrastructure [-NetworkController <String>] [-Role <SdnRoles[]>] [-Credential <PSCredential>]
+Debug-SdnFabricInfrastructure [-NetworkController <String>] [-Role <String[]>] [-Credential <PSCredential>]
  [-NcRestCredential <PSCredential>] [<CommonParameters>]
 ```
 
@@ -55,10 +55,9 @@ The specific SDN role(s) to perform tests and validations for.
 If ommitted, defaults to all roles.
 
 ```yaml
-Type: SdnRoles[]
+Type: String[]
 Parameter Sets: Role
 Aliases:
-Accepted values: Gateway, NetworkController, Server, LoadBalancerMux
 
 Required: False
 Position: Named

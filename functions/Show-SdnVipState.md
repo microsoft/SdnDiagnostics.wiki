@@ -6,7 +6,8 @@
 ## SYNTAX
 
 ```
-Show-SdnVipState [-VirtualIPAddress] <IPAddress> [-Detailed] [<CommonParameters>]
+Show-SdnVipState [-VirtualIPAddress] <IPAddress> [[-Credential] <PSCredential>] [-Detailed]
+ [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -22,6 +23,21 @@ PS C:\> {{ Add example code here }}
 {{ Add example description here }}
 
 ## PARAMETERS
+
+### -Credential
+{{ Fill Credential Description }}
+
+```yaml
+Type: PSCredential
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: 1
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
 
 ### -Detailed
 {{ Fill Detailed Description }}

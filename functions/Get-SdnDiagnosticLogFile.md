@@ -6,8 +6,9 @@ Collect the default enabled logs from SdnDiagnostics folder.
 ## SYNTAX
 
 ```
-Get-SdnDiagnosticLogFile [-LogDir] <String> [-OutputDirectory] <FileInfo> [[-FromDate] <DateTime>]
- [[-ToDate] <DateTime>] [[-ConvertETW] <Boolean>] [[-CleanUpFiles] <Boolean>] [<CommonParameters>]
+Get-SdnDiagnosticLogFile [-LogDir] <String[]> [-OutputDirectory] <DirectoryInfo> [[-FromDate] <DateTime>]
+ [[-ToDate] <DateTime>] [[-ConvertETW] <Boolean>] [[-CleanUpFiles] <Boolean>] [[-FolderNameFilter] <String[]>]
+ [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -36,7 +37,7 @@ Get-SdnDiagnosticLogFile -LogDir "C:\Windows\Tracing\SdnDiagnostics" -FromDate '
 {{ Fill LogDir Description }}
 
 ```yaml
-Type: String
+Type: String[]
 Parameter Sets: (All)
 Aliases:
 
@@ -51,7 +52,7 @@ Accept wildcard characters: False
 Specifies a specific path and folder in which to save the files.
 
 ```yaml
-Type: FileInfo
+Type: DirectoryInfo
 Parameter Sets: (All)
 Aliases:
 
@@ -121,6 +122,21 @@ Aliases:
 Required: False
 Position: 6
 Default value: False
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -FolderNameFilter
+{{ Fill FolderNameFilter Description }}
+
+```yaml
+Type: String[]
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: 7
+Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
 ```

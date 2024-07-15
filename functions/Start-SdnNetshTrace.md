@@ -7,13 +7,13 @@ Enables netsh tracing based on pre-configured trace providers.
 
 ### Local (Default)
 ```
-Start-SdnNetshTrace -Role <SdnRoles> [-OutputDirectory <String>] [-MaxTraceSize <Int32>] [-Capture <String>]
+Start-SdnNetshTrace -Role <String> [-OutputDirectory <String>] [-MaxTraceSize <Int32>] [-Capture <String>]
  [-Overwrite <String>] [-Correlation <String>] [-Report <String>] [-Providers <String>] [<CommonParameters>]
 ```
 
 ### Remote
 ```
-Start-SdnNetshTrace -Role <SdnRoles> [-OutputDirectory <String>] [-MaxTraceSize <Int32>] [-Capture <String>]
+Start-SdnNetshTrace -Role <String> [-OutputDirectory <String>] [-MaxTraceSize <Int32>] [-Capture <String>]
  [-Overwrite <String>] [-Correlation <String>] [-Report <String>] [-Providers <String>]
  [-ComputerName <String[]>] [-Credential <PSCredential>] [<CommonParameters>]
 ```
@@ -39,10 +39,9 @@ Start-SdnNetshTrace -ComputerName (Get-SdnInfrastructureInfo -NetworkController 
 The specific SDN role of the local or remote computer(s) that tracing is being enabled for.
 
 ```yaml
-Type: SdnRoles
+Type: String
 Parameter Sets: (All)
 Aliases:
-Accepted values: Gateway, NetworkController, Server, LoadBalancerMux
 
 Required: True
 Position: Named
@@ -120,7 +119,7 @@ Accept wildcard characters: False
 ### -Correlation
 Optional.
 Specifies whether related events will be correlated and grouped together.
-If unspecified, the default is No.
+If unspecified, the default is Disabled.
 
 ```yaml
 Type: String
@@ -129,7 +128,7 @@ Aliases:
 
 Required: False
 Position: Named
-Default value: No
+Default value: Disabled
 Accept pipeline input: False
 Accept wildcard characters: False
 ```

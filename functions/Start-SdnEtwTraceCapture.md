@@ -6,7 +6,7 @@ Start ETW Trace capture based on Role
 ## SYNTAX
 
 ```
-Start-SdnEtwTraceCapture [-Role] <SdnRoles> [[-OutputDirectory] <String>] [[-Providers] <String>]
+Start-SdnEtwTraceCapture [-Role] <String> [[-OutputDirectory] <String>] [[-Providers] <String>]
  [<CommonParameters>]
 ```
 
@@ -28,10 +28,9 @@ PS C:\> {{ Add example code here }}
 The SDN Roles
 
 ```yaml
-Type: SdnRoles
+Type: String
 Parameter Sets: (All)
 Aliases:
-Accepted values: Gateway, NetworkController, Server, LoadBalancerMux
 
 Required: True
 Position: 1
