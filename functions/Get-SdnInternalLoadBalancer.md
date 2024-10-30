@@ -8,19 +8,19 @@ Performs lookups and joins between OVSDB resources, load balancers and virtual n
 ### Default (Default)
 ```
 Get-SdnInternalLoadBalancer -NcUri <Uri> [-Credential <PSCredential>] [-NcRestCredential <PSCredential>]
- [<CommonParameters>]
+ [-NcRestCertificate <X509Certificate>] [<CommonParameters>]
 ```
 
 ### ProviderAddress
 ```
 Get-SdnInternalLoadBalancer -NcUri <Uri> -ProviderAddress <IPAddress> [-Credential <PSCredential>]
- [-NcRestCredential <PSCredential>] [<CommonParameters>]
+ [-NcRestCredential <PSCredential>] [-NcRestCertificate <X509Certificate>] [<CommonParameters>]
 ```
 
 ### IPAddress
 ```
 Get-SdnInternalLoadBalancer -NcUri <Uri> -IPAddress <IPAddress> [-Credential <PSCredential>]
- [-NcRestCredential <PSCredential>] [<CommonParameters>]
+ [-NcRestCredential <PSCredential>] [-NcRestCertificate <X509Certificate>] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -35,7 +35,7 @@ Get-SdnInternalLoadBalancer -NcUri https://nc.contoso.com -IPAddress 10.10.0.50
 
 ### EXAMPLE 2
 ```
-Get-SdnInternalLoadBalancer -NcUri https://nc.contoso.com -Credential (Get-Credential)
+Get-SdnInternalLoadBalancer -NcUri https://nc.contoso.com -NcRestCredential (Get-Credential)
 ```
 
 ## PARAMETERS
@@ -102,7 +102,7 @@ Accept wildcard characters: False
 ```
 
 ### -NcRestCredential
-Specifies a user account that has permission to query the Network Controller NB API endpoint.
+Specifies a user account that has permission to perform this action against the Network Controller REST API.
 The default is the current user.
 
 ```yaml
@@ -113,6 +113,22 @@ Aliases:
 Required: False
 Position: Named
 Default value: [System.Management.Automation.PSCredential]::Empty
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -NcRestCertificate
+Specifies the client certificate that is used for a secure web request to Network Controller REST API.
+Enter a variable that contains a certificate or a command or expression that gets the certificate.
+
+```yaml
+Type: X509Certificate
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: Named
+Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
 ```

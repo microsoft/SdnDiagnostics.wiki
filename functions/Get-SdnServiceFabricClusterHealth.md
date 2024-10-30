@@ -6,7 +6,7 @@ Gets health information for a Service Fabric cluster from Network Controller.
 ## SYNTAX
 
 ```
-Get-SdnServiceFabricClusterHealth [[-NetworkController] <String[]>] [[-Credential] <PSCredential>]
+Get-SdnServiceFabricClusterHealth [[-NetworkController] <String>] [[-Credential] <PSCredential>]
  [<CommonParameters>]
 ```
 
@@ -26,13 +26,13 @@ Get-SdnServiceFabricClusterHealth -NetworkController 'NC01' -Credential (Get-Cre
 Specifies the name of the network controller node on which this cmdlet operates.
 
 ```yaml
-Type: String[]
+Type: String
 Parameter Sets: (All)
 Aliases:
 
 Required: False
 Position: 1
-Default value: $global:SdnDiagnostics.EnvironmentInfo.NetworkController
+Default value: $env:COMPUTERNAME
 Accept pipeline input: False
 Accept wildcard characters: False
 ```

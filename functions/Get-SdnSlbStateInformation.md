@@ -5,9 +5,16 @@ Generates an aggregated report of Virtual IPs (VIPs) in the environment and thei
 
 ## SYNTAX
 
+### RestCredential (Default)
 ```
-Get-SdnSlbStateInformation [-NcUri] <Uri> [[-VirtualIPAddress] <IPAddress>] [[-Credential] <PSCredential>]
- [[-ExecutionTimeOut] <Int32>] [[-PollingInterval] <Int32>] [<CommonParameters>]
+Get-SdnSlbStateInformation -NcUri <Uri> [-VirtualIPAddress <IPAddress>] [-NcRestCredential <PSCredential>]
+ [-ExecutionTimeOut <Int32>] [-PollingInterval <Int32>] [<CommonParameters>]
+```
+
+### RestCertificate
+```
+Get-SdnSlbStateInformation -NcUri <Uri> [-VirtualIPAddress <IPAddress>] -NcRestCertificate <X509Certificate>
+ [-ExecutionTimeOut <Int32>] [-PollingInterval <Int32>] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -27,7 +34,7 @@ Get-SdnSlbStateInformation -NcUri "https://nc.contoso.com" -VirtualIPAddress 41.
 
 ### EXAMPLE 3
 ```
-Get-SdnSlbStateInformation -NcUri "https://nc.contoso.com" -Credential (Get-Credential)
+Get-SdnSlbStateInformation -NcUri "https://nc.contoso.com" -NcRestCredential (Get-Credential)
 ```
 
 ### EXAMPLE 4
@@ -46,7 +53,7 @@ Parameter Sets: (All)
 Aliases:
 
 Required: True
-Position: 1
+Position: Named
 Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
@@ -62,24 +69,40 @@ Parameter Sets: (All)
 Aliases:
 
 Required: False
-Position: 2
+Position: Named
 Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
 ```
 
-### -Credential
-Specifies a user account that has permission to perform this action.
+### -NcRestCredential
+Specifies a user account that has permission to perform this action against the Network Controller REST API.
 The default is the current user.
 
 ```yaml
 Type: PSCredential
-Parameter Sets: (All)
+Parameter Sets: RestCredential
 Aliases:
 
 Required: False
-Position: 3
+Position: Named
 Default value: [System.Management.Automation.PSCredential]::Empty
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -NcRestCertificate
+Specifies the client certificate that is used for a secure web request to Network Controller REST API.
+Enter a variable that contains a certificate or a command or expression that gets the certificate.
+
+```yaml
+Type: X509Certificate
+Parameter Sets: RestCertificate
+Aliases:
+
+Required: True
+Position: Named
+Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
 ```
@@ -94,7 +117,7 @@ Parameter Sets: (All)
 Aliases:
 
 Required: False
-Position: 4
+Position: Named
 Default value: 600
 Accept pipeline input: False
 Accept wildcard characters: False
@@ -109,7 +132,7 @@ Parameter Sets: (All)
 Aliases:
 
 Required: False
-Position: 5
+Position: Named
 Default value: 5
 Accept pipeline input: False
 Accept wildcard characters: False

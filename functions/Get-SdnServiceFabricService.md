@@ -5,16 +5,22 @@ Gets a list of Service Fabric services from Network Controller.
 
 ## SYNTAX
 
-### NamedService (Default)
+### Default (Default)
 ```
-Get-SdnServiceFabricService [-ApplicationName <String>] [-ServiceName <String>] [-NetworkController <String[]>]
+Get-SdnServiceFabricService [-ApplicationName <String>] [-NetworkController <String>]
  [-Credential <PSCredential>] [<CommonParameters>]
 ```
 
 ### NamedServiceTypeName
 ```
-Get-SdnServiceFabricService [-ApplicationName <String>] [-ServiceTypeName <String>]
- [-NetworkController <String[]>] [-Credential <PSCredential>] [<CommonParameters>]
+Get-SdnServiceFabricService [-ApplicationName <String>] -ServiceTypeName <String> [-NetworkController <String>]
+ [-Credential <PSCredential>] [<CommonParameters>]
+```
+
+### NamedService
+```
+Get-SdnServiceFabricService [-ApplicationName <String>] -ServiceName <String> [-NetworkController <String>]
+ [-Credential <PSCredential>] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -57,7 +63,7 @@ Type: String
 Parameter Sets: NamedService
 Aliases:
 
-Required: False
+Required: True
 Position: Named
 Default value: None
 Accept pipeline input: False
@@ -72,7 +78,7 @@ Type: String
 Parameter Sets: NamedServiceTypeName
 Aliases:
 
-Required: False
+Required: True
 Position: Named
 Default value: None
 Accept pipeline input: False
@@ -83,13 +89,13 @@ Accept wildcard characters: False
 Specifies the name of the network controller node on which this cmdlet operates.
 
 ```yaml
-Type: String[]
+Type: String
 Parameter Sets: (All)
 Aliases:
 
 Required: False
 Position: Named
-Default value: $global:SdnDiagnostics.EnvironmentInfo.NetworkController
+Default value: $env:COMPUTERNAME
 Accept pipeline input: False
 Accept wildcard characters: False
 ```

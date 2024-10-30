@@ -6,7 +6,7 @@ Connects to the service fabric ring that is used by Network Controller.
 ## SYNTAX
 
 ```
-Invoke-SdnServiceFabricCommand [[-NetworkController] <String[]>] [[-Credential] <PSCredential>]
+Invoke-SdnServiceFabricCommand [[-NetworkController] <String>] [[-Credential] <PSCredential>]
  [-ScriptBlock] <ScriptBlock> [[-ArgumentList] <Object[]>] [<CommonParameters>]
 ```
 
@@ -26,7 +26,7 @@ Invoke-SdnServiceFabricCommand -NetworkController 'Prefix-NC01' -Credential (Get
 Specifies the name of the network controller node on which this cmdlet operates.
 
 ```yaml
-Type: String[]
+Type: String
 Parameter Sets: (All)
 Aliases:
 

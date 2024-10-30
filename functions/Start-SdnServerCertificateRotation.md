@@ -8,21 +8,22 @@ Performs a certificate rotation operation for the Servers.
 ### GenerateCertificate (Default)
 ```
 Start-SdnServerCertificateRotation -NetworkController <String> -Credential <PSCredential>
- [-NcRestCredential <PSCredential>] [-GenerateCertificate] -CertPassword <SecureString> [-NotAfter <DateTime>]
- [-Force] [<CommonParameters>]
+ [-NcRestCredential <PSCredential>] [-NcRestCertificate <X509Certificate>] [-GenerateCertificate]
+ -CertPassword <SecureString> [-NotAfter <DateTime>] [-Force] [<CommonParameters>]
 ```
 
 ### CertConfig
 ```
 Start-SdnServerCertificateRotation -NetworkController <String> -Credential <PSCredential>
- [-NcRestCredential <PSCredential>] -CertRotateConfig <Hashtable> [-Force] [<CommonParameters>]
+ [-NcRestCredential <PSCredential>] [-NcRestCertificate <X509Certificate>] -CertRotateConfig <Hashtable>
+ [-Force] [<CommonParameters>]
 ```
 
 ### Pfx
 ```
 Start-SdnServerCertificateRotation -NetworkController <String> -Credential <PSCredential>
- [-NcRestCredential <PSCredential>] -CertPath <String> -CertPassword <SecureString> [-Force]
- [<CommonParameters>]
+ [-NcRestCredential <PSCredential>] [-NcRestCertificate <X509Certificate>] -CertPath <String>
+ -CertPassword <SecureString> [-Force] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -71,7 +72,7 @@ Accept wildcard characters: False
 ```
 
 ### -NcRestCredential
-Specifies a user account that has permission to access the northbound NC API interface.
+Specifies a user account that has permission to perform this action against the Network Controller REST API.
 The default is the current user.
 
 ```yaml
@@ -82,6 +83,22 @@ Aliases:
 Required: False
 Position: Named
 Default value: [System.Management.Automation.PSCredential]::Empty
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -NcRestCertificate
+Specifies the client certificate that is used for a secure web request to Network Controller REST API.
+Enter a variable that contains a certificate or a command or expression that gets the certificate.
+
+```yaml
+Type: X509Certificate
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: Named
+Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
 ```

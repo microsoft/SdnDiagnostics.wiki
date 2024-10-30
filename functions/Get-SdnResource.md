@@ -7,19 +7,20 @@ Invokes a web request to SDN API for the requested resource.
 
 ### InstanceID
 ```
-Get-SdnResource -NcUri <Uri> -InstanceId <String> [-Credential <PSCredential>] [<CommonParameters>]
+Get-SdnResource -NcUri <Uri> -InstanceId <String> [-NcRestCredential <PSCredential>]
+ [-NcRestCertificate <X509Certificate>] [<CommonParameters>]
 ```
 
 ### Resource
 ```
 Get-SdnResource -NcUri <Uri> -Resource <SdnApiResource> [-ResourceId <String>] [-ApiVersion <String>]
- [-Credential <PSCredential>] [<CommonParameters>]
+ [-NcRestCredential <PSCredential>] [-NcRestCertificate <X509Certificate>] [<CommonParameters>]
 ```
 
 ### ResourceRef
 ```
-Get-SdnResource -NcUri <Uri> [-ResourceRef <String>] [-ApiVersion <String>] [-Credential <PSCredential>]
- [<CommonParameters>]
+Get-SdnResource -NcUri <Uri> [-ResourceRef <String>] [-ApiVersion <String>] [-NcRestCredential <PSCredential>]
+ [-NcRestCertificate <X509Certificate>] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -29,12 +30,22 @@ Get-SdnResource -NcUri <Uri> [-ResourceRef <String>] [-ApiVersion <String>] [-Cr
 
 ### EXAMPLE 1
 ```
-Get-SdnResource -Resource PublicIPAddresses
+Get-SdnResource -NcUri "https://nc.$env:USERDNSDOMAIN" -Resource PublicIPAddresses
 ```
 
 ### EXAMPLE 2
 ```
+Get-SdnResource -NcUri "https://nc.$env:USERDNSDOMAIN" -Resource PublicIPAddresses -ResourceId "d9266251-a3ba-4ac5-859e-2c3a7c70352a"
+```
+
+### EXAMPLE 3
+```
 Get-SdnResource -NcUri "https://nc.$env:USERDNSDOMAIN" -ResourceRef "/publicIPAddresses/d9266251-a3ba-4ac5-859e-2c3a7c70352a"
+```
+
+### EXAMPLE 4
+```
+Get-SdnResource -NcUri "https://nc.$env:USERDNSDOMAIN" -ResourceRef "/publicIPAddresses/d9266251-a3ba-4ac5-859e-2c3a7c70352a" -NcRestCredential (Get-Credential)
 ```
 
 ## PARAMETERS
@@ -86,7 +97,7 @@ Accept wildcard characters: False
 ```
 
 ### -ResourceId
-{{ Fill ResourceId Description }}
+Specify the unique ID of the resource.
 
 ```yaml
 Type: String
@@ -101,7 +112,7 @@ Accept wildcard characters: False
 ```
 
 ### -InstanceId
-{{ Fill InstanceId Description }}
+Specify the unique Instance ID of the resource.
 
 ```yaml
 Type: String
@@ -130,8 +141,8 @@ Accept pipeline input: False
 Accept wildcard characters: False
 ```
 
-### -Credential
-Specifies a user account that has permission to perform this action.
+### -NcRestCredential
+Specifies a user account that has permission to perform this action against the Network Controller REST API.
 The default is the current user.
 
 ```yaml
@@ -142,6 +153,22 @@ Aliases:
 Required: False
 Position: Named
 Default value: [System.Management.Automation.PSCredential]::Empty
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -NcRestCertificate
+Specifies the client certificate that is used for a secure web request to Network Controller REST API.
+Enter a variable that contains a certificate or a command or expression that gets the certificate.
+
+```yaml
+Type: X509Certificate
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: Named
+Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
 ```

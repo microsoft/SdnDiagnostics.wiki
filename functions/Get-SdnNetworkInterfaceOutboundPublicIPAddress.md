@@ -5,9 +5,16 @@ Gets the outbound public IP address that is used by a network interface.
 
 ## SYNTAX
 
+### RestCredential (Default)
 ```
-Get-SdnNetworkInterfaceOutboundPublicIPAddress [-NcUri] <Uri> [-ResourceId] <String>
- [[-Credential] <PSCredential>] [<CommonParameters>]
+Get-SdnNetworkInterfaceOutboundPublicIPAddress -NcUri <Uri> -ResourceId <String>
+ [-NcRestCredential <PSCredential>] [<CommonParameters>]
+```
+
+### RestCertificate
+```
+Get-SdnNetworkInterfaceOutboundPublicIPAddress -NcUri <Uri> -ResourceId <String>
+ -NcRestCertificate <X509Certificate> [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -36,7 +43,7 @@ Parameter Sets: (All)
 Aliases:
 
 Required: True
-Position: 1
+Position: Named
 Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
@@ -51,24 +58,40 @@ Parameter Sets: (All)
 Aliases:
 
 Required: True
-Position: 2
+Position: Named
 Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
 ```
 
-### -Credential
-Specifies a user account that has permission to perform this action.
+### -NcRestCredential
+Specifies a user account that has permission to perform this action against the Network Controller REST API.
 The default is the current user.
 
 ```yaml
 Type: PSCredential
-Parameter Sets: (All)
+Parameter Sets: RestCredential
 Aliases:
 
 Required: False
-Position: 3
+Position: Named
 Default value: [System.Management.Automation.PSCredential]::Empty
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -NcRestCertificate
+Specifies the client certificate that is used for a secure web request to Network Controller REST API.
+Enter a variable that contains a certificate or a command or expression that gets the certificate.
+
+```yaml
+Type: X509Certificate
+Parameter Sets: RestCertificate
+Aliases:
+
+Required: True
+Position: Named
+Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
 ```

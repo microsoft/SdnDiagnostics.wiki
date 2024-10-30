@@ -5,9 +5,16 @@ Collects the audit logs for Network Security Groups (NSG) from the hypervisor ho
 
 ## SYNTAX
 
+### RestCredential (Default)
 ```
-Get-SdnAuditLog [[-OutputDirectory] <String>] [-NcUri] <Uri> [[-NcRestCredential] <PSCredential>]
- [[-ComputerName] <String[]>] [[-Credential] <PSCredential>] [<CommonParameters>]
+Get-SdnAuditLog [-OutputDirectory <String>] -NcUri <Uri> [-NcRestCredential <PSCredential>]
+ [-ComputerName <String[]>] [-Credential <PSCredential>] [<CommonParameters>]
+```
+
+### RestCertificate
+```
+Get-SdnAuditLog [-OutputDirectory <String>] -NcUri <Uri> -NcRestCertificate <X509Certificate>
+ [-ComputerName <String[]>] [-Credential <PSCredential>] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -34,7 +41,7 @@ Parameter Sets: (All)
 Aliases:
 
 Required: False
-Position: 1
+Position: Named
 Default value: "$(Get-WorkingDirectory)\AuditLogs"
 Accept pipeline input: False
 Accept wildcard characters: False
@@ -49,30 +56,46 @@ Parameter Sets: (All)
 Aliases:
 
 Required: True
-Position: 2
+Position: Named
 Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
 ```
 
 ### -NcRestCredential
-Specifies a user account that has permission to access the northbound NC API interface.
+Specifies a user account that has permission to perform this action against the Network Controller REST API.
 The default is the current user.
 
 ```yaml
 Type: PSCredential
-Parameter Sets: (All)
+Parameter Sets: RestCredential
 Aliases:
 
 Required: False
-Position: 3
+Position: Named
 Default value: [System.Management.Automation.PSCredential]::Empty
 Accept pipeline input: False
 Accept wildcard characters: False
 ```
 
+### -NcRestCertificate
+Specifies the client certificate that is used for a secure web request to Network Controller REST API.
+Enter a variable that contains a certificate or a command or expression that gets the certificate.
+
+```yaml
+Type: X509Certificate
+Parameter Sets: RestCertificate
+Aliases:
+
+Required: True
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
 ### -ComputerName
-Type the NetBIOS name, an IP address, or a fully qualified domain name of one or more remote compute
+Type the NetBIOS name, an IP address, or a fully qualified domain name of one or more remote computers.
 
 ```yaml
 Type: String[]
@@ -80,14 +103,14 @@ Parameter Sets: (All)
 Aliases:
 
 Required: False
-Position: 4
+Position: Named
 Default value: None
 Accept pipeline input: True (ByValue)
 Accept wildcard characters: False
 ```
 
 ### -Credential
-Specifies a user account that has permission to perform this action.
+Specifies a user account that has permission to access the Computers.
 The default is the current user.
 
 ```yaml
@@ -96,7 +119,7 @@ Parameter Sets: (All)
 Aliases:
 
 Required: False
-Position: 5
+Position: Named
 Default value: [System.Management.Automation.PSCredential]::Empty
 Accept pipeline input: False
 Accept wildcard characters: False

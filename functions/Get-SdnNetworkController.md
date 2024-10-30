@@ -1,7 +1,7 @@
 # Get-SdnNetworkController
 
 ## SYNOPSIS
-Gets network controller application settings.
+Gets network controller application settings from the network controller.
 
 ## SYNTAX
 
@@ -37,7 +37,7 @@ Aliases:
 
 Required: False
 Position: 1
-Default value: $(HostName)
+Default value: $env:COMPUTERNAME
 Accept pipeline input: False
 Accept wildcard characters: False
 ```

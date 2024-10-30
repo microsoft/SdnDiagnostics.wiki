@@ -6,8 +6,8 @@ Gets information for all nodes in a Service Fabric cluster for Network Controlle
 ## SYNTAX
 
 ```
-Get-SdnServiceFabricNode [[-NetworkController] <String[]>] [[-Credential] <PSCredential>]
- [[-NodeName] <String>] [<CommonParameters>]
+Get-SdnServiceFabricNode [[-NetworkController] <String>] [[-Credential] <PSCredential>] [[-NodeName] <String>]
+ [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -36,7 +36,7 @@ Get-SdnServiceFabricNode -NodeName 'Prefix-NC01'
 Specifies the name of the network controller node on which this cmdlet operates.
 
 ```yaml
-Type: String[]
+Type: String
 Parameter Sets: (All)
 Aliases:
 

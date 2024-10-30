@@ -6,8 +6,8 @@ Invokes Get-Netview function on the specified ComputerNames.
 ## SYNTAX
 
 ```
-Invoke-SdnGetNetView [-OutputDirectory] <FileInfo> [[-BackgroundThreads] <Int32>] [-SkipAdminCheck] [-SkipLogs]
- [-SkipNetshTrace] [-SkipCounters] [-SkipVm] [<CommonParameters>]
+Invoke-SdnGetNetView [-OutputDirectory] <String> [[-BackgroundThreads] <Int32>] [-SkipAdminCheck] [-SkipLogs]
+ [-SkipNetsh] [-SkipNetshTrace] [-SkipCounters] [-SkipWindowsRegistry] [-SkipVm] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -26,7 +26,7 @@ Invoke-SdnGetNetView -OutputDirectory "C:\Temp\CSS_SDN"
 Specifies a specific path and folder in which to save the files.
 
 ```yaml
-Type: FileInfo
+Type: String
 Parameter Sets: (All)
 Aliases:
 
@@ -55,7 +55,8 @@ Accept wildcard characters: False
 
 ### -SkipAdminCheck
 If present, skip the check for admin privileges before execution.
-Note that without admin privileges, the scope and usefulness of the collected data is limited.
+Note that without admin privileges, the scope and
+usefulness of the collected data is limited.
 
 ```yaml
 Type: SwitchParameter
@@ -84,8 +85,23 @@ Accept pipeline input: False
 Accept wildcard characters: False
 ```
 
+### -SkipNetsh
+If present, skip all Netsh commands.
+
+```yaml
+Type: SwitchParameter
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: Named
+Default value: False
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
 ### -SkipNetshTrace
-If present, skip the Netsh Trace data gather phases.
+If present, skip the Netsh Trace data gather phase.
 
 ```yaml
 Type: SwitchParameter
@@ -100,7 +116,22 @@ Accept wildcard characters: False
 ```
 
 ### -SkipCounters
-If present, skip the Windows Performance Counters (WPM) data gather phases.
+If present, skip the Windows Performance Counters collection phase.
+
+```yaml
+Type: SwitchParameter
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: Named
+Default value: False
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -SkipWindowsRegistry
+If present, skip exporting Windows Registry keys.
 
 ```yaml
 Type: SwitchParameter

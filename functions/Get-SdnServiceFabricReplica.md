@@ -7,14 +7,14 @@ Gets Service Fabric replicas of a partition from Network Controller.
 
 ### NamedService (Default)
 ```
-Get-SdnServiceFabricReplica [-ApplicationName <String>] -ServiceName <String> [-NetworkController <String[]>]
+Get-SdnServiceFabricReplica [-ApplicationName <String>] -ServiceName <String> [-NetworkController <String>]
  [-Credential <PSCredential>] [-Primary] [<CommonParameters>]
 ```
 
 ### NamedServiceTypeName
 ```
 Get-SdnServiceFabricReplica [-ApplicationName <String>] [-ServiceTypeName <String>]
- [-NetworkController <String[]>] [-Credential <PSCredential>] [-Primary] [<CommonParameters>]
+ [-NetworkController <String>] [-Credential <PSCredential>] [-Primary] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -83,13 +83,13 @@ Accept wildcard characters: False
 Specifies the name of the network controller node on which this cmdlet operates.
 
 ```yaml
-Type: String[]
+Type: String
 Parameter Sets: (All)
 Aliases:
 
 Required: False
 Position: Named
-Default value: $global:SdnDiagnostics.EnvironmentInfo.NetworkController
+Default value: $env:COMPUTERNAME
 Accept pipeline input: False
 Accept wildcard characters: False
 ```

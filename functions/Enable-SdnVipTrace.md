@@ -5,9 +5,16 @@ Enables network tracing on the SDN fabric infrastructure related to the specifie
 
 ## SYNTAX
 
+### RestCredential (Default)
 ```
 Enable-SdnVipTrace -VirtualIP <String> -NcUri <Uri> [-OutputDirectory <String>]
  [-NcRestCredential <PSCredential>] [-Credential <PSCredential>] [-MaxTraceSize <Int32>] [<CommonParameters>]
+```
+
+### RestCertificate
+```
+Enable-SdnVipTrace -VirtualIP <String> -NcUri <Uri> [-OutputDirectory <String>]
+ -NcRestCertificate <X509Certificate> [-Credential <PSCredential>] [-MaxTraceSize <Int32>] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -70,13 +77,29 @@ Accept pipeline input: False
 Accept wildcard characters: False
 ```
 
+### -NcRestCertificate
+Specifies the client certificate that is used for a secure web request to Network Controller REST API.
+Enter a variable that contains a certificate or a command or expression that gets the certificate.
+
+```yaml
+Type: X509Certificate
+Parameter Sets: RestCertificate
+Aliases:
+
+Required: True
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
 ### -NcRestCredential
 Specifies a user account that has permission to access the northbound NC API interface.
 The default is the current user.
 
 ```yaml
 Type: PSCredential
-Parameter Sets: (All)
+Parameter Sets: RestCredential
 Aliases:
 
 Required: False
@@ -87,7 +110,7 @@ Accept wildcard characters: False
 ```
 
 ### -Credential
-Specifies a user account that has permission to perform this action.
+Specifies a user account that has permission to access the infrastructure nodes.
 The default is the current user.
 
 ```yaml

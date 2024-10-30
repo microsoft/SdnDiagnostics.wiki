@@ -6,9 +6,16 @@ The function will update the $Global:SdnDiagnostics.EnvironmentInfo variable.
 
 ## SYNTAX
 
+### RestCredential (Default)
 ```
-Get-SdnInfrastructureInfo [[-NetworkController] <String>] [[-Credential] <PSCredential>] [[-NcUri] <Uri>]
- [[-NcRestCredential] <PSCredential>] [-Force] [<CommonParameters>]
+Get-SdnInfrastructureInfo [-NetworkController <String>] [-Credential <PSCredential>] [-NcUri <Uri>]
+ [-NcRestCredential <PSCredential>] [-Force] [<CommonParameters>]
+```
+
+### RestCertificate
+```
+Get-SdnInfrastructureInfo [-NetworkController <String>] [-Credential <PSCredential>] [-NcUri <Uri>]
+ -NcRestCertificate <X509Certificate> [-Force] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -38,14 +45,14 @@ Parameter Sets: (All)
 Aliases:
 
 Required: False
-Position: 1
-Default value: $(HostName)
+Position: Named
+Default value: $env:COMPUTERNAME
 Accept pipeline input: False
 Accept wildcard characters: False
 ```
 
 ### -Credential
-Specifies a user account that has permission to perform this action.
+Specifies a user account that has permission to Network Controller.
 The default is the current user.
 
 ```yaml
@@ -54,7 +61,7 @@ Parameter Sets: (All)
 Aliases:
 
 Required: False
-Position: 2
+Position: Named
 Default value: [System.Management.Automation.PSCredential]::Empty
 Accept pipeline input: False
 Accept wildcard characters: False
@@ -69,23 +76,39 @@ Parameter Sets: (All)
 Aliases:
 
 Required: False
-Position: 3
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -NcRestCertificate
+Specifies the client certificate that is used for a secure web request to Network Controller REST API.
+Enter a variable that contains a certificate or a command or expression that gets the certificate.
+
+```yaml
+Type: X509Certificate
+Parameter Sets: RestCertificate
+Aliases:
+
+Required: True
+Position: Named
 Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
 ```
 
 ### -NcRestCredential
-Specifies a user account that has permission to perform this action.
+Specifies a user account that has permission to perform this action against the Network Controller REST API.
 The default is the current user.
 
 ```yaml
 Type: PSCredential
-Parameter Sets: (All)
+Parameter Sets: RestCredential
 Aliases:
 
 Required: False
-Position: 4
+Position: Named
 Default value: [System.Management.Automation.PSCredential]::Empty
 Accept pipeline input: False
 Accept wildcard characters: False

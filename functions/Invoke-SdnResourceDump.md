@@ -5,8 +5,15 @@ Performs API request to all available northbound endpoints for NC and dumps out 
 
 ## SYNTAX
 
+### RestCredential (Default)
 ```
-Invoke-SdnResourceDump [-NcUri] <Uri> [-OutputDirectory] <FileInfo> [[-Credential] <PSCredential>]
+Invoke-SdnResourceDump -NcUri <Uri> -OutputDirectory <FileInfo> [-NcRestCredential <PSCredential>]
+ [<CommonParameters>]
+```
+
+### RestCertificate
+```
+Invoke-SdnResourceDump -NcUri <Uri> -OutputDirectory <FileInfo> -NcRestCertificate <X509Certificate>
  [<CommonParameters>]
 ```
 
@@ -27,7 +34,7 @@ Invoke-SdnResourceDump -NcUri "https://nc.contoso.com"
 
 ### EXAMPLE 3
 ```
-Invoke-SdnResourceDump -NcUri "https://nc.contoso.com" -Credential (Get-Credential)
+Invoke-SdnResourceDump -NcUri "https://nc.contoso.com" -NcRestCredential (Get-Credential)
 ```
 
 ## PARAMETERS
@@ -41,7 +48,7 @@ Parameter Sets: (All)
 Aliases:
 
 Required: True
-Position: 1
+Position: Named
 Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
@@ -56,23 +63,39 @@ Parameter Sets: (All)
 Aliases:
 
 Required: True
-Position: 2
+Position: Named
 Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
 ```
 
-### -Credential
+### -NcRestCertificate
+Specifies the client certificate that is used for a secure web request.
+Enter a variable that contains a certificate or a command or expression that gets the certificate.
+
+```yaml
+Type: X509Certificate
+Parameter Sets: RestCertificate
+Aliases:
+
+Required: True
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -NcRestCredential
 Specifies a user account that has permission to perform this action.
 The default is the current user.
 
 ```yaml
 Type: PSCredential
-Parameter Sets: (All)
+Parameter Sets: RestCredential
 Aliases:
 
 Required: False
-Position: 3
+Position: Named
 Default value: [System.Management.Automation.PSCredential]::Empty
 Accept pipeline input: False
 Accept wildcard characters: False

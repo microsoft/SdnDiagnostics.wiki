@@ -7,20 +7,22 @@ Performs a controller certificate rotate operation for Network Controller Northb
 
 ### GenerateCertificate (Default)
 ```
-Start-SdnCertificateRotation -Credential <PSCredential> [-NcRestCredential <PSCredential>]
- [-GenerateCertificate] -CertPassword <SecureString> [-NotAfter <DateTime>] [-Force] [<CommonParameters>]
+Start-SdnCertificateRotation -Credential <PSCredential> [-NcRestCertificate <X509Certificate>]
+ [-NcRestCredential <PSCredential>] [-GenerateCertificate] -CertPassword <SecureString> [-NotAfter <DateTime>]
+ [-Force] [<CommonParameters>]
 ```
 
 ### CertConfig
 ```
-Start-SdnCertificateRotation -Credential <PSCredential> [-NcRestCredential <PSCredential>]
- -CertRotateConfig <Hashtable> [-Force] [<CommonParameters>]
+Start-SdnCertificateRotation -Credential <PSCredential> [-NcRestCertificate <X509Certificate>]
+ [-NcRestCredential <PSCredential>] -CertRotateConfig <Hashtable> [-Force] [<CommonParameters>]
 ```
 
 ### Pfx
 ```
-Start-SdnCertificateRotation -Credential <PSCredential> [-NcRestCredential <PSCredential>] -CertPath <String>
- -CertPassword <SecureString> [-Force] [<CommonParameters>]
+Start-SdnCertificateRotation -Credential <PSCredential> [-NcRestCertificate <X509Certificate>]
+ [-NcRestCredential <PSCredential>] -CertPath <String> -CertPassword <SecureString> [-Force]
+ [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -53,8 +55,24 @@ Accept pipeline input: False
 Accept wildcard characters: False
 ```
 
+### -NcRestCertificate
+Specifies the client certificate that is used for a secure web request to Network Controller REST API.
+Enter a variable that contains a certificate or a command or expression that gets the certificate.
+
+```yaml
+Type: X509Certificate
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
 ### -NcRestCredential
-Specifies a user account that has permission to access the northbound NC API interface.
+Specifies a user account that has permission to perform this action against the Network Controller REST API.
 The default is the current user.
 
 ```yaml

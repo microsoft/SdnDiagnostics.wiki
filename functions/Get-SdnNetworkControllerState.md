@@ -5,9 +5,17 @@ Gathers the Network Controller State dump files (IMOS) from each of the Network 
 
 ## SYNTAX
 
+### RestCredential (Default)
 ```
-Get-SdnNetworkControllerState [-NetworkController] <String> [-OutputDirectory] <FileInfo>
- [[-Credential] <PSCredential>] [[-NcRestCredential] <PSCredential>] [[-ExecutionTimeOut] <Int32>]
+Get-SdnNetworkControllerState -NetworkController <String> -OutputDirectory <FileInfo>
+ [-Credential <PSCredential>] [-NcRestCredential <PSCredential>] [-ExecutionTimeOut <Int32>]
+ [<CommonParameters>]
+```
+
+### RestCertificate
+```
+Get-SdnNetworkControllerState -NetworkController <String> -OutputDirectory <FileInfo>
+ [-Credential <PSCredential>] -NcRestCertificate <X509Certificate> [-ExecutionTimeOut <Int32>]
  [<CommonParameters>]
 ```
 
@@ -18,7 +26,7 @@ Get-SdnNetworkControllerState [-NetworkController] <String> [-OutputDirectory] <
 
 ### EXAMPLE 1
 ```
-Get-SdnNcImosDumpFiles -NcUri "https://nc.contoso.com" -NetworkController $NetworkControllers -OutputDirectory "C:\Temp\CSS_SDN"
+Get-SdnNetworkControllerState -NetworkController 'Contoso-NC01' -OutputDirectory "C:\Temp\CSS_SDN"
 ```
 
 ## PARAMETERS
@@ -32,7 +40,7 @@ Parameter Sets: (All)
 Aliases:
 
 Required: True
-Position: 1
+Position: Named
 Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
@@ -48,14 +56,14 @@ Parameter Sets: (All)
 Aliases:
 
 Required: True
-Position: 2
+Position: Named
 Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
 ```
 
 ### -Credential
-Specifies a user account that has permission to perform this action.
+Specifies a user account that has permission to Network Controller.
 The default is the current user.
 
 ```yaml
@@ -64,24 +72,40 @@ Parameter Sets: (All)
 Aliases:
 
 Required: False
-Position: 3
+Position: Named
 Default value: [System.Management.Automation.PSCredential]::Empty
 Accept pipeline input: False
 Accept wildcard characters: False
 ```
 
 ### -NcRestCredential
-Specifies a user account that has permission to access the northbound NC API interface.
+Specifies a user account that has permission to perform this action against the Network Controller REST API.
 The default is the current user.
 
 ```yaml
 Type: PSCredential
-Parameter Sets: (All)
+Parameter Sets: RestCredential
 Aliases:
 
 Required: False
-Position: 4
+Position: Named
 Default value: [System.Management.Automation.PSCredential]::Empty
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -NcRestCertificate
+Specifies the client certificate that is used for a secure web request to Network Controller REST API.
+Enter a variable that contains a certificate or a command or expression that gets the certificate.
+
+```yaml
+Type: X509Certificate
+Parameter Sets: RestCertificate
+Aliases:
+
+Required: True
+Position: Named
+Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
 ```
@@ -96,7 +120,7 @@ Parameter Sets: (All)
 Aliases:
 
 Required: False
-Position: 5
+Position: Named
 Default value: 300
 Accept pipeline input: False
 Accept wildcard characters: False

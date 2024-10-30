@@ -6,7 +6,7 @@ Gets the Service Fabric cluster manifest, including default configurations for r
 ## SYNTAX
 
 ```
-Get-SdnServiceFabricClusterManifest [[-NetworkController] <String[]>] [[-Credential] <PSCredential>]
+Get-SdnServiceFabricClusterManifest [[-NetworkController] <String>] [[-Credential] <PSCredential>]
  [<CommonParameters>]
 ```
 
@@ -31,7 +31,7 @@ Get-SdnServiceFabricClusterManifest -NetworkController 'NC01' -Credential (Get-C
 Specifies the name of the network controller node on which this cmdlet operates.
 
 ```yaml
-Type: String[]
+Type: String
 Parameter Sets: (All)
 Aliases:
 

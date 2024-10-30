@@ -7,19 +7,20 @@ Returns a list of servers from network controller.
 
 ### Default (Default)
 ```
-Get-SdnServer -NcUri <Uri> [-Credential <PSCredential>] [-ManagementAddressOnly] [<CommonParameters>]
+Get-SdnServer -NcUri <Uri> [-NcRestCertificate <X509Certificate>] [-NcRestCredential <PSCredential>]
+ [-ManagementAddressOnly] [<CommonParameters>]
 ```
 
 ### ResourceRef
 ```
-Get-SdnServer -NcUri <Uri> -ResourceRef <String> [-Credential <PSCredential>] [-ManagementAddressOnly]
- [<CommonParameters>]
+Get-SdnServer -NcUri <Uri> -ResourceRef <String> [-NcRestCertificate <X509Certificate>]
+ [-NcRestCredential <PSCredential>] [-ManagementAddressOnly] [<CommonParameters>]
 ```
 
 ### ResourceId
 ```
-Get-SdnServer -NcUri <Uri> -ResourceId <String> [-Credential <PSCredential>] [-ManagementAddressOnly]
- [<CommonParameters>]
+Get-SdnServer -NcUri <Uri> -ResourceId <String> [-NcRestCertificate <X509Certificate>]
+ [-NcRestCredential <PSCredential>] [-ManagementAddressOnly] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -29,32 +30,32 @@ Get-SdnServer -NcUri <Uri> -ResourceId <String> [-Credential <PSCredential>] [-M
 
 ### EXAMPLE 1
 ```
-Get-SdnServer -NcUri 'https://NC.FQDN' -Credential (Get-Credential)
+Get-SdnServer -NcUri 'https://NC.FQDN' -NcRestCredential (Get-Credential)
 ```
 
 ### EXAMPLE 2
 ```
-Get-SdnServer -NcUri 'https://NC.FQDN' -Credential (Get-Credential) -ManagementAddressOnly
+Get-SdnServer -NcUri 'https://NC.FQDN' -NcRestCredential (Get-Credential) -ManagementAddressOnly
 ```
 
 ### EXAMPLE 3
 ```
-Get-SdnServer -NcUri 'https://NC.FQDN' -Credential (Get-Credential) -ResourceId 'f5e3b3e0-1b7a-4b9e-8b9e-5b5e3b3e0f5e'
+Get-SdnServer -NcUri 'https://NC.FQDN' -NcRestCredential (Get-Credential) -ResourceId 'f5e3b3e0-1b7a-4b9e-8b9e-5b5e3b3e0f5e'
 ```
 
 ### EXAMPLE 4
 ```
-Get-SdnServer -NcUri 'https://NC.FQDN' -Credential (Get-Credential) -ResourceRef 'Servers/f5e3b3e0-1b7a-4b9e-8b9e-5b5e3b3e0f5e'
+Get-SdnServer -NcUri 'https://NC.FQDN' -NcRestCredential (Get-Credential) -ResourceRef 'Servers/f5e3b3e0-1b7a-4b9e-8b9e-5b5e3b3e0f5e'
 ```
 
 ### EXAMPLE 5
 ```
-Get-SdnServer -NcUri 'https://NC.FQDN' -Credential (Get-Credential) -ResourceId 'f5e3b3e0-1b7a-4b9e-8b9e-5b5e3b3e0f5e' -ManagementAddressOnly
+Get-SdnServer -NcUri 'https://NC.FQDN' -NcRestCredential (Get-Credential) -ResourceId 'f5e3b3e0-1b7a-4b9e-8b9e-5b5e3b3e0f5e' -ManagementAddressOnly
 ```
 
 ### EXAMPLE 6
 ```
-Get-SdnServer -NcUri 'https://NC.FQDN' -Credential (Get-Credential) -ResourceRef 'Servers/f5e3b3e0-1b7a-4b9e-8b9e-5b5e3b3e0f5e' -ManagementAddressOnly
+Get-SdnServer -NcUri 'https://NC.FQDN' -NcRestCredential (Get-Credential) -ResourceRef 'Servers/f5e3b3e0-1b7a-4b9e-8b9e-5b5e3b3e0f5e' -ManagementAddressOnly
 ```
 
 ## PARAMETERS
@@ -104,8 +105,24 @@ Accept pipeline input: False
 Accept wildcard characters: False
 ```
 
-### -Credential
-Specifies a user account that has permission to perform this action.
+### -NcRestCertificate
+Specifies the client certificate that is used for a secure web request to Network Controller REST API.
+Enter a variable that contains a certificate or a command or expression that gets the certificate.
+
+```yaml
+Type: X509Certificate
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -NcRestCredential
+Specifies a user account that has permission to perform this action against the Network Controller REST API.
 The default is the current user.
 
 ```yaml

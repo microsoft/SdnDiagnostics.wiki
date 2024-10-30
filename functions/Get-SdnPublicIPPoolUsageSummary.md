@@ -5,8 +5,14 @@ Returns back the IP addresses associated with the public logical subnet IP pools
 
 ## SYNTAX
 
+### RestCredential (Default)
 ```
-Get-SdnPublicIPPoolUsageSummary [-NcUri] <Uri> [[-NcRestCredential] <PSCredential>] [<CommonParameters>]
+Get-SdnPublicIPPoolUsageSummary -NcUri <Uri> [-NcRestCredential <PSCredential>] [<CommonParameters>]
+```
+
+### RestCertificate
+```
+Get-SdnPublicIPPoolUsageSummary -NcUri <Uri> -NcRestCertificate <X509Certificate> [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -33,24 +39,40 @@ Parameter Sets: (All)
 Aliases:
 
 Required: True
-Position: 1
+Position: Named
 Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
 ```
 
 ### -NcRestCredential
-Specifies a user account that has permission to access the northbound NC API interface.
+Specifies a user account that has permission to perform this action against the Network Controller REST API.
 The default is the current user.
 
 ```yaml
 Type: PSCredential
-Parameter Sets: (All)
+Parameter Sets: RestCredential
 Aliases:
 
 Required: False
-Position: 2
+Position: Named
 Default value: [System.Management.Automation.PSCredential]::Empty
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -NcRestCertificate
+Specifies the client certificate that is used for a secure web request to Network Controller REST API.
+Enter a variable that contains a certificate or a command or expression that gets the certificate.
+
+```yaml
+Type: X509Certificate
+Parameter Sets: RestCertificate
+Aliases:
+
+Required: True
+Position: Named
+Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
 ```
