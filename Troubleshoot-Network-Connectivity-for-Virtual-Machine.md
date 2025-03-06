@@ -94,3 +94,4 @@ See [RFC 2131](https://www.rfc-editor.org/rfc/rfc2131) for more details on DHCP.
 ## Network Security Groups
 
 ## Data Collection
+Refer to [Collect traces and logs to troubleshoot common SDN issues](https://learn.microsoft.com/en-us/azure/azure-local/manage/troubleshoot-common-sdn-issues)
