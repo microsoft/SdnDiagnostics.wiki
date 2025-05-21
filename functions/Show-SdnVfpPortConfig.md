@@ -6,7 +6,8 @@ Enumerates the VFP layers, groups and rules contained within Virtual Filtering P
 ## SYNTAX
 
 ```
-Show-SdnVfpPortConfig -PortId <Guid> [-Type <String>] [-Direction <String>] [<CommonParameters>]
+Show-SdnVfpPortConfig -PortName <Guid> [-Type <String>] [-Direction <String>]
+ [-ProgressAction <ActionPreference>] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -16,23 +17,23 @@ Show-SdnVfpPortConfig -PortId <Guid> [-Type <String>] [-Direction <String>] [<Co
 
 ### EXAMPLE 1
 ```
-PS Show-SdnVfpPortConfig -PortId 8440FB77-196C-402E-8564-B0EF9E5B1931
+PS Show-SdnVfpPortConfig -PortName 8440FB77-196C-402E-8564-B0EF9E5B1931
 ```
 
 ### EXAMPLE 2
 ```
-Show-SdnVfpPortConfig -PortId 8440FB77-196C-402E-8564-B0EF9E5B1931 -Direction IN
+Show-SdnVfpPortConfig -PortName 8440FB77-196C-402E-8564-B0EF9E5B1931 -Direction IN
 ```
 
 ### EXAMPLE 3
 ```
-Show-SdnVfpPortConfig -PortId 8440FB77-196C-402E-8564-B0EF9E5B1931 -Direction IN -Type IPv4
+Show-SdnVfpPortConfig -PortName 8440FB77-196C-402E-8564-B0EF9E5B1931 -Direction IN -Type IPv4
 ```
 
 ## PARAMETERS
 
-### -PortId
-The Port ID GUID for the network interface.
+### -PortName
+The port name for the network interface.
 
 ```yaml
 Type: Guid
@@ -69,6 +70,21 @@ Specify the direction
 Type: String
 Parameter Sets: (All)
 Aliases:
+
+Required: False
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -ProgressAction
+{{ Fill ProgressAction Description }}
+
+```yaml
+Type: ActionPreference
+Parameter Sets: (All)
+Aliases: proga
 
 Required: False
 Position: Named

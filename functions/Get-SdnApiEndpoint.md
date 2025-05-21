@@ -8,12 +8,13 @@ Used to construct the URI endpoint for Network Controller NB API
 ### ResourceName
 ```
 Get-SdnApiEndpoint -NcUri <Uri> [-ApiVersion <String>] -ResourceName <String> [-OperationId <String>]
- [<CommonParameters>]
+ [-ProgressAction <ActionPreference>] [<CommonParameters>]
 ```
 
 ### ResourceRef
 ```
-Get-SdnApiEndpoint -NcUri <Uri> [-ApiVersion <String>] -ResourceRef <String> [<CommonParameters>]
+Get-SdnApiEndpoint -NcUri <Uri> [-ApiVersion <String>] -ResourceRef <String>
+ [-ProgressAction <ActionPreference>] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -105,6 +106,21 @@ Parameter Sets: ResourceRef
 Aliases:
 
 Required: True
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -ProgressAction
+{{ Fill ProgressAction Description }}
+
+```yaml
+Type: ActionPreference
+Parameter Sets: (All)
+Aliases: proga
+
+Required: False
 Position: Named
 Default value: None
 Accept pipeline input: False

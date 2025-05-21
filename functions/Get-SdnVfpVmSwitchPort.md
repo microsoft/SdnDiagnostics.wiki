@@ -7,31 +7,32 @@ Returns a list of ports from within virtual filtering platform.
 
 ### Default (Default)
 ```
-Get-SdnVfpVmSwitchPort [-ComputerName <String[]>] [-Credential <PSCredential>] [<CommonParameters>]
+Get-SdnVfpVmSwitchPort [-ComputerName <String[]>] [-Credential <PSCredential>]
+ [-ProgressAction <ActionPreference>] [<CommonParameters>]
 ```
 
 ### Port
 ```
-Get-SdnVfpVmSwitchPort [-PortName <String>] [-ComputerName <String[]>] [-Credential <PSCredential>]
- [<CommonParameters>]
+Get-SdnVfpVmSwitchPort [-PortName <Guid>] [-ComputerName <String[]>] [-Credential <PSCredential>]
+ [-ProgressAction <ActionPreference>] [<CommonParameters>]
 ```
 
 ### VMID
 ```
 Get-SdnVfpVmSwitchPort [-VMID <String>] [-ComputerName <String[]>] [-Credential <PSCredential>]
- [<CommonParameters>]
+ [-ProgressAction <ActionPreference>] [<CommonParameters>]
 ```
 
 ### VMName
 ```
 Get-SdnVfpVmSwitchPort [-VMName <String>] [-ComputerName <String[]>] [-Credential <PSCredential>]
- [<CommonParameters>]
+ [-ProgressAction <ActionPreference>] [<CommonParameters>]
 ```
 
 ### MacAddress
 ```
 Get-SdnVfpVmSwitchPort [-MacAddress <String>] [-ComputerName <String[]>] [-Credential <PSCredential>]
- [<CommonParameters>]
+ [-ProgressAction <ActionPreference>] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -65,7 +66,7 @@ Get-SdnVfpVmSwitchPort -VMID 699FBDA2-15A0-4D73-A6EF-9D55623A27CE
 The port name of the VFP interface
 
 ```yaml
-Type: String
+Type: Guid
 Parameter Sets: Port
 Aliases:
 
@@ -148,6 +149,21 @@ Aliases:
 Required: False
 Position: Named
 Default value: [System.Management.Automation.PSCredential]::Empty
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -ProgressAction
+{{ Fill ProgressAction Description }}
+
+```yaml
+Type: ActionPreference
+Parameter Sets: (All)
+Aliases: proga
+
+Required: False
+Position: Named
+Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
 ```

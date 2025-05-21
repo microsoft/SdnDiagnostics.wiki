@@ -9,20 +9,21 @@ Performs a controller certificate rotate operation for Network Controller Northb
 ```
 Start-SdnCertificateRotation -Credential <PSCredential> [-NcRestCertificate <X509Certificate>]
  [-NcRestCredential <PSCredential>] [-GenerateCertificate] -CertPassword <SecureString> [-NotAfter <DateTime>]
- [-Force] [<CommonParameters>]
+ [-Force] [-ProgressAction <ActionPreference>] [<CommonParameters>]
 ```
 
 ### CertConfig
 ```
 Start-SdnCertificateRotation -Credential <PSCredential> [-NcRestCertificate <X509Certificate>]
- [-NcRestCredential <PSCredential>] -CertRotateConfig <Hashtable> [-Force] [<CommonParameters>]
+ [-NcRestCredential <PSCredential>] -CertRotateConfig <Hashtable> [-Force] [-ProgressAction <ActionPreference>]
+ [<CommonParameters>]
 ```
 
 ### Pfx
 ```
 Start-SdnCertificateRotation -Credential <PSCredential> [-NcRestCertificate <X509Certificate>]
  [-NcRestCredential <PSCredential>] -CertPath <String> -CertPassword <SecureString> [-Force]
- [<CommonParameters>]
+ [-ProgressAction <ActionPreference>] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -174,6 +175,21 @@ Aliases:
 Required: False
 Position: Named
 Default value: False
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -ProgressAction
+{{ Fill ProgressAction Description }}
+
+```yaml
+Type: ActionPreference
+Parameter Sets: (All)
+Aliases: proga
+
+Required: False
+Position: Named
+Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
 ```

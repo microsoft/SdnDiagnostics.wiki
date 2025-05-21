@@ -6,7 +6,8 @@ Returns the current Network Controller REST Certificate
 ## SYNTAX
 
 ```
-Get-SdnNetworkControllerRestCertificate [[-Credential] <PSCredential>] [<CommonParameters>]
+Get-SdnNetworkControllerRestCertificate [[-Credential] <PSCredential>] [-ProgressAction <ActionPreference>]
+ [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -35,6 +36,21 @@ Aliases:
 Required: False
 Position: 1
 Default value: [System.Management.Automation.PSCredential]::Empty
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -ProgressAction
+{{ Fill ProgressAction Description }}
+
+```yaml
+Type: ActionPreference
+Parameter Sets: (All)
+Aliases: proga
+
+Required: False
+Position: Named
+Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
 ```

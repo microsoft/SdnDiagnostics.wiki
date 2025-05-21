@@ -8,19 +8,21 @@ Returns a list of load balancer muxes from network controller
 ### Default (Default)
 ```
 Get-SdnLoadBalancerMux -NcUri <Uri> [-NcRestCertificate <X509Certificate>] [-NcRestCredential <PSCredential>]
- [-ManagementAddressOnly] [<CommonParameters>]
+ [-ManagementAddressOnly] [-ProgressAction <ActionPreference>] [<CommonParameters>]
 ```
 
 ### ResourceRef
 ```
 Get-SdnLoadBalancerMux -NcUri <Uri> -ResourceRef <String> [-NcRestCertificate <X509Certificate>]
- [-NcRestCredential <PSCredential>] [-ManagementAddressOnly] [<CommonParameters>]
+ [-NcRestCredential <PSCredential>] [-ManagementAddressOnly] [-ProgressAction <ActionPreference>]
+ [<CommonParameters>]
 ```
 
 ### ResourceId
 ```
 Get-SdnLoadBalancerMux -NcUri <Uri> -ResourceId <String> [-NcRestCertificate <X509Certificate>]
- [-NcRestCredential <PSCredential>] [-ManagementAddressOnly] [<CommonParameters>]
+ [-NcRestCredential <PSCredential>] [-ManagementAddressOnly] [-ProgressAction <ActionPreference>]
+ [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -148,6 +150,21 @@ Aliases:
 Required: False
 Position: Named
 Default value: False
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -ProgressAction
+{{ Fill ProgressAction Description }}
+
+```yaml
+Type: ActionPreference
+Parameter Sets: (All)
+Aliases: proga
+
+Required: False
+Position: Named
+Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
 ```

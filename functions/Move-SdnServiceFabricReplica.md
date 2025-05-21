@@ -8,13 +8,14 @@ Moves the Service Fabric primary replica of a stateful service partition on Netw
 ### NamedService (Default)
 ```
 Move-SdnServiceFabricReplica [-ApplicationName <String>] [-ServiceName <String>] [-NetworkController <String>]
- [-NodeName <String>] [-Credential <PSCredential>] [<CommonParameters>]
+ [-NodeName <String>] [-Credential <PSCredential>] [-ProgressAction <ActionPreference>] [<CommonParameters>]
 ```
 
 ### NamedServiceTypeName
 ```
 Move-SdnServiceFabricReplica [-ApplicationName <String>] [-ServiceTypeName <String>]
- [-NetworkController <String>] [-NodeName <String>] [-Credential <PSCredential>] [<CommonParameters>]
+ [-NetworkController <String>] [-NodeName <String>] [-Credential <PSCredential>]
+ [-ProgressAction <ActionPreference>] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -117,6 +118,21 @@ Aliases:
 Required: False
 Position: Named
 Default value: [System.Management.Automation.PSCredential]::Empty
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -ProgressAction
+{{ Fill ProgressAction Description }}
+
+```yaml
+Type: ActionPreference
+Parameter Sets: (All)
+Aliases: proga
+
+Required: False
+Position: Named
+Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
 ```

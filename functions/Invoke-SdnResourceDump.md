@@ -8,13 +8,13 @@ Performs API request to all available northbound endpoints for NC and dumps out 
 ### RestCredential (Default)
 ```
 Invoke-SdnResourceDump -NcUri <Uri> -OutputDirectory <FileInfo> [-NcRestCredential <PSCredential>]
- [<CommonParameters>]
+ [-ProgressAction <ActionPreference>] [<CommonParameters>]
 ```
 
 ### RestCertificate
 ```
 Invoke-SdnResourceDump -NcUri <Uri> -OutputDirectory <FileInfo> -NcRestCertificate <X509Certificate>
- [<CommonParameters>]
+ [-ProgressAction <ActionPreference>] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -97,6 +97,21 @@ Aliases:
 Required: False
 Position: Named
 Default value: [System.Management.Automation.PSCredential]::Empty
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -ProgressAction
+{{ Fill ProgressAction Description }}
+
+```yaml
+Type: ActionPreference
+Parameter Sets: (All)
+Aliases: proga
+
+Required: False
+Position: Named
+Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
 ```

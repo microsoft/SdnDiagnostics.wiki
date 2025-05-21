@@ -6,7 +6,7 @@ Returns the configuration data related to the sub modules within SdnDiagnostics.
 ## SYNTAX
 
 ```
-Get-SdnModuleConfiguration [-Role] <SdnModules> [<CommonParameters>]
+Get-SdnModuleConfiguration [-Role] <SdnModules> [-ProgressAction <ActionPreference>] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -34,6 +34,21 @@ Accepted values: Common, Gateway, LoadBalancerMux, NetworkController, NetworkCon
 
 Required: True
 Position: 1
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -ProgressAction
+{{ Fill ProgressAction Description }}
+
+```yaml
+Type: ActionPreference
+Parameter Sets: (All)
+Aliases: proga
+
+Required: False
+Position: Named
 Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False

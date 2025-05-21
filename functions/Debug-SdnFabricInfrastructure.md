@@ -8,14 +8,15 @@ Executes a series of fabric validation tests to validate the state and health of
 ### Role (Default)
 ```
 Debug-SdnFabricInfrastructure [-NetworkController <String>] [-Role <String[]>] [-Credential <PSCredential>]
- [-NcRestCredential <PSCredential>] [-NcRestCertificate <X509Certificate>] [<CommonParameters>]
+ [-NcRestCredential <PSCredential>] [-NcRestCertificate <X509Certificate>] [-ProgressAction <ActionPreference>]
+ [<CommonParameters>]
 ```
 
 ### ComputerName
 ```
 Debug-SdnFabricInfrastructure [-NetworkController <String>] -ComputerName <String[]>
  [-Credential <PSCredential>] [-NcRestCredential <PSCredential>] [-NcRestCertificate <X509Certificate>]
- [<CommonParameters>]
+ [-ProgressAction <ActionPreference>] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -62,7 +63,7 @@ Aliases:
 
 Required: False
 Position: Named
-Default value: ('Gateway','LoadBalancerMux','NetworkController','Server')
+Default value: ('Gateway', 'LoadBalancerMux', 'NetworkController', 'Server')
 Accept pipeline input: False
 Accept wildcard characters: False
 ```
@@ -122,6 +123,21 @@ Enter a variable that contains a certificate or a command or expression that get
 Type: X509Certificate
 Parameter Sets: (All)
 Aliases:
+
+Required: False
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -ProgressAction
+{{ Fill ProgressAction Description }}
+
+```yaml
+Type: ActionPreference
+Parameter Sets: (All)
+Aliases: proga
 
 Required: False
 Position: Named

@@ -5,9 +5,22 @@ Gets information for all nodes in a Service Fabric cluster for Network Controlle
 
 ## SYNTAX
 
+### Default (Default)
 ```
-Get-SdnServiceFabricNode [[-NetworkController] <String>] [[-Credential] <PSCredential>] [[-NodeName] <String>]
- [<CommonParameters>]
+Get-SdnServiceFabricNode [-NetworkController <String>] [-Credential <PSCredential>]
+ [-ProgressAction <ActionPreference>] [<CommonParameters>]
+```
+
+### NodeName
+```
+Get-SdnServiceFabricNode [-NetworkController <String>] [-Credential <PSCredential>] -NodeName <String>
+ [-ProgressAction <ActionPreference>] [<CommonParameters>]
+```
+
+### Disabled
+```
+Get-SdnServiceFabricNode [-NetworkController <String>] [-Credential <PSCredential>] [-Disabled]
+ [-ProgressAction <ActionPreference>] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -41,7 +54,7 @@ Parameter Sets: (All)
 Aliases:
 
 Required: False
-Position: 1
+Position: Named
 Default value: $env:COMPUTERNAME
 Accept pipeline input: False
 Accept wildcard characters: False
@@ -57,7 +70,7 @@ Parameter Sets: (All)
 Aliases:
 
 Required: False
-Position: 2
+Position: Named
 Default value: [System.Management.Automation.PSCredential]::Empty
 Accept pipeline input: False
 Accept wildcard characters: False
@@ -69,11 +82,42 @@ If not specified, the cmdlet will return information for all the nodes in the cl
 
 ```yaml
 Type: String
-Parameter Sets: (All)
+Parameter Sets: NodeName
 Aliases:
 
+Required: True
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -Disabled
+Specifies that only disabled nodes should be returned.
+This parameter is mutually exclusive with the NodeName parameter.
+
+```yaml
+Type: SwitchParameter
+Parameter Sets: Disabled
+Aliases:
+
+Required: True
+Position: Named
+Default value: False
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -ProgressAction
+{{ Fill ProgressAction Description }}
+
+```yaml
+Type: ActionPreference
+Parameter Sets: (All)
+Aliases: proga
+
 Required: False
-Position: 3
+Position: Named
 Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False

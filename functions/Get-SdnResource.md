@@ -5,22 +5,24 @@ Invokes a web request to SDN API for the requested resource.
 
 ## SYNTAX
 
-### InstanceID
+### ResourceRef
 ```
-Get-SdnResource -NcUri <Uri> -InstanceId <String> [-NcRestCredential <PSCredential>]
- [-NcRestCertificate <X509Certificate>] [<CommonParameters>]
+Get-SdnResource -NcUri <Uri> -ResourceRef <String> [-ConvertToJson] [-ApiVersion <String>]
+ [-NcRestCredential <PSCredential>] [-NcRestCertificate <X509Certificate>] [-ProgressAction <ActionPreference>]
+ [<CommonParameters>]
 ```
 
 ### Resource
 ```
-Get-SdnResource -NcUri <Uri> -Resource <SdnApiResource> [-ResourceId <String>] [-ApiVersion <String>]
- [-NcRestCredential <PSCredential>] [-NcRestCertificate <X509Certificate>] [<CommonParameters>]
+Get-SdnResource -NcUri <Uri> -Resource <SdnApiResource> [-ResourceId <String>] [-ConvertToJson]
+ [-ApiVersion <String>] [-NcRestCredential <PSCredential>] [-NcRestCertificate <X509Certificate>]
+ [-ProgressAction <ActionPreference>] [<CommonParameters>]
 ```
 
-### ResourceRef
+### InstanceID
 ```
-Get-SdnResource -NcUri <Uri> [-ResourceRef <String>] [-ApiVersion <String>] [-NcRestCredential <PSCredential>]
- [-NcRestCertificate <X509Certificate>] [<CommonParameters>]
+Get-SdnResource -NcUri <Uri> -InstanceId <String> [-ConvertToJson] [-NcRestCredential <PSCredential>]
+ [-NcRestCertificate <X509Certificate>] [-ProgressAction <ActionPreference>] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -73,7 +75,7 @@ Type: String
 Parameter Sets: ResourceRef
 Aliases:
 
-Required: False
+Required: True
 Position: Named
 Default value: None
 Accept pipeline input: False
@@ -126,12 +128,27 @@ Accept pipeline input: False
 Accept wildcard characters: False
 ```
 
+### -ConvertToJson
+Convert the output to JSON format.
+
+```yaml
+Type: SwitchParameter
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: Named
+Default value: False
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
 ### -ApiVersion
 The API version to use when invoking against the NC REST API endpoint.
 
 ```yaml
 Type: String
-Parameter Sets: Resource, ResourceRef
+Parameter Sets: ResourceRef, Resource
 Aliases:
 
 Required: False
@@ -165,6 +182,21 @@ Enter a variable that contains a certificate or a command or expression that get
 Type: X509Certificate
 Parameter Sets: (All)
 Aliases:
+
+Required: False
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -ProgressAction
+{{ Fill ProgressAction Description }}
+
+```yaml
+Type: ActionPreference
+Parameter Sets: (All)
+Aliases: proga
 
 Required: False
 Position: Named

@@ -8,7 +8,7 @@ Collect the default enabled logs from SdnDiagnostics folder.
 ```
 Get-SdnDiagnosticLogFile [-LogDir] <String[]> [-OutputDirectory] <DirectoryInfo> [[-FromDate] <DateTime>]
  [[-ToDate] <DateTime>] [[-ConvertETW] <Boolean>] [[-CleanUpFiles] <Boolean>] [[-FolderNameFilter] <String[]>]
- [<CommonParameters>]
+ [-ProgressAction <ActionPreference>] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -136,6 +136,21 @@ Aliases:
 
 Required: False
 Position: 7
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -ProgressAction
+{{ Fill ProgressAction Description }}
+
+```yaml
+Type: ActionPreference
+Parameter Sets: (All)
+Aliases: proga
+
+Required: False
+Position: Named
 Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False

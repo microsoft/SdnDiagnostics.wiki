@@ -6,7 +6,8 @@ Gets the configuration state of the computer.
 ## SYNTAX
 
 ```
-Get-SdnConfigState [-Role] <String> [-OutputDirectory] <FileInfo> [<CommonParameters>]
+Get-SdnConfigState [[-Role] <String[]>] [-OutputDirectory] <FileInfo> [-ProgressAction <ActionPreference>]
+ [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -19,19 +20,24 @@ Get-SdnConfigState [-Role] <String> [-OutputDirectory] <FileInfo> [<CommonParame
 Get-SdnConfigState -Role Server -OutputDirectory C:\Temp
 ```
 
+### EXAMPLE 2
+```
+Get-SdnConfigState -Role NetworkController,Server -OutputDirectory C:\Temp
+```
+
 ## PARAMETERS
 
 ### -Role
 The SDN role of the computer.
 
 ```yaml
-Type: String
+Type: String[]
 Parameter Sets: (All)
 Aliases:
 
-Required: True
+Required: False
 Position: 1
-Default value: None
+Default value: $Global:SdnDiagnostics.Config.Role
 Accept pipeline input: False
 Accept wildcard characters: False
 ```
@@ -46,6 +52,21 @@ Aliases:
 
 Required: True
 Position: 2
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -ProgressAction
+{{ Fill ProgressAction Description }}
+
+```yaml
+Type: ActionPreference
+Parameter Sets: (All)
+Aliases: proga
+
+Required: False
+Position: Named
 Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False

@@ -6,8 +6,8 @@ Runs commands on local and remote computers.
 ## SYNTAX
 
 ```
-Invoke-SdnCommand [-ComputerName] <String[]> [-ScriptBlock] <ScriptBlock> [[-Credential] <PSCredential>]
- [<CommonParameters>]
+Invoke-SdnCommand [-ComputerName] <String[]> [-ScriptBlock] <ScriptBlock> [[-ArgumentList] <Object>]
+ [[-Credential] <PSCredential>] [-ProgressAction <ActionPreference>] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -54,6 +54,23 @@ Accept pipeline input: False
 Accept wildcard characters: False
 ```
 
+### -ArgumentList
+Supplies the values of parameters for the scriptblock.
+The parameters in the script block are passed by position from the array value supplied to ArgumentList.
+This is known as array splatting.
+
+```yaml
+Type: Object
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: 3
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
 ### -Credential
 Specifies a user account that has permission to perform this action.
 The default is the current user.
@@ -66,8 +83,23 @@ Parameter Sets: (All)
 Aliases:
 
 Required: False
-Position: 3
+Position: 4
 Default value: [System.Management.Automation.PSCredential]::Empty
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -ProgressAction
+{{ Fill ProgressAction Description }}
+
+```yaml
+Type: ActionPreference
+Parameter Sets: (All)
+Aliases: proga
+
+Required: False
+Position: Named
+Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
 ```

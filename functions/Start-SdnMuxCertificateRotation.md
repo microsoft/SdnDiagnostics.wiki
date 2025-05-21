@@ -9,21 +9,22 @@ Performs a certificate rotation operation for the Load Balancer Muxes.
 ```
 Start-SdnMuxCertificateRotation -NetworkController <String> -Credential <PSCredential>
  [-NcRestCredential <PSCredential>] [-NcRestCertificate <X509Certificate>] [-GenerateCertificate]
- -CertPassword <SecureString> [-NotAfter <DateTime>] [-Force] [<CommonParameters>]
+ -CertPassword <SecureString> [-NotAfter <DateTime>] [-Force] [-ProgressAction <ActionPreference>]
+ [<CommonParameters>]
 ```
 
 ### CertConfig
 ```
 Start-SdnMuxCertificateRotation -NetworkController <String> -Credential <PSCredential>
  [-NcRestCredential <PSCredential>] [-NcRestCertificate <X509Certificate>] -CertRotateConfig <Hashtable>
- [-Force] [<CommonParameters>]
+ [-Force] [-ProgressAction <ActionPreference>] [<CommonParameters>]
 ```
 
 ### Pfx
 ```
 Start-SdnMuxCertificateRotation -NetworkController <String> -Credential <PSCredential>
  [-NcRestCredential <PSCredential>] [-NcRestCertificate <X509Certificate>] -CertPath <String>
- -CertPassword <SecureString> [-Force] [<CommonParameters>]
+ -CertPassword <SecureString> [-Force] [-ProgressAction <ActionPreference>] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -190,6 +191,21 @@ Aliases:
 Required: False
 Position: Named
 Default value: False
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -ProgressAction
+{{ Fill ProgressAction Description }}
+
+```yaml
+Type: ActionPreference
+Parameter Sets: (All)
+Aliases: proga
+
+Required: False
+Position: Named
+Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
 ```

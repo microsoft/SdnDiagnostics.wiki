@@ -7,19 +7,20 @@ Gets the firewall rules from OVSDB firewall database
 
 ### Default (Default)
 ```
-Get-SdnOvsdbFirewallRule [-ComputerName <String[]>] [-Credential <PSCredential>] [<CommonParameters>]
+Get-SdnOvsdbFirewallRule [-ComputerName <String[]>] [-Credential <PSCredential>]
+ [-ProgressAction <ActionPreference>] [<CommonParameters>]
 ```
 
 ### RuleId
 ```
 Get-SdnOvsdbFirewallRule [-RuleId <Guid>] [-ComputerName <String[]>] [-Credential <PSCredential>]
- [<CommonParameters>]
+ [-ProgressAction <ActionPreference>] [<CommonParameters>]
 ```
 
 ### VirtualNicId
 ```
 Get-SdnOvsdbFirewallRule [-VirtualNicId <Guid>] [-ComputerName <String[]>] [-Credential <PSCredential>]
- [<CommonParameters>]
+ [-ProgressAction <ActionPreference>] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -108,6 +109,21 @@ Aliases:
 Required: False
 Position: Named
 Default value: [System.Management.Automation.PSCredential]::Empty
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -ProgressAction
+{{ Fill ProgressAction Description }}
+
+```yaml
+Type: ActionPreference
+Parameter Sets: (All)
+Aliases: proga
+
+Required: False
+Position: Named
+Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
 ```

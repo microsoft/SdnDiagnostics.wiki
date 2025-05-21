@@ -6,7 +6,8 @@ Start ETW Trace capture based on Role
 ## SYNTAX
 
 ```
-Stop-SdnEtwTraceCapture [-Role] <String> [[-Providers] <String>] [<CommonParameters>]
+Stop-SdnEtwTraceCapture [-Role] <String> [[-Providers] <String>] [-ProgressAction <ActionPreference>]
+ [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -49,6 +50,21 @@ Aliases:
 Required: False
 Position: 2
 Default value: Default
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -ProgressAction
+{{ Fill ProgressAction Description }}
+
+```yaml
+Type: ActionPreference
+Parameter Sets: (All)
+Aliases: proga
+
+Required: False
+Position: Named
+Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
 ```

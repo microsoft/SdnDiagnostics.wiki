@@ -8,7 +8,7 @@ Ensure certificates specified present on the machine.
 
 ```
 Test-SdnCertificateRotationConfig [-NcNodeList] <PSObject[]> [-CertRotateConfig] <Hashtable>
- [[-Credential] <PSCredential>] [<CommonParameters>]
+ [[-Credential] <PSCredential>] [-ProgressAction <ActionPreference>] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -67,6 +67,21 @@ Aliases:
 Required: False
 Position: 3
 Default value: [System.Management.Automation.PSCredential]::Empty
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -ProgressAction
+{{ Fill ProgressAction Description }}
+
+```yaml
+Type: ActionPreference
+Parameter Sets: (All)
+Aliases: proga
+
+Required: False
+Position: Named
+Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
 ```

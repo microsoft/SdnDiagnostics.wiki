@@ -8,14 +8,16 @@ Enables netsh tracing based on pre-configured trace providers.
 ### Local (Default)
 ```
 Start-SdnNetshTrace -Role <String> [-OutputDirectory <String>] [-MaxTraceSize <Int32>] [-Capture <String>]
- [-Overwrite <String>] [-Correlation <String>] [-Report <String>] [-Providers <String>] [<CommonParameters>]
+ [-CaptureType <String>] [-Overwrite <String>] [-Correlation <String>] [-Report <String>] [-Providers <String>]
+ [-ProgressAction <ActionPreference>] [<CommonParameters>]
 ```
 
 ### Remote
 ```
 Start-SdnNetshTrace -Role <String> [-OutputDirectory <String>] [-MaxTraceSize <Int32>] [-Capture <String>]
- [-Overwrite <String>] [-Correlation <String>] [-Report <String>] [-Providers <String>]
- [-ComputerName <String[]>] [-Credential <PSCredential>] [<CommonParameters>]
+ [-CaptureType <String>] [-Overwrite <String>] [-Correlation <String>] [-Report <String>] [-Providers <String>]
+ [-ComputerName <String[]>] [-Credential <PSCredential>] [-ProgressAction <ActionPreference>]
+ [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -95,6 +97,23 @@ Aliases:
 Required: False
 Position: Named
 Default value: Yes
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -CaptureType
+Optional.
+Specifies if want to capture physical network or vmswitch.
+If unspecified, the default is Both.
+
+```yaml
+Type: String
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: Named
+Default value: Physical
 Accept pipeline input: False
 Accept wildcard characters: False
 ```
@@ -194,6 +213,21 @@ Aliases:
 Required: False
 Position: Named
 Default value: [System.Management.Automation.PSCredential]::Empty
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -ProgressAction
+{{ Fill ProgressAction Description }}
+
+```yaml
+Type: ActionPreference
+Parameter Sets: (All)
+Aliases: proga
+
+Required: False
+Position: Named
+Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
 ```

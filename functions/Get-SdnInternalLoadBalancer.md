@@ -8,19 +8,21 @@ Performs lookups and joins between OVSDB resources, load balancers and virtual n
 ### Default (Default)
 ```
 Get-SdnInternalLoadBalancer -NcUri <Uri> [-Credential <PSCredential>] [-NcRestCredential <PSCredential>]
- [-NcRestCertificate <X509Certificate>] [<CommonParameters>]
+ [-NcRestCertificate <X509Certificate>] [-ProgressAction <ActionPreference>] [<CommonParameters>]
 ```
 
 ### ProviderAddress
 ```
 Get-SdnInternalLoadBalancer -NcUri <Uri> -ProviderAddress <IPAddress> [-Credential <PSCredential>]
- [-NcRestCredential <PSCredential>] [-NcRestCertificate <X509Certificate>] [<CommonParameters>]
+ [-NcRestCredential <PSCredential>] [-NcRestCertificate <X509Certificate>] [-ProgressAction <ActionPreference>]
+ [<CommonParameters>]
 ```
 
 ### IPAddress
 ```
 Get-SdnInternalLoadBalancer -NcUri <Uri> -IPAddress <IPAddress> [-Credential <PSCredential>]
- [-NcRestCredential <PSCredential>] [-NcRestCertificate <X509Certificate>] [<CommonParameters>]
+ [-NcRestCredential <PSCredential>] [-NcRestCertificate <X509Certificate>] [-ProgressAction <ActionPreference>]
+ [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -125,6 +127,21 @@ Enter a variable that contains a certificate or a command or expression that get
 Type: X509Certificate
 Parameter Sets: (All)
 Aliases:
+
+Required: False
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -ProgressAction
+{{ Fill ProgressAction Description }}
+
+```yaml
+Type: ActionPreference
+Parameter Sets: (All)
+Aliases: proga
 
 Required: False
 Position: Named

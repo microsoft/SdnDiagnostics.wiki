@@ -5,15 +5,10 @@ Retrieves the virtual machine network adapters that are allocated on a hyper-v h
 
 ## SYNTAX
 
-### Local (Default)
 ```
-Get-SdnVMNetworkAdapter [-VmState <VMState>] [<CommonParameters>]
-```
-
-### Remote
-```
-Get-SdnVMNetworkAdapter [-ComputerName <String[]>] [-VmState <VMState>] [-Credential <PSCredential>] [-AsJob]
- [-PassThru] [-Timeout <Int32>] [<CommonParameters>]
+Get-SdnVMNetworkAdapter [-All] [[-VMName] <String>] [[-Name] <String>] [[-MacAddress] <String>] [-ManagementOS]
+ [[-SwitchName] <String>] [[-ComputerName] <String[]>] [[-Credential] <PSCredential>]
+ [-ProgressAction <ActionPreference>] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -31,22 +26,99 @@ Get-SdnVMNetworkAdapter -ComputerName 'Server01','Server02'
 Get-SdnVMNetworkAdapter -ComputerName 'Server01','Server02' -Credential (Get-Credential)
 ```
 
-### EXAMPLE 3
-```
-Get-SdnVMNetworkAdapter -ComputerName 'Server01','Server02' -AsJob
-```
-
-### EXAMPLE 4
-```
-Get-SdnVMNetworkAdapter -ComputerName 'Server01','Server02' -AsJob -PassThru
-```
-
-### EXAMPLE 5
-```
-Get-SdnVMNetworkAdapter -ComputerName 'Server01','Server02' -AsJob -PassThru -Timeout 600
-```
-
 ## PARAMETERS
+
+### -All
+Specifies all virtual network adapters in the system, regardless of whether the virtual network adapter is in the management operating system or in a virtual machine.
+
+```yaml
+Type: SwitchParameter
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: Named
+Default value: False
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -VMName
+Specifies the name of the virtual machine whose network adapters are to be retrieved.
+
+```yaml
+Type: String
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: 1
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -Name
+Specifies the name of the network adapter to be retrieved.
+
+```yaml
+Type: String
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: 2
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -MacAddress
+Specifies the MAC address of the network adapter to be retrieved.
+
+```yaml
+Type: String
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: 3
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -ManagementOS
+Specifies the management operating system, i.e.
+the virtual machine host operating system.
+
+```yaml
+Type: SwitchParameter
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: Named
+Default value: False
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -SwitchName
+Specifies the name of the virtual switch whose network adapters are to be retrieved.
+(This parameter is available only for virtual network adapters in the management operating system.)
+
+```yaml
+Type: String
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: 4
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
 
 ### -ComputerName
 Type the NetBIOS name, an IP address, or a fully qualified domain name of one or more remote computers.
@@ -55,28 +127,12 @@ When the computer is in a different domain than the user, the fully qualified do
 
 ```yaml
 Type: String[]
-Parameter Sets: Remote
-Aliases:
-
-Required: False
-Position: Named
-Default value: None
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
-### -VmState
-{{ Fill VmState Description }}
-
-```yaml
-Type: VMState
 Parameter Sets: (All)
 Aliases:
-Accepted values: Other, Running, Off, Stopping, Saved, Paused, Starting, Reset, Saving, Pausing, Resuming, FastSaved, FastSaving, RunningCritical, OffCritical, StoppingCritical, SavedCritical, PausedCritical, StartingCritical, ResetCritical, SavingCritical, PausingCritical, ResumingCritical, FastSavedCritical, FastSavingCritical
 
 Required: False
-Position: Named
-Default value: Running
+Position: 5
+Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
 ```
@@ -87,58 +143,27 @@ The default is the current user.
 
 ```yaml
 Type: PSCredential
-Parameter Sets: Remote
+Parameter Sets: (All)
 Aliases:
 
 Required: False
-Position: Named
+Position: 6
 Default value: [System.Management.Automation.PSCredential]::Empty
 Accept pipeline input: False
 Accept wildcard characters: False
 ```
 
-### -AsJob
-Switch indicating to trigger a background job to perform the operation.
+### -ProgressAction
+{{ Fill ProgressAction Description }}
 
 ```yaml
-Type: SwitchParameter
-Parameter Sets: Remote
-Aliases:
+Type: ActionPreference
+Parameter Sets: (All)
+Aliases: proga
 
 Required: False
 Position: Named
-Default value: False
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
-### -PassThru
-Switch indicating to wait for background job completes and display results to current session.
-
-```yaml
-Type: SwitchParameter
-Parameter Sets: Remote
-Aliases:
-
-Required: False
-Position: Named
-Default value: False
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
-### -Timeout
-Specify the timeout duration to wait before job is automatically terminated.
-If omitted, defaults to 600 seconds.
-
-```yaml
-Type: Int32
-Parameter Sets: Remote
-Aliases:
-
-Required: False
-Position: Named
-Default value: 600
+Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
 ```

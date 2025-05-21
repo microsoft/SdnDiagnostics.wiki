@@ -7,31 +7,32 @@ Gets the physical port table results from OVSDB MS_VTEP database.
 
 ### Default (Default)
 ```
-Get-SdnOvsdbPhysicalPort [-ComputerName <String[]>] [-Credential <PSCredential>] [<CommonParameters>]
+Get-SdnOvsdbPhysicalPort [-ComputerName <String[]>] [-Credential <PSCredential>]
+ [-ProgressAction <ActionPreference>] [<CommonParameters>]
 ```
 
-### PortId
+### PortName
 ```
-Get-SdnOvsdbPhysicalPort [-PortId <Guid>] [-ComputerName <String[]>] [-Credential <PSCredential>]
- [<CommonParameters>]
+Get-SdnOvsdbPhysicalPort [-PortName <Guid>] [-ComputerName <String[]>] [-Credential <PSCredential>]
+ [-ProgressAction <ActionPreference>] [<CommonParameters>]
 ```
 
 ### Name
 ```
 Get-SdnOvsdbPhysicalPort [-Name <Guid>] [-ComputerName <String[]>] [-Credential <PSCredential>]
- [<CommonParameters>]
+ [-ProgressAction <ActionPreference>] [<CommonParameters>]
 ```
 
 ### VMName
 ```
 Get-SdnOvsdbPhysicalPort [-VMName <String>] [-ComputerName <String[]>] [-Credential <PSCredential>]
- [<CommonParameters>]
+ [-ProgressAction <ActionPreference>] [<CommonParameters>]
 ```
 
 ### MacAddress
 ```
 Get-SdnOvsdbPhysicalPort [-MacAddress <String>] [-ComputerName <String[]>] [-Credential <PSCredential>]
- [<CommonParameters>]
+ [-ProgressAction <ActionPreference>] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -51,12 +52,12 @@ Get-SdnOvsdbPhysicalPort -ComputerName 'Server01','Server02' -Credential (Get-Cr
 
 ## PARAMETERS
 
-### -PortId
-The port ID of the physical port to return.
+### -PortName
+The port name of the physical port to return.
 
 ```yaml
 Type: Guid
-Parameter Sets: PortId
+Parameter Sets: PortName
 Aliases:
 
 Required: False
@@ -139,6 +140,21 @@ Aliases:
 Required: False
 Position: Named
 Default value: [System.Management.Automation.PSCredential]::Empty
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -ProgressAction
+{{ Fill ProgressAction Description }}
+
+```yaml
+Type: ActionPreference
+Parameter Sets: (All)
+Aliases: proga
+
+Required: False
+Position: Named
+Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
 ```

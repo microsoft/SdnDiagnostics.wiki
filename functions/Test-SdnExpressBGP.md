@@ -7,7 +7,8 @@
 
 ```
 Test-SdnExpressBGP [[-RouterIPAddress] <String>] [[-LocalIPAddress] <String>] [[-LocalASN] <String>]
- [[-Wait] <Int32>] [[-ComputerName] <String>] [-force] [[-BGPHost] <BGPHost>] [<CommonParameters>]
+ [[-Wait] <Int32>] [[-ComputerName] <String>] [-force] [[-BGPHost] <BGPHost>]
+ [-ProgressAction <ActionPreference>] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -121,6 +122,21 @@ Accept wildcard characters: False
 Type: SwitchParameter
 Parameter Sets: (All)
 Aliases:
+
+Required: False
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -ProgressAction
+{{ Fill ProgressAction Description }}
+
+```yaml
+Type: ActionPreference
+Parameter Sets: (All)
+Aliases: proga
 
 Required: False
 Position: Named

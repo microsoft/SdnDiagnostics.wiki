@@ -9,13 +9,13 @@ The function will update the $Global:SdnDiagnostics.EnvironmentInfo variable.
 ### RestCredential (Default)
 ```
 Get-SdnInfrastructureInfo [-NetworkController <String>] [-Credential <PSCredential>] [-NcUri <Uri>]
- [-NcRestCredential <PSCredential>] [-Force] [<CommonParameters>]
+ [-NcRestCredential <PSCredential>] [-Force] [-ProgressAction <ActionPreference>] [<CommonParameters>]
 ```
 
 ### RestCertificate
 ```
 Get-SdnInfrastructureInfo [-NetworkController <String>] [-Credential <PSCredential>] [-NcUri <Uri>]
- -NcRestCertificate <X509Certificate> [-Force] [<CommonParameters>]
+ -NcRestCertificate <X509Certificate> [-Force] [-ProgressAction <ActionPreference>] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -125,6 +125,21 @@ Aliases:
 Required: False
 Position: Named
 Default value: False
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -ProgressAction
+{{ Fill ProgressAction Description }}
+
+```yaml
+Type: ActionPreference
+Parameter Sets: (All)
+Aliases: proga
+
+Required: False
+Position: Named
+Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
 ```

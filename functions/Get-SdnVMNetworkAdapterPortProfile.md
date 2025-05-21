@@ -5,14 +5,21 @@ Retrieves the port profile applied to the virtual machine network interfaces.
 
 ## SYNTAX
 
-### SingleVM (Default)
+### VM
 ```
-Get-SdnVMNetworkAdapterPortProfile -VMName <String> [-HostVmNic] [<CommonParameters>]
+Get-SdnVMNetworkAdapterPortProfile -VMName <String> [-Name <String>] [-ProgressAction <ActionPreference>]
+ [<CommonParameters>]
 ```
 
-### AllVMs
+### Management
 ```
-Get-SdnVMNetworkAdapterPortProfile [-AllVMs] [-HostVmNic] [<CommonParameters>]
+Get-SdnVMNetworkAdapterPortProfile [-Name <String>] [-ManagementOS] [-ProgressAction <ActionPreference>]
+ [<CommonParameters>]
+```
+
+### All
+```
+Get-SdnVMNetworkAdapterPortProfile [-All] [-ProgressAction <ActionPreference>] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -27,7 +34,7 @@ Get-SdnVMNetworkAdapterPortProfile -VMName 'VM01'
 
 ### EXAMPLE 2
 ```
-Get-SdnVMNetworkAdapterPortProfile -AllVMs
+Get-SdnVMNetworkAdapterPortProfile -All
 ```
 
 ## PARAMETERS
@@ -37,7 +44,7 @@ Specifies the name of the virtual machine to be retrieved.
 
 ```yaml
 Type: String
-Parameter Sets: SingleVM
+Parameter Sets: VM
 Aliases:
 
 Required: True
@@ -47,12 +54,27 @@ Accept pipeline input: False
 Accept wildcard characters: False
 ```
 
-### -AllVMs
+### -Name
+{{ Fill Name Description }}
+
+```yaml
+Type: String
+Parameter Sets: VM, Management
+Aliases:
+
+Required: False
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -All
 Switch to indicate to get all the virtual machines network interfaces on the hypervisor host.
 
 ```yaml
 Type: SwitchParameter
-Parameter Sets: AllVMs
+Parameter Sets: All
 Aliases:
 
 Required: True
@@ -62,18 +84,33 @@ Accept pipeline input: False
 Accept wildcard characters: False
 ```
 
-### -HostVmNic
+### -ManagementOS
 When true, displays Port Profiles of Host VNics.
 Otherwise displays Port Profiles of Vm VNics.
 
 ```yaml
 Type: SwitchParameter
-Parameter Sets: (All)
+Parameter Sets: Management
 Aliases:
+
+Required: True
+Position: Named
+Default value: False
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -ProgressAction
+{{ Fill ProgressAction Description }}
+
+```yaml
+Type: ActionPreference
+Parameter Sets: (All)
+Aliases: proga
 
 Required: False
 Position: Named
-Default value: False
+Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
 ```

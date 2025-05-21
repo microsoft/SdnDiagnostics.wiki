@@ -6,8 +6,9 @@ Enumerates the rules contained within the specific group within Virtual Filterin
 ## SYNTAX
 
 ```
-Get-SdnVfpPortRule [-PortId] <Guid> [-Layer] <String> [-Group] <String> [[-Name] <String>]
- [[-ComputerName] <String>] [[-Credential] <PSCredential>] [<CommonParameters>]
+Get-SdnVfpPortRule [-PortName] <Guid> [-Layer] <String> [-Group] <String> [[-Name] <String>]
+ [[-ComputerName] <String>] [[-Credential] <PSCredential>] [-ProgressAction <ActionPreference>]
+ [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -17,18 +18,18 @@ Get-SdnVfpPortRule [-PortId] <Guid> [-Layer] <String> [-Group] <String> [[-Name]
 
 ### EXAMPLE 1
 ```
-Get-SdnVfpPortRule -PortId '2152523D-333F-4082-ADE4-107D8CA75F5B' -Layer 'SLB_NAT_LAYER' -Group 'SLB_GROUP_NAT_IPv4_IN'
+Get-SdnVfpPortRule -PortName '2152523D-333F-4082-ADE4-107D8CA75F5B' -Layer 'SLB_NAT_LAYER' -Group 'SLB_GROUP_NAT_IPv4_IN'
 ```
 
 ### EXAMPLE 2
 ```
-Get-SdnVfpPortRule -PortId '2152523D-333F-4082-ADE4-107D8CA75F5B' -Layer 'SLB_NAT_LAYER' -Group 'SLB_GROUP_NAT_IPv4_IN' -Name 'SLB_DEFAULT_RULE'
+Get-SdnVfpPortRule -PortName '2152523D-333F-4082-ADE4-107D8CA75F5B' -Layer 'SLB_NAT_LAYER' -Group 'SLB_GROUP_NAT_IPv4_IN' -Name 'SLB_DEFAULT_RULE'
 ```
 
 ## PARAMETERS
 
-### -PortId
-The Port ID GUID for the network interface.
+### -PortName
+The port name for the network interface.
 
 ```yaml
 Type: Guid
@@ -116,6 +117,21 @@ Aliases:
 Required: False
 Position: 6
 Default value: [System.Management.Automation.PSCredential]::Empty
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -ProgressAction
+{{ Fill ProgressAction Description }}
+
+```yaml
+Type: ActionPreference
+Parameter Sets: (All)
+Aliases: proga
+
+Required: False
+Position: Named
+Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
 ```

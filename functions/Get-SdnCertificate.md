@@ -7,17 +7,20 @@ Returns a list of the certificates within the given certificate store.
 
 ### Default (Default)
 ```
-Get-SdnCertificate -Path <String> [<CommonParameters>]
+Get-SdnCertificate -Path <String> [-NetworkControllerOid] [-ProgressAction <ActionPreference>]
+ [<CommonParameters>]
 ```
 
 ### Thumbprint
 ```
-Get-SdnCertificate -Path <String> [-Thumbprint <String>] [<CommonParameters>]
+Get-SdnCertificate -Path <String> [-Thumbprint <String>] [-NetworkControllerOid]
+ [-ProgressAction <ActionPreference>] [<CommonParameters>]
 ```
 
 ### Subject
 ```
-Get-SdnCertificate -Path <String> [-Subject <String>] [<CommonParameters>]
+Get-SdnCertificate -Path <String> [-Subject <String>] [-NetworkControllerOid]
+ [-ProgressAction <ActionPreference>] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -49,7 +52,7 @@ Accept wildcard characters: False
 ```
 
 ### -Subject
-{{ Fill Subject Description }}
+Specifies the subject of the certificate to search for.
 
 ```yaml
 Type: String
@@ -64,12 +67,42 @@ Accept wildcard characters: False
 ```
 
 ### -Thumbprint
-{{ Fill Thumbprint Description }}
+Specifies the thumbprint of the certificate to search for.
 
 ```yaml
 Type: String
 Parameter Sets: Thumbprint
 Aliases:
+
+Required: False
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -NetworkControllerOid
+Optional parameter that filters the certificates based on the Network Controller OID.
+
+```yaml
+Type: SwitchParameter
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: Named
+Default value: False
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -ProgressAction
+{{ Fill ProgressAction Description }}
+
+```yaml
+Type: ActionPreference
+Parameter Sets: (All)
+Aliases: proga
 
 Required: False
 Position: Named

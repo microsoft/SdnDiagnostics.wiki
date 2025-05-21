@@ -7,7 +7,7 @@ Used to convert existing etw (.etl) provider traces into text readable format
 
 ```
 Convert-SdnEtwTraceToTxt [-FileName] <String> [[-Destination] <String>] [[-Overwrite] <String>]
- [[-Report] <String>] [<CommonParameters>]
+ [[-Report] <String>] [-ProgressAction <ActionPreference>] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -96,6 +96,21 @@ Aliases:
 Required: False
 Position: 4
 Default value: No
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -ProgressAction
+{{ Fill ProgressAction Description }}
+
+```yaml
+Type: ActionPreference
+Parameter Sets: (All)
+Aliases: proga
+
+Required: False
+Position: Named
+Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
 ```

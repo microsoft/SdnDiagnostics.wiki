@@ -1,4 +1,4 @@
-# New-SdnCertificate
+# New-SdnSelfSignedCertificate
 
 ## SYNOPSIS
 Creates a new self-signed certificate for use with SDN fabric.
@@ -6,8 +6,8 @@ Creates a new self-signed certificate for use with SDN fabric.
 ## SYNTAX
 
 ```
-New-SdnCertificate [-Subject] <String> [[-CertStoreLocation] <String>] [-NotAfter] <DateTime>
- [<CommonParameters>]
+New-SdnSelfSignedCertificate [-Subject] <String> [[-CertStoreLocation] <String>] [-NotAfter] <DateTime>
+ [-ProgressAction <ActionPreference>] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -17,7 +17,7 @@ New-SdnCertificate [-Subject] <String> [[-CertStoreLocation] <String>] [-NotAfte
 
 ### EXAMPLE 1
 ```
-New-SdnCertificate -Subject rest.sdn.contoso -CertStoreLocation Cert:\LocalMachine\My
+New-SdnSelfSignedCertificate -Subject rest.sdn.contoso -CertStoreLocation Cert:\LocalMachine\My
 ```
 
 ## PARAMETERS
@@ -66,6 +66,21 @@ Aliases:
 
 Required: True
 Position: 3
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -ProgressAction
+{{ Fill ProgressAction Description }}
+
+```yaml
+Type: ActionPreference
+Parameter Sets: (All)
+Aliases: proga
+
+Required: False
+Position: Named
 Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False

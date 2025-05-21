@@ -6,7 +6,8 @@ Returns the results that have been saved to cache as part of running Debug-SdnFa
 ## SYNTAX
 
 ```
-Get-SdnFabricInfrastructureResult [[-Role] <String>] [[-Name] <String>] [<CommonParameters>]
+Get-SdnFabricInfrastructureResult [[-Role] <String>] [[-Name] <String>] [-ProgressAction <ActionPreference>]
+ [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -26,7 +27,7 @@ Get-SdnFabricInfrastructureResult -Role Server
 
 ### EXAMPLE 3
 ```
-Get-SdnFabricInfrastructureResult -Role Server -Name 'Test-ServiceState'
+Get-SdnFabricInfrastructureResult -Role Server -Name 'Test-SdnServiceState'
 ```
 
 ## PARAMETERS
@@ -56,6 +57,21 @@ Aliases:
 
 Required: False
 Position: 2
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -ProgressAction
+{{ Fill ProgressAction Description }}
+
+```yaml
+Type: ActionPreference
+Parameter Sets: (All)
+Aliases: proga
+
+Required: False
+Position: Named
 Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False

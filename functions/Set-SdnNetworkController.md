@@ -7,12 +7,14 @@ Sets network controller application settings.
 
 ### RestIPAddress
 ```
-Set-SdnNetworkController -RestIpAddress <String> [-Credential <PSCredential>] [<CommonParameters>]
+Set-SdnNetworkController -RestIpAddress <String> [-Credential <PSCredential>]
+ [-ProgressAction <ActionPreference>] [<CommonParameters>]
 ```
 
 ### RestName
 ```
-Set-SdnNetworkController [-RestName] [-Credential <PSCredential>] [<CommonParameters>]
+Set-SdnNetworkController [-RestName] [-Credential <PSCredential>] [-ProgressAction <ActionPreference>]
+ [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -69,6 +71,21 @@ Specify this parameter only if you run this cmdlet on a computer that is not par
 Type: PSCredential
 Parameter Sets: (All)
 Aliases:
+
+Required: False
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -ProgressAction
+{{ Fill ProgressAction Description }}
+
+```yaml
+Type: ActionPreference
+Parameter Sets: (All)
+Aliases: proga
 
 Required: False
 Position: Named
