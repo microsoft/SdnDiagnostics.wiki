@@ -49,19 +49,19 @@ $server.properties.managementAddresses
 Once you have located the hypervisor host that the virtual machine resides on that is using the network interface, connect to the host. Verify that the port profile settings are correct. If the settings are not correct, then Virtual Filtering Platform (VFP) will not be able to manage or configure policy for the adapter correctly.
 ![image](https://user-images.githubusercontent.com/18577812/233489408-5f8c5a8f-a8a7-44ac-9d12-40d1cc3521eb.png)
 
-If the MacAddress returned does not match what is in `NetworkInterfaces` for the resource, then you will need to use Hyper-V commands to update the MAC address.
-```powershell
-# StaticMacAddress should match the MacAddress for the network interface within Network Controller
-$adapter = Get-VMNetworkAdapter -VMName 'Contoso-VM1'
-Set-VMNetworkAdapter -VMNetworkAdapter $adapter -StaticMacAddress '00-1D-D8-B7-1C-16'
-```
-> NOTE: If you have multiple adapters associated with the virtual machine, you will need to specify the specific adapter.
+- **Incorrect MacAddress**: If the MacAddress returned does not match what is in `NetworkInterfaces` for the resource, then you will need to use Hyper-V commands to update the MAC address.
+    ```powershell
+    # StaticMacAddress should match the MacAddress for the network interface within Network Controller
+    $adapter = Get-VMNetworkAdapter -VMName 'Contoso-VM1'
+    Set-VMNetworkAdapter -VMNetworkAdapter $adapter -StaticMacAddress '00-1D-D8-B7-1C-16'
+    ```
+    > NOTE: If you have multiple adapters associated with the virtual machine, you will need to specify the specific adapter.
 
-ProfileId should be the same as the InstanceID of the resource within `NetworkInterfaces` and ProfileData should be set to 1 (enabled). If the PortProfile or ProfileId are not set correctly, leverage [Set-SdnVMNetworkAdapterPortProfile](https://github.com/microsoft/SdnDiagnostics/wiki/Set-SdnVMNetworkAdapterPortProfile) to configure this.
-```powershell
-# ProfileId should match the instanceID value of the NetworkInterface object from Network Controller
-Set-SdnVMNetworkAdapterPortProfile -VMName 'Contoso-VM1' -MacAddress 001DD8B71C16 -ProfileId 6b798741-5583-4fb5-a96e-a2eaf9a7ff8e
-```
+- **Incorrect ProfileId**: ProfileId should be the same as the InstanceID of the resource within `NetworkInterfaces` and ProfileData should be set to 1 (enabled). If the PortProfile or ProfileId are not set correctly, leverage [Set-SdnVMNetworkAdapterPortProfile](https://github.com/microsoft/SdnDiagnostics/wiki/Set-SdnVMNetworkAdapterPortProfile) to configure this.
+    ```powershell
+    # ProfileId should match the instanceID value of the NetworkInterface object from Network Controller
+    Set-SdnVMNetworkAdapterPortProfile -VMName 'Contoso-VM1' -MacAddress 001DD8B71C16 -ProfileId 6b798741-5583-4fb5-a96e-a2eaf9a7ff8e
+    ```
 
 Check the VFP port state of the resource. This may include useful statistics related to port that is associated with the virtual network adapter, such as Bytes Sent/Received and Ingress/Egress counters. If you see an equal amount of traffic in/out, then it's an indication that traffic is flowing from a datapath perspective.
 ```powershell
