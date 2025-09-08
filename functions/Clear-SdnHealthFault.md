@@ -1,12 +1,12 @@
-# Test-SdnNonSelfSignedCertificateInTrustedRootStore
+# Clear-SdnHealthFault
 
 ## SYNOPSIS
-Validate the Cert in Host's Root CA Store to detect if any Non Root Cert exist
+Clears a specific health fault by its unique ID.
 
 ## SYNTAX
 
 ```
-Test-SdnNonSelfSignedCertificateInTrustedRootStore [-ProgressAction <ActionPreference>] [<CommonParameters>]
+Clear-SdnHealthFault [-Id] <String> [-ProgressAction <ActionPreference>] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -14,14 +14,28 @@ Test-SdnNonSelfSignedCertificateInTrustedRootStore [-ProgressAction <ActionPrefe
 
 ## EXAMPLES
 
-### Example 1
-```powershell
-PS C:\> {{ Add example code here }}
+### EXAMPLE 1
+```
+Get-HealthFault | Format-Table -Property FaultId, FaultType, FaultingObjectUniqueId, FaultingObjectType
+PS> Clear-SdnHealthFault -Id "{79eba061-f88f-4205-bcfa-dc9196ae5338}"
 ```
 
-{{ Add example description here }}
-
 ## PARAMETERS
+
+### -Id
+The unique ID of the health fault to clear.
+
+```yaml
+Type: String
+Parameter Sets: (All)
+Aliases:
+
+Required: True
+Position: 1
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
 
 ### -ProgressAction
 {{ Fill ProgressAction Description }}

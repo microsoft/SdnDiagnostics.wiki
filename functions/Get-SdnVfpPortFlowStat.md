@@ -1,92 +1,70 @@
-# Test-SdnResourceConfigurationState
+# Get-SdnVfpPortFlowStat
 
 ## SYNOPSIS
-Validate that the configurationState of the resources.
+Returns the current VFP port flow statistics for the specified port.
 
 ## SYNTAX
 
-### RestCredential (Default)
 ```
-Test-SdnResourceConfigurationState -Resource <String> -NcUri <Uri> [-NcRestCredential <PSCredential>]
- [-ProgressAction <ActionPreference>] [<CommonParameters>]
-```
-
-### RestCertificate
-```
-Test-SdnResourceConfigurationState -Resource <String> -NcUri <Uri> -NcRestCertificate <X509Certificate>
+Get-SdnVfpPortFlowStat [-PortName] <Guid> [[-ComputerName] <String>] [[-Credential] <PSCredential>]
  [-ProgressAction <ActionPreference>] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
-{{ Fill in the Description }}
+Executes 'vfpctrl.exe /get-port-flow-stats /port $port' to return back the current flow statistics of the port specified.
 
 ## EXAMPLES
 
-### Example 1
-```powershell
-PS C:\> {{ Add example code here }}
+### EXAMPLE 1
 ```
-
-{{ Add example description here }}
+Get-SdnVfpPortFlowStat -PortName 3DC59D2B-9BFE-4996-AEB6-2589BD20B559
+```
 
 ## PARAMETERS
 
-### -Resource
-{{ Fill Resource Description }}
+### -PortName
+The port name to return the flow statistics for.
+
+```yaml
+Type: Guid
+Parameter Sets: (All)
+Aliases:
+
+Required: True
+Position: 1
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -ComputerName
+Type the NetBIOS name, an IP address, or a fully qualified domain name of a remote computer.
+The default is the local computer.
 
 ```yaml
 Type: String
 Parameter Sets: (All)
 Aliases:
 
-Required: True
-Position: Named
+Required: False
+Position: 2
 Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
 ```
 
-### -NcUri
-{{ Fill NcUri Description }}
-
-```yaml
-Type: Uri
-Parameter Sets: (All)
-Aliases:
-
-Required: True
-Position: Named
-Default value: None
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
-### -NcRestCredential
-{{ Fill NcRestCredential Description }}
+### -Credential
+Specifies a user account that has permission to perform this action.
+The default is the current user.
 
 ```yaml
 Type: PSCredential
-Parameter Sets: RestCredential
+Parameter Sets: (All)
 Aliases:
 
 Required: False
-Position: Named
+Position: 3
 Default value: [System.Management.Automation.PSCredential]::Empty
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
-### -NcRestCertificate
-{{ Fill NcRestCertificate Description }}
-
-```yaml
-Type: X509Certificate
-Parameter Sets: RestCertificate
-Aliases:
-
-Required: True
-Position: Named
-Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
 ```

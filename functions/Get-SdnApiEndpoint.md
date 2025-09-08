@@ -29,7 +29,7 @@ Get-SdnApiEndpoint -NcUri $NcUri.AbsoluteUri -ResourceName 'VirtualNetworks'
 
 ### EXAMPLE 2
 ```
-Get-SdnApiEndpoint -NcUri $NcUri.AbsoluteUri -ResourceName '/virtualnetworks/contoso-vnet01'
+Get-SdnApiEndpoint -NcUri $NcUri.AbsoluteUri -ResourceRef '/VirtualNetworks/contoso-vnet01'
 ```
 
 ## PARAMETERS

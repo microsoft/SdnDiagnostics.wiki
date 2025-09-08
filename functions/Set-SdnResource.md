@@ -7,16 +7,17 @@ Invokes a web request to SDN API for the requested resource.
 
 ### Resource
 ```
-Set-SdnResource -NcUri <Uri> -Resource <SdnApiResource> -ResourceId <String> -Object <Object>
- [-ApiVersion <String>] [-NcRestCredential <PSCredential>] [-NcRestCertificate <X509Certificate>]
- [-ProgressAction <ActionPreference>] [-WhatIf] [-Confirm] [<CommonParameters>]
+Set-SdnResource -NcUri <Uri> -Resource <SdnApiResource> -ResourceId <String> [-OperationType <String>]
+ [-Object <Object>] [-ApiVersion <String>] [-NcRestCredential <PSCredential>]
+ [-NcRestCertificate <X509Certificate>] [-ProgressAction <ActionPreference>] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ### ResourceRef
 ```
-Set-SdnResource -NcUri <Uri> -ResourceRef <String> -Object <Object> [-ApiVersion <String>]
- [-NcRestCredential <PSCredential>] [-NcRestCertificate <X509Certificate>] [-ProgressAction <ActionPreference>]
- [-WhatIf] [-Confirm] [<CommonParameters>]
+Set-SdnResource -NcUri <Uri> -ResourceRef <String> [-OperationType <String>] [-Object <Object>]
+ [-ApiVersion <String>] [-NcRestCredential <PSCredential>] [-NcRestCertificate <X509Certificate>]
+ [-ProgressAction <ActionPreference>] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -32,6 +33,11 @@ Set-SdnResource -NcUri "https://nc.$env:USERDNSDOMAIN" -ResourceRef "/networkInt
 ### EXAMPLE 2
 ```
 Set-SdnResource -NcUri "https://nc.$env:USERDNSDOMAIN" -Resource "networkInterfaces" -ResourceId "contoso-nic1" -Object $object
+```
+
+### EXAMPLE 3
+```
+Set-SdnResource -NcUri "https://nc.$env:USERDNSDOMAIN" -Resource "networkInterfaces" -ResourceId "contoso-nic1" -OperationType "Delete"
 ```
 
 ## PARAMETERS
@@ -97,15 +103,31 @@ Accept pipeline input: False
 Accept wildcard characters: False
 ```
 
+### -OperationType
+Specify the operation type to perform on the resource (Add or Update or Delete).
+
+```yaml
+Type: String
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: Named
+Default value: Update
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
 ### -Object
-{{ Fill Object Description }}
+The object that represents the resource to be created or updated.
+This parameter is required for Add and Update operations.
 
 ```yaml
 Type: Object
 Parameter Sets: (All)
 Aliases:
 
-Required: True
+Required: False
 Position: Named
 Default value: None
 Accept pipeline input: False

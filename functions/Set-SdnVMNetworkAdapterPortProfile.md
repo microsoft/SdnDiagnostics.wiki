@@ -82,7 +82,7 @@ Accept wildcard characters: False
 ```
 
 ### -ProfileData
-1 = VfpEnabled, 2 = VfpDisabled (usually in the case of Mux).
+1 = VfpEnabled, 2 = VfpDisabled, 6 = VfpEnabledDHCP.
 If ommited, defaults to 1.
 
 ```yaml
