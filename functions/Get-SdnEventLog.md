@@ -7,7 +7,7 @@ Collect the Windows Event Logs for different SDN Roles.
 
 ```
 Get-SdnEventLog [[-Role] <String[]>] [-OutputDirectory] <FileInfo> [[-FromDate] <DateTime>]
- [[-ToDate] <DateTime>] [-ProgressAction <ActionPreference>] [<CommonParameters>]
+ [[-ToDate] <DateTime>] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -85,21 +85,6 @@ Aliases:
 Required: False
 Position: 4
 Default value: (Get-Date)
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
-### -ProgressAction
-{{ Fill ProgressAction Description }}
-
-```yaml
-Type: ActionPreference
-Parameter Sets: (All)
-Aliases: proga
-
-Required: False
-Position: Named
-Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
 ```

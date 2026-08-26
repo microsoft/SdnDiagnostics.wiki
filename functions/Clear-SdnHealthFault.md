@@ -6,7 +6,7 @@ Clears a specific health fault by its unique ID.
 ## SYNTAX
 
 ```
-Clear-SdnHealthFault [-Id] <String> [-ProgressAction <ActionPreference>] [<CommonParameters>]
+Clear-SdnHealthFault [-Id] <String> [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -17,8 +17,9 @@ Clear-SdnHealthFault [-Id] <String> [-ProgressAction <ActionPreference>] [<Commo
 ### EXAMPLE 1
 ```
 Get-HealthFault | Format-Table -Property FaultId, FaultType, FaultingObjectUniqueId, FaultingObjectType
-PS> Clear-SdnHealthFault -Id "{79eba061-f88f-4205-bcfa-dc9196ae5338}"
 ```
+
+PS\> Clear-SdnHealthFault -Id "{79eba061-f88f-4205-bcfa-dc9196ae5338}"
 
 ## PARAMETERS
 
@@ -32,21 +33,6 @@ Aliases:
 
 Required: True
 Position: 1
-Default value: None
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
-### -ProgressAction
-{{ Fill ProgressAction Description }}
-
-```yaml
-Type: ActionPreference
-Parameter Sets: (All)
-Aliases: proga
-
-Required: False
-Position: Named
 Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False

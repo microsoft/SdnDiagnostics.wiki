@@ -6,8 +6,8 @@ Generate new self-signed certificate to be used by the Hyper-V host and distribu
 ## SYNTAX
 
 ```
-New-SdnServerCertificate [[-NotAfter] <DateTime>] [[-Path] <String>] [[-FabricDetails] <Object>]
- [[-Credential] <PSCredential>] [-ProgressAction <ActionPreference>] [<CommonParameters>]
+New-SdnServerCertificate [[-NotAfter] <DateTime>] [[-Path] <String>]
+ [[-FabricDetails] <SdnFabricInfrastructure>] [[-Credential] <PSCredential>] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -55,10 +55,10 @@ Accept wildcard characters: False
 ```
 
 ### -FabricDetails
-The SDN Fabric details derived from Get-SdnInfrastructureInfo.
+The EnvironmentInfo derived from Get-SdnInfrastructureInfo.
 
 ```yaml
-Type: Object
+Type: SdnFabricInfrastructure
 Parameter Sets: (All)
 Aliases:
 
@@ -81,21 +81,6 @@ Aliases:
 Required: False
 Position: 4
 Default value: [System.Management.Automation.PSCredential]::Empty
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
-### -ProgressAction
-{{ Fill ProgressAction Description }}
-
-```yaml
-Type: ActionPreference
-Parameter Sets: (All)
-Aliases: proga
-
-Required: False
-Position: Named
-Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
 ```

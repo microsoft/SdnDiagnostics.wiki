@@ -6,8 +6,7 @@ Gets network controller application settings from the network controller.
 ## SYNTAX
 
 ```
-Get-SdnNetworkController [[-NetworkController] <String>] [[-Credential] <PSCredential>]
- [-ProgressAction <ActionPreference>] [<CommonParameters>]
+Get-SdnNetworkController [[-NetworkController] <String>] [[-Credential] <PSCredential>] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -55,21 +54,6 @@ Aliases:
 Required: False
 Position: 2
 Default value: [System.Management.Automation.PSCredential]::Empty
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
-### -ProgressAction
-{{ Fill ProgressAction Description }}
-
-```yaml
-Type: ActionPreference
-Parameter Sets: (All)
-Aliases: proga
-
-Required: False
-Position: Named
-Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
 ```

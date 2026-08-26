@@ -9,15 +9,14 @@ Enables netsh tracing based on pre-configured trace providers.
 ```
 Start-SdnNetshTrace -Role <String> [-OutputDirectory <String>] [-MaxTraceSize <Int32>] [-Capture <String>]
  [-CaptureType <String>] [-Overwrite <String>] [-Correlation <String>] [-Report <String>] [-Providers <String>]
- [-ProgressAction <ActionPreference>] [<CommonParameters>]
+ [<CommonParameters>]
 ```
 
 ### Remote
 ```
 Start-SdnNetshTrace -Role <String> [-OutputDirectory <String>] [-MaxTraceSize <Int32>] [-Capture <String>]
  [-CaptureType <String>] [-Overwrite <String>] [-Correlation <String>] [-Report <String>] [-Providers <String>]
- [-ComputerName <String[]>] [-Credential <PSCredential>] [-ProgressAction <ActionPreference>]
- [<CommonParameters>]
+ [-ComputerName <String[]>] [-Credential <PSCredential>] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -213,21 +212,6 @@ Aliases:
 Required: False
 Position: Named
 Default value: [System.Management.Automation.PSCredential]::Empty
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
-### -ProgressAction
-{{ Fill ProgressAction Description }}
-
-```yaml
-Type: ActionPreference
-Parameter Sets: (All)
-Aliases: proga
-
-Required: False
-Position: Named
-Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
 ```

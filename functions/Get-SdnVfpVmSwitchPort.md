@@ -7,32 +7,31 @@ Returns a list of ports from within virtual filtering platform.
 
 ### Default (Default)
 ```
-Get-SdnVfpVmSwitchPort [-ComputerName <String[]>] [-Credential <PSCredential>]
- [-ProgressAction <ActionPreference>] [<CommonParameters>]
+Get-SdnVfpVmSwitchPort [-ComputerName <String[]>] [-Credential <PSCredential>] [<CommonParameters>]
 ```
 
 ### Port
 ```
 Get-SdnVfpVmSwitchPort [-PortName <Guid>] [-ComputerName <String[]>] [-Credential <PSCredential>]
- [-ProgressAction <ActionPreference>] [<CommonParameters>]
+ [<CommonParameters>]
 ```
 
 ### VMID
 ```
 Get-SdnVfpVmSwitchPort [-VMID <String>] [-ComputerName <String[]>] [-Credential <PSCredential>]
- [-ProgressAction <ActionPreference>] [<CommonParameters>]
+ [<CommonParameters>]
 ```
 
 ### VMName
 ```
 Get-SdnVfpVmSwitchPort [-VMName <String>] [-ComputerName <String[]>] [-Credential <PSCredential>]
- [-ProgressAction <ActionPreference>] [<CommonParameters>]
+ [<CommonParameters>]
 ```
 
 ### MacAddress
 ```
 Get-SdnVfpVmSwitchPort [-MacAddress <String>] [-ComputerName <String[]>] [-Credential <PSCredential>]
- [-ProgressAction <ActionPreference>] [<CommonParameters>]
+ [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -149,21 +148,6 @@ Aliases:
 Required: False
 Position: Named
 Default value: [System.Management.Automation.PSCredential]::Empty
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
-### -ProgressAction
-{{ Fill ProgressAction Description }}
-
-```yaml
-Type: ActionPreference
-Parameter Sets: (All)
-Aliases: proga
-
-Required: False
-Position: Named
-Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
 ```

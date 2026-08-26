@@ -8,20 +8,19 @@ Gets information about the partitions of a specified Service Fabric partition or
 ### NamedService (Default)
 ```
 Get-SdnServiceFabricPartition [-ApplicationName <String>] -ServiceName <String> [-NetworkController <String>]
- [-Credential <PSCredential>] [-ProgressAction <ActionPreference>] [<CommonParameters>]
+ [-Credential <PSCredential>] [<CommonParameters>]
 ```
 
 ### NamedServiceTypeName
 ```
 Get-SdnServiceFabricPartition [-ApplicationName <String>] -ServiceTypeName <String>
- [-NetworkController <String>] [-Credential <PSCredential>] [-ProgressAction <ActionPreference>]
- [<CommonParameters>]
+ [-NetworkController <String>] [-Credential <PSCredential>] [<CommonParameters>]
 ```
 
 ### PartitionID
 ```
 Get-SdnServiceFabricPartition -PartitionId <Guid> [-NetworkController <String>] [-Credential <PSCredential>]
- [-ProgressAction <ActionPreference>] [<CommonParameters>]
+ [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -133,21 +132,6 @@ Aliases:
 Required: False
 Position: Named
 Default value: [System.Management.Automation.PSCredential]::Empty
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
-### -ProgressAction
-{{ Fill ProgressAction Description }}
-
-```yaml
-Type: ActionPreference
-Parameter Sets: (All)
-Aliases: proga
-
-Required: False
-Position: Named
-Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
 ```

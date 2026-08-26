@@ -7,17 +7,17 @@ Retrieves the EncapOverhead and JumboPacket properties of each network interface
 
 ### Default (Default)
 ```
-Get-SdnNetAdapterEncapOverheadConfig [-ProgressAction <ActionPreference>] [<CommonParameters>]
+Get-SdnNetAdapterEncapOverheadConfig [<CommonParameters>]
 ```
 
 ### Name
 ```
-Get-SdnNetAdapterEncapOverheadConfig -Name <String> [-ProgressAction <ActionPreference>] [<CommonParameters>]
+Get-SdnNetAdapterEncapOverheadConfig -Name <String> [<CommonParameters>]
 ```
 
 ### Id
 ```
-Get-SdnNetAdapterEncapOverheadConfig -Id <String> [-ProgressAction <ActionPreference>] [<CommonParameters>]
+Get-SdnNetAdapterEncapOverheadConfig -Id <String> [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -56,21 +56,6 @@ Parameter Sets: Id
 Aliases:
 
 Required: True
-Position: Named
-Default value: None
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
-### -ProgressAction
-{{ Fill ProgressAction Description }}
-
-```yaml
-Type: ActionPreference
-Parameter Sets: (All)
-Aliases: proga
-
-Required: False
 Position: Named
 Default value: None
 Accept pipeline input: False

@@ -8,15 +8,13 @@ Enables network tracing on the SDN fabric infrastructure related to the specifie
 ### RestCredential (Default)
 ```
 Enable-SdnVipTrace -VirtualIP <String> -NcUri <Uri> [-OutputDirectory <String>]
- [-NcRestCredential <PSCredential>] [-Credential <PSCredential>] [-MaxTraceSize <Int32>]
- [-ProgressAction <ActionPreference>] [<CommonParameters>]
+ [-NcRestCredential <PSCredential>] [-Credential <PSCredential>] [-MaxTraceSize <Int32>] [<CommonParameters>]
 ```
 
 ### RestCertificate
 ```
 Enable-SdnVipTrace -VirtualIP <String> -NcUri <Uri> [-OutputDirectory <String>]
- -NcRestCertificate <X509Certificate> [-Credential <PSCredential>] [-MaxTraceSize <Int32>]
- [-ProgressAction <ActionPreference>] [<CommonParameters>]
+ -NcRestCertificate <X509Certificate> [-Credential <PSCredential>] [-MaxTraceSize <Int32>] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -140,21 +138,6 @@ Aliases:
 Required: False
 Position: Named
 Default value: 1536
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
-### -ProgressAction
-{{ Fill ProgressAction Description }}
-
-```yaml
-Type: ActionPreference
-Parameter Sets: (All)
-Aliases: proga
-
-Required: False
-Position: Named
-Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
 ```

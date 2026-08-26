@@ -7,17 +7,17 @@ Gets virtual switches from the hypervisor.
 
 ### Default (Default)
 ```
-Get-SdnVMSwitch [-VfpEnabled] [-ProgressAction <ActionPreference>] [<CommonParameters>]
+Get-SdnVMSwitch [-VfpEnabled] [<CommonParameters>]
 ```
 
 ### Name
 ```
-Get-SdnVMSwitch -Name <String> [-VfpEnabled] [-ProgressAction <ActionPreference>] [<CommonParameters>]
+Get-SdnVMSwitch -Name <String> [-VfpEnabled] [<CommonParameters>]
 ```
 
 ### Id
 ```
-Get-SdnVMSwitch -Id <String> [-VfpEnabled] [-ProgressAction <ActionPreference>] [<CommonParameters>]
+Get-SdnVMSwitch -Id <String> [-VfpEnabled] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -83,21 +83,6 @@ Aliases:
 Required: False
 Position: Named
 Default value: False
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
-### -ProgressAction
-{{ Fill ProgressAction Description }}
-
-```yaml
-Type: ActionPreference
-Parameter Sets: (All)
-Aliases: proga
-
-Required: False
-Position: Named
-Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
 ```

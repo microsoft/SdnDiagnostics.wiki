@@ -8,14 +8,13 @@ Gets Service Fabric replicas of a partition from Network Controller.
 ### NamedService (Default)
 ```
 Get-SdnServiceFabricReplica [-ApplicationName <String>] -ServiceName <String> [-NetworkController <String>]
- [-Credential <PSCredential>] [-Primary] [-ProgressAction <ActionPreference>] [<CommonParameters>]
+ [-Credential <PSCredential>] [-Primary] [<CommonParameters>]
 ```
 
 ### NamedServiceTypeName
 ```
 Get-SdnServiceFabricReplica [-ApplicationName <String>] [-ServiceTypeName <String>]
- [-NetworkController <String>] [-Credential <PSCredential>] [-Primary] [-ProgressAction <ActionPreference>]
- [<CommonParameters>]
+ [-NetworkController <String>] [-Credential <PSCredential>] [-Primary] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -122,21 +121,6 @@ Aliases:
 Required: False
 Position: Named
 Default value: False
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
-### -ProgressAction
-{{ Fill ProgressAction Description }}
-
-```yaml
-Type: ActionPreference
-Parameter Sets: (All)
-Aliases: proga
-
-Required: False
-Position: Named
-Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
 ```

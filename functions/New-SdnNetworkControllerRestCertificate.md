@@ -7,8 +7,8 @@ Generate new Self-Signed Certificate to be used by Network Controller.
 
 ```
 New-SdnNetworkControllerRestCertificate [-RestName] <String> [[-NotAfter] <DateTime>]
- [-CertPassword] <SecureString> [[-Path] <String>] [[-FabricDetails] <Object>] [[-Credential] <PSCredential>]
- [-ProgressAction <ActionPreference>] [<CommonParameters>]
+ [-CertPassword] <SecureString> [[-Path] <String>] [[-FabricDetails] <SdnFabricInfrastructure>]
+ [[-Credential] <PSCredential>] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -91,7 +91,7 @@ Accept wildcard characters: False
 {{ Fill FabricDetails Description }}
 
 ```yaml
-Type: Object
+Type: SdnFabricInfrastructure
 Parameter Sets: (All)
 Aliases:
 
@@ -113,21 +113,6 @@ Aliases:
 Required: False
 Position: 6
 Default value: [System.Management.Automation.PSCredential]::Empty
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
-### -ProgressAction
-{{ Fill ProgressAction Description }}
-
-```yaml
-Type: ActionPreference
-Parameter Sets: (All)
-Aliases: proga
-
-Required: False
-Position: Named
-Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
 ```

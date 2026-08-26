@@ -6,7 +6,7 @@ Gets details related to the stateless VIPs.
 ## SYNTAX
 
 ```
-Get-SdnMuxStatelessVip [[-VirtualIP] <String>] [-ProgressAction <ActionPreference>] [<CommonParameters>]
+Get-SdnMuxStatelessVip [[-VirtualIP] <String>] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -37,21 +37,6 @@ Aliases:
 
 Required: False
 Position: 1
-Default value: None
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
-### -ProgressAction
-{{ Fill ProgressAction Description }}
-
-```yaml
-Type: ActionPreference
-Parameter Sets: (All)
-Aliases: proga
-
-Required: False
-Position: Named
 Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False

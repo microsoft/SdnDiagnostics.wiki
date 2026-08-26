@@ -8,13 +8,13 @@ Gets the outbound public IP address that is used by a network interface.
 ### RestCredential (Default)
 ```
 Get-SdnNetworkInterfaceOutboundPublicIPAddress -NcUri <Uri> -ResourceId <String>
- [-NcRestCredential <PSCredential>] [-ProgressAction <ActionPreference>] [<CommonParameters>]
+ [-NcRestCredential <PSCredential>] [<CommonParameters>]
 ```
 
 ### RestCertificate
 ```
 Get-SdnNetworkInterfaceOutboundPublicIPAddress -NcUri <Uri> -ResourceId <String>
- -NcRestCertificate <X509Certificate> [-ProgressAction <ActionPreference>] [<CommonParameters>]
+ -NcRestCertificate <X509Certificate> [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -90,21 +90,6 @@ Parameter Sets: RestCertificate
 Aliases:
 
 Required: True
-Position: Named
-Default value: None
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
-### -ProgressAction
-{{ Fill ProgressAction Description }}
-
-```yaml
-Type: ActionPreference
-Parameter Sets: (All)
-Aliases: proga
-
-Required: False
 Position: Named
 Default value: None
 Accept pipeline input: False

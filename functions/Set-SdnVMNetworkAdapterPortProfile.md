@@ -8,14 +8,13 @@ Configures the port profile applied to the virtual machine network interfaces.
 ### Local (Default)
 ```
 Set-SdnVMNetworkAdapterPortProfile -VMName <String> -MacAddress <String> [-ProfileId <Guid>]
- [-ProfileData <Int32>] [-HostVmNic] [-ProgressAction <ActionPreference>] [<CommonParameters>]
+ [-ProfileData <Int32>] [-HostVmNic] [<CommonParameters>]
 ```
 
 ### Remote
 ```
 Set-SdnVMNetworkAdapterPortProfile -VMName <String> -MacAddress <String> [-ProfileId <Guid>]
- [-ProfileData <Int32>] [-HostVmNic] [-HyperVHost <String>] [-Credential <PSCredential>]
- [-ProgressAction <ActionPreference>] [<CommonParameters>]
+ [-ProfileData <Int32>] [-HostVmNic] [-HyperVHost <String>] [-Credential <PSCredential>] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -67,7 +66,7 @@ Accept wildcard characters: False
 
 ### -ProfileId
 The InstanceID of the Network Interface taken from Network Controller.
-If ommited, defaults to an empty GUID to enable network connectivity for non-NC managed VMs.
+If omitted, defaults to an empty GUID to enable network connectivity for non-NC managed VMs.
 
 ```yaml
 Type: Guid
@@ -83,7 +82,7 @@ Accept wildcard characters: False
 
 ### -ProfileData
 1 = VfpEnabled, 2 = VfpDisabled, 6 = VfpEnabledDHCP.
-If ommited, defaults to 1.
+If omitted, defaults to 1.
 
 ```yaml
 Type: Int32
@@ -99,7 +98,7 @@ Accept wildcard characters: False
 
 ### -HostVmNic
 Indicates if NIC is a host NIC.
-If ommited, defaults to false.
+If omitted, defaults to false.
 
 ```yaml
 Type: SwitchParameter
@@ -140,21 +139,6 @@ Aliases:
 Required: False
 Position: Named
 Default value: [System.Management.Automation.PSCredential]::Empty
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
-### -ProgressAction
-{{ Fill ProgressAction Description }}
-
-```yaml
-Type: ActionPreference
-Parameter Sets: (All)
-Aliases: proga
-
-Required: False
-Position: Named
-Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
 ```

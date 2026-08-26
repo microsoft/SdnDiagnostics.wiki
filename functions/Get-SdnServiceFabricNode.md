@@ -7,20 +7,19 @@ Gets information for all nodes in a Service Fabric cluster for Network Controlle
 
 ### Default (Default)
 ```
-Get-SdnServiceFabricNode [-NetworkController <String>] [-Credential <PSCredential>]
- [-ProgressAction <ActionPreference>] [<CommonParameters>]
+Get-SdnServiceFabricNode [-NetworkController <String>] [-Credential <PSCredential>] [<CommonParameters>]
 ```
 
 ### NodeName
 ```
 Get-SdnServiceFabricNode [-NetworkController <String>] [-Credential <PSCredential>] -NodeName <String>
- [-ProgressAction <ActionPreference>] [<CommonParameters>]
+ [<CommonParameters>]
 ```
 
 ### Disabled
 ```
 Get-SdnServiceFabricNode [-NetworkController <String>] [-Credential <PSCredential>] [-Disabled]
- [-ProgressAction <ActionPreference>] [<CommonParameters>]
+ [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -104,21 +103,6 @@ Aliases:
 Required: True
 Position: Named
 Default value: False
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
-### -ProgressAction
-{{ Fill ProgressAction Description }}
-
-```yaml
-Type: ActionPreference
-Parameter Sets: (All)
-Aliases: proga
-
-Required: False
-Position: Named
-Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
 ```

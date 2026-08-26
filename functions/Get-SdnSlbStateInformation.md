@@ -8,15 +8,13 @@ Generates an aggregated report of Virtual IPs (VIPs) in the environment and thei
 ### RestCredential (Default)
 ```
 Get-SdnSlbStateInformation -NcUri <Uri> [-VirtualIPAddress <IPAddress>] [-NcRestCredential <PSCredential>]
- [-ExecutionTimeOut <Int32>] [-PollingInterval <Int32>] [-ProgressAction <ActionPreference>]
- [<CommonParameters>]
+ [-ExecutionTimeOut <Int32>] [-PollingInterval <Int32>] [<CommonParameters>]
 ```
 
 ### RestCertificate
 ```
 Get-SdnSlbStateInformation -NcUri <Uri> [-VirtualIPAddress <IPAddress>] -NcRestCertificate <X509Certificate>
- [-ExecutionTimeOut <Int32>] [-PollingInterval <Int32>] [-ProgressAction <ActionPreference>]
- [<CommonParameters>]
+ [-ExecutionTimeOut <Int32>] [-PollingInterval <Int32>] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -136,21 +134,6 @@ Aliases:
 Required: False
 Position: Named
 Default value: 5
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
-### -ProgressAction
-{{ Fill ProgressAction Description }}
-
-```yaml
-Type: ActionPreference
-Parameter Sets: (All)
-Aliases: proga
-
-Required: False
-Position: Named
-Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
 ```

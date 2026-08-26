@@ -7,14 +7,12 @@ Configures NT AUTHORITY/NETWORK SERVICE to have appropriate permissions to the p
 
 ### Thumbprint
 ```
-Set-SdnCertificateAcl -Path <String> -Thumbprint <String> [-ProgressAction <ActionPreference>]
- [<CommonParameters>]
+Set-SdnCertificateAcl -Path <String> -Thumbprint <String> [<CommonParameters>]
 ```
 
 ### Subject
 ```
-Set-SdnCertificateAcl -Path <String> -Subject <String> [-ProgressAction <ActionPreference>]
- [<CommonParameters>]
+Set-SdnCertificateAcl -Path <String> -Subject <String> [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -68,21 +66,6 @@ Parameter Sets: Thumbprint
 Aliases:
 
 Required: True
-Position: Named
-Default value: None
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
-### -ProgressAction
-{{ Fill ProgressAction Description }}
-
-```yaml
-Type: ActionPreference
-Parameter Sets: (All)
-Aliases: proga
-
-Required: False
 Position: Named
 Default value: None
 Accept pipeline input: False

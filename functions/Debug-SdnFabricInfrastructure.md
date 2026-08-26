@@ -8,7 +8,7 @@ Executes a series of fabric validation tests to validate the state and health of
 ### Role (Default)
 ```
 Debug-SdnFabricInfrastructure [-NetworkController <String>] [-Role <String[]>] [-Credential <PSCredential>]
- [-NcRestCredential <PSCredential>] [-NcRestCertificate <X509Certificate>] [-ProgressAction <ActionPreference>]
+ [-NcRestCredential <PSCredential>] [-NcRestCertificate <X509Certificate>] [-SkipSummaryDisplay]
  [<CommonParameters>]
 ```
 
@@ -16,7 +16,7 @@ Debug-SdnFabricInfrastructure [-NetworkController <String>] [-Role <String[]>] [
 ```
 Debug-SdnFabricInfrastructure [-NetworkController <String>] -ComputerName <String[]>
  [-Credential <PSCredential>] [-NcRestCredential <PSCredential>] [-NcRestCertificate <X509Certificate>]
- [-ProgressAction <ActionPreference>] [<CommonParameters>]
+ [-SkipSummaryDisplay] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -131,17 +131,17 @@ Accept pipeline input: False
 Accept wildcard characters: False
 ```
 
-### -ProgressAction
-{{ Fill ProgressAction Description }}
+### -SkipSummaryDisplay
+Switch parameter to skip displaying the summary of results to the console.
 
 ```yaml
-Type: ActionPreference
+Type: SwitchParameter
 Parameter Sets: (All)
-Aliases: proga
+Aliases:
 
 Required: False
 Position: Named
-Default value: None
+Default value: False
 Accept pipeline input: False
 Accept wildcard characters: False
 ```

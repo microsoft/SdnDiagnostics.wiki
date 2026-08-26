@@ -6,8 +6,7 @@ Enumerates the VFP layers, groups and rules contained within Virtual Filtering P
 ## SYNTAX
 
 ```
-Show-SdnVfpPortConfig -PortName <Guid> [-Type <String>] [-Direction <String>]
- [-ProgressAction <ActionPreference>] [<CommonParameters>]
+Show-SdnVfpPortConfig -PortName <Guid> [-Type <String>] [-Direction <String>] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -70,21 +69,6 @@ Specify the direction
 Type: String
 Parameter Sets: (All)
 Aliases:
-
-Required: False
-Position: Named
-Default value: None
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
-### -ProgressAction
-{{ Fill ProgressAction Description }}
-
-```yaml
-Type: ActionPreference
-Parameter Sets: (All)
-Aliases: proga
 
 Required: False
 Position: Named

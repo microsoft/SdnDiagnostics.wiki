@@ -8,19 +8,19 @@ Gets a list of Service Fabric services from Network Controller.
 ### Default (Default)
 ```
 Get-SdnServiceFabricService [-ApplicationName <String>] [-NetworkController <String>]
- [-Credential <PSCredential>] [-ProgressAction <ActionPreference>] [<CommonParameters>]
+ [-Credential <PSCredential>] [<CommonParameters>]
 ```
 
 ### NamedServiceTypeName
 ```
 Get-SdnServiceFabricService [-ApplicationName <String>] -ServiceTypeName <String> [-NetworkController <String>]
- [-Credential <PSCredential>] [-ProgressAction <ActionPreference>] [<CommonParameters>]
+ [-Credential <PSCredential>] [<CommonParameters>]
 ```
 
 ### NamedService
 ```
 Get-SdnServiceFabricService [-ApplicationName <String>] -ServiceName <String> [-NetworkController <String>]
- [-Credential <PSCredential>] [-ProgressAction <ActionPreference>] [<CommonParameters>]
+ [-Credential <PSCredential>] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -112,21 +112,6 @@ Aliases:
 Required: False
 Position: Named
 Default value: [System.Management.Automation.PSCredential]::Empty
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
-### -ProgressAction
-{{ Fill ProgressAction Description }}
-
-```yaml
-Type: ActionPreference
-Parameter Sets: (All)
-Aliases: proga
-
-Required: False
-Position: Named
-Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
 ```

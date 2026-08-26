@@ -6,7 +6,7 @@
 
 ```
 Get-SdnLogFile [-OutputDirectory] <FileInfo> [[-FromDate] <DateTime>] [[-ToDate] <DateTime>]
- [[-ConvertETW] <Boolean>] [-ProgressAction <ActionPreference>] [<CommonParameters>]
+ [[-ConvertETW] <Boolean>] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -82,21 +82,6 @@ Aliases:
 Required: False
 Position: 4
 Default value: True
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
-### -ProgressAction
-{{ Fill ProgressAction Description }}
-
-```yaml
-Type: ActionPreference
-Parameter Sets: (All)
-Aliases: proga
-
-Required: False
-Position: Named
-Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
 ```

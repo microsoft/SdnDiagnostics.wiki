@@ -7,24 +7,23 @@ Performs a certificate rotation operation for the Load Balancer Muxes.
 
 ### GenerateCertificate (Default)
 ```
-Start-SdnMuxCertificateRotation -NetworkController <String> -Credential <PSCredential>
+Start-SdnMuxCertificateRotation -NetworkController <String> [-ResourceRef <String>] -Credential <PSCredential>
  [-NcRestCredential <PSCredential>] [-NcRestCertificate <X509Certificate>] [-GenerateCertificate]
- -CertPassword <SecureString> [-NotAfter <DateTime>] [-Force] [-ProgressAction <ActionPreference>]
- [<CommonParameters>]
+ -CertPassword <SecureString> [-NotAfter <DateTime>] [-Force] [<CommonParameters>]
 ```
 
 ### CertConfig
 ```
-Start-SdnMuxCertificateRotation -NetworkController <String> -Credential <PSCredential>
+Start-SdnMuxCertificateRotation -NetworkController <String> [-ResourceRef <String>] -Credential <PSCredential>
  [-NcRestCredential <PSCredential>] [-NcRestCertificate <X509Certificate>] -CertRotateConfig <Hashtable>
- [-Force] [-ProgressAction <ActionPreference>] [<CommonParameters>]
+ [-Force] [<CommonParameters>]
 ```
 
 ### Pfx
 ```
-Start-SdnMuxCertificateRotation -NetworkController <String> -Credential <PSCredential>
+Start-SdnMuxCertificateRotation -NetworkController <String> [-ResourceRef <String>] -Credential <PSCredential>
  [-NcRestCredential <PSCredential>] [-NcRestCertificate <X509Certificate>] -CertPath <String>
- -CertPassword <SecureString> [-Force] [-ProgressAction <ActionPreference>] [<CommonParameters>]
+ -CertPassword <SecureString> [-Force] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -50,6 +49,22 @@ Parameter Sets: (All)
 Aliases:
 
 Required: True
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -ResourceRef
+The resource reference of the Load Balancer Mux node to perform the certificate rotation on, in format of "/loadBalancerMuxes/{name}".
+If omitted, the cmdlet will attempt to rotate certificates on all Load Balancer Mux nodes within the fabric.
+
+```yaml
+Type: String
+Parameter Sets: (All)
+Aliases:
+
+Required: False
 Position: Named
 Default value: None
 Accept pipeline input: False
@@ -151,7 +166,7 @@ Accept wildcard characters: False
 
 ### -NotAfter
 Expiration date when using -GenerateCertificate.
-If ommited, defaults to 3 years.
+If omitted, defaults to 3 years.
 
 ```yaml
 Type: DateTime
@@ -191,21 +206,6 @@ Aliases:
 Required: False
 Position: Named
 Default value: False
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
-### -ProgressAction
-{{ Fill ProgressAction Description }}
-
-```yaml
-Type: ActionPreference
-Parameter Sets: (All)
-Aliases: proga
-
-Required: False
-Position: Named
-Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
 ```

@@ -9,21 +9,20 @@ Performs a controller certificate rotate operation for Network Controller Northb
 ```
 Start-SdnCertificateRotation -Credential <PSCredential> [-NcRestCertificate <X509Certificate>]
  [-NcRestCredential <PSCredential>] [-GenerateCertificate] -CertPassword <SecureString> [-NotAfter <DateTime>]
- [-Force] [-ProgressAction <ActionPreference>] [<CommonParameters>]
+ [-Force] [<CommonParameters>]
 ```
 
 ### CertConfig
 ```
 Start-SdnCertificateRotation -Credential <PSCredential> [-NcRestCertificate <X509Certificate>]
- [-NcRestCredential <PSCredential>] -CertRotateConfig <Hashtable> [-Force] [-ProgressAction <ActionPreference>]
- [<CommonParameters>]
+ [-NcRestCredential <PSCredential>] -CertRotateConfig <Hashtable> [-Force] [<CommonParameters>]
 ```
 
 ### Pfx
 ```
 Start-SdnCertificateRotation -Credential <PSCredential> [-NcRestCertificate <X509Certificate>]
  [-NcRestCredential <PSCredential>] -CertPath <String> -CertPassword <SecureString> [-Force]
- [-ProgressAction <ActionPreference>] [<CommonParameters>]
+ [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -135,7 +134,7 @@ Accept wildcard characters: False
 
 ### -NotAfter
 Expiration date when using -GenerateCertificate.
-If ommited, defaults to 3 years.
+If omitted, defaults to 3 years.
 
 ```yaml
 Type: DateTime
@@ -175,21 +174,6 @@ Aliases:
 Required: False
 Position: Named
 Default value: False
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
-### -ProgressAction
-{{ Fill ProgressAction Description }}
-
-```yaml
-Type: ActionPreference
-Parameter Sets: (All)
-Aliases: proga
-
-Required: False
-Position: Named
-Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
 ```

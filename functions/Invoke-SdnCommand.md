@@ -7,7 +7,7 @@ Runs commands on local and remote computers.
 
 ```
 Invoke-SdnCommand [-ComputerName] <String[]> [-ScriptBlock] <ScriptBlock> [[-ArgumentList] <Object>]
- [[-Credential] <PSCredential>] [-ProgressAction <ActionPreference>] [<CommonParameters>]
+ [[-Credential] <PSCredential>] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -85,21 +85,6 @@ Aliases:
 Required: False
 Position: 4
 Default value: [System.Management.Automation.PSCredential]::Empty
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
-### -ProgressAction
-{{ Fill ProgressAction Description }}
-
-```yaml
-Type: ActionPreference
-Parameter Sets: (All)
-Aliases: proga
-
-Required: False
-Position: Named
-Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
 ```

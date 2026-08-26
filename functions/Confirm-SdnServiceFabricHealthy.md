@@ -7,7 +7,7 @@ Waits for the Service Fabric Cluster and Application to be healthy.
 
 ```
 Confirm-SdnServiceFabricHealthy [-NetworkController <String>] [-Credential <PSCredential>] [-Wait]
- [-ExecutionTimeout <Int32>] [-ProgressAction <ActionPreference>] [<CommonParameters>]
+ [-ExecutionTimeout <Int32>] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -82,21 +82,6 @@ Aliases:
 Required: False
 Position: Named
 Default value: 900
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
-### -ProgressAction
-{{ Fill ProgressAction Description }}
-
-```yaml
-Type: ActionPreference
-Parameter Sets: (All)
-Aliases: proga
-
-Required: False
-Position: Named
-Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
 ```

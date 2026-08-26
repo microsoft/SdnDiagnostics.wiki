@@ -7,19 +7,17 @@ Retrieves the port profile applied to the virtual machine network interfaces.
 
 ### VM
 ```
-Get-SdnVMNetworkAdapterPortProfile -VMName <String> [-Name <String>] [-ProgressAction <ActionPreference>]
- [<CommonParameters>]
+Get-SdnVMNetworkAdapterPortProfile -VMName <String> [-Name <String>] [<CommonParameters>]
 ```
 
 ### Management
 ```
-Get-SdnVMNetworkAdapterPortProfile [-Name <String>] [-ManagementOS] [-ProgressAction <ActionPreference>]
- [<CommonParameters>]
+Get-SdnVMNetworkAdapterPortProfile [-Name <String>] [-ManagementOS] [<CommonParameters>]
 ```
 
 ### All
 ```
-Get-SdnVMNetworkAdapterPortProfile [-All] [-ProgressAction <ActionPreference>] [<CommonParameters>]
+Get-SdnVMNetworkAdapterPortProfile [-All] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -96,21 +94,6 @@ Aliases:
 Required: True
 Position: Named
 Default value: False
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
-### -ProgressAction
-{{ Fill ProgressAction Description }}
-
-```yaml
-Type: ActionPreference
-Parameter Sets: (All)
-Aliases: proga
-
-Required: False
-Position: Named
-Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
 ```

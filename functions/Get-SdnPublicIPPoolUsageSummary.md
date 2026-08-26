@@ -7,14 +7,12 @@ Returns back the IP addresses associated with the public logical subnet IP pools
 
 ### RestCredential (Default)
 ```
-Get-SdnPublicIPPoolUsageSummary -NcUri <Uri> [-NcRestCredential <PSCredential>]
- [-ProgressAction <ActionPreference>] [<CommonParameters>]
+Get-SdnPublicIPPoolUsageSummary -NcUri <Uri> [-NcRestCredential <PSCredential>] [<CommonParameters>]
 ```
 
 ### RestCertificate
 ```
-Get-SdnPublicIPPoolUsageSummary -NcUri <Uri> -NcRestCertificate <X509Certificate>
- [-ProgressAction <ActionPreference>] [<CommonParameters>]
+Get-SdnPublicIPPoolUsageSummary -NcUri <Uri> -NcRestCertificate <X509Certificate> [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -73,21 +71,6 @@ Parameter Sets: RestCertificate
 Aliases:
 
 Required: True
-Position: Named
-Default value: None
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
-### -ProgressAction
-{{ Fill ProgressAction Description }}
-
-```yaml
-Type: ActionPreference
-Parameter Sets: (All)
-Aliases: proga
-
-Required: False
 Position: Named
 Default value: None
 Accept pipeline input: False

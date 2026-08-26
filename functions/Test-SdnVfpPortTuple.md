@@ -7,8 +7,7 @@ Simulates the processing of a packet by the Virtual Filtering Platform (VFP) for
 
 ```
 Test-SdnVfpPortTuple [-PortName] <String> [-Direction] <String> [-SourceIP] <IPAddress> [-SourcePort] <Int32>
- [-DestinationIP] <IPAddress> [-DestinationPort] <Int32> [[-Protocol] <String>]
- [-ProgressAction <ActionPreference>] [<CommonParameters>]
+ [-DestinationIP] <IPAddress> [-DestinationPort] <Int32> [[-Protocol] <String>] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -129,21 +128,6 @@ Aliases:
 Required: False
 Position: 7
 Default value: TCP
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
-### -ProgressAction
-{{ Fill ProgressAction Description }}
-
-```yaml
-Type: ActionPreference
-Parameter Sets: (All)
-Aliases: proga
-
-Required: False
-Position: Named
-Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
 ```

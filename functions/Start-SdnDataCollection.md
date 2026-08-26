@@ -10,7 +10,7 @@ Automated data collection script to pull the current configuration state in conj
 Start-SdnDataCollection [-NetworkController <String>] [-NcUri <Uri>] -Role <String[]>
  [-OutputDirectory <FileInfo>] [-IncludeNetView] [-IncludeLogs] [-FromDate <DateTime>] [-ToDate <DateTime>]
  [-Credential <PSCredential>] [-NcRestCertificate <X509Certificate>] [-NcRestCredential <PSCredential>]
- [-Limit <Int32>] [-ConvertETW <Boolean>] [-ProgressAction <ActionPreference>] [<CommonParameters>]
+ [-Limit <Int32>] [-ConvertETW <Boolean>] [<CommonParameters>]
 ```
 
 ### Computer
@@ -18,7 +18,7 @@ Start-SdnDataCollection [-NetworkController <String>] [-NcUri <Uri>] -Role <Stri
 Start-SdnDataCollection [-NetworkController <String>] [-NcUri <Uri>] -ComputerName <String[]>
  [-OutputDirectory <FileInfo>] [-IncludeNetView] [-IncludeLogs] [-FromDate <DateTime>] [-ToDate <DateTime>]
  [-Credential <PSCredential>] [-NcRestCertificate <X509Certificate>] [-NcRestCredential <PSCredential>]
- [-ConvertETW <Boolean>] [-ProgressAction <ActionPreference>] [<CommonParameters>]
+ [-ConvertETW <Boolean>] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -264,21 +264,6 @@ Aliases:
 Required: False
 Position: Named
 Default value: True
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
-### -ProgressAction
-{{ Fill ProgressAction Description }}
-
-```yaml
-Type: ActionPreference
-Parameter Sets: (All)
-Aliases: proga
-
-Required: False
-Position: Named
-Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
 ```

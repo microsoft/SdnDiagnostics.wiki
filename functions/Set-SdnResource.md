@@ -9,15 +9,14 @@ Invokes a web request to SDN API for the requested resource.
 ```
 Set-SdnResource -NcUri <Uri> -Resource <SdnApiResource> -ResourceId <String> [-OperationType <String>]
  [-Object <Object>] [-ApiVersion <String>] [-NcRestCredential <PSCredential>]
- [-NcRestCertificate <X509Certificate>] [-ProgressAction <ActionPreference>] [-WhatIf] [-Confirm]
- [<CommonParameters>]
+ [-NcRestCertificate <X509Certificate>] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ### ResourceRef
 ```
 Set-SdnResource -NcUri <Uri> -ResourceRef <String> [-OperationType <String>] [-Object <Object>]
- [-ApiVersion <String>] [-NcRestCredential <PSCredential>] [-NcRestCertificate <X509Certificate>]
- [-ProgressAction <ActionPreference>] [-WhatIf] [-Confirm] [<CommonParameters>]
+ [-ApiVersion <String>] [-NcRestCredential <PSCredential>] [-NcRestCertificate <X509Certificate>] [-WhatIf]
+ [-Confirm] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -204,21 +203,6 @@ Prompts you for confirmation before running the cmdlet.
 Type: SwitchParameter
 Parameter Sets: (All)
 Aliases: cf
-
-Required: False
-Position: Named
-Default value: None
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
-### -ProgressAction
-{{ Fill ProgressAction Description }}
-
-```yaml
-Type: ActionPreference
-Parameter Sets: (All)
-Aliases: proga
 
 Required: False
 Position: Named

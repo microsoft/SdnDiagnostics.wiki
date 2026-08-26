@@ -7,7 +7,7 @@ Disables a Service Fabric node on Network Controller.
 
 ```
 Disable-SdnServiceFabricNode [[-NetworkController] <String>] [-NodeName] <String>
- [[-Credential] <PSCredential>] [-ProgressAction <ActionPreference>] [<CommonParameters>]
+ [[-Credential] <PSCredential>] [-Force] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -70,17 +70,17 @@ Accept pipeline input: False
 Accept wildcard characters: False
 ```
 
-### -ProgressAction
-{{ Fill ProgressAction Description }}
+### -Force
+Specifies that the cmdlet should override any restrictions that would prevent the action from completing.
 
 ```yaml
-Type: ActionPreference
+Type: SwitchParameter
 Parameter Sets: (All)
-Aliases: proga
+Aliases:
 
 Required: False
 Position: Named
-Default value: None
+Default value: False
 Accept pipeline input: False
 Accept wildcard characters: False
 ```

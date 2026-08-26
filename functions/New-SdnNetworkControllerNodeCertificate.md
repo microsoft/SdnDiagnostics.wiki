@@ -7,8 +7,8 @@ Generate new Self-Signed Certificate to be used by Network Controller node.
 
 ```
 New-SdnNetworkControllerNodeCertificate [[-NotAfter] <DateTime>] [-CertPassword] <SecureString>
- [[-Path] <String>] [[-FabricDetails] <Object>] [[-Credential] <PSCredential>]
- [-ProgressAction <ActionPreference>] [<CommonParameters>]
+ [[-Path] <String>] [[-FabricDetails] <SdnFabricInfrastructure>] [[-Credential] <PSCredential>]
+ [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -56,7 +56,7 @@ Accept wildcard characters: False
 ```
 
 ### -Path
-{{ Fill Path Description }}
+Specifies the directory path to save the exported certificate file.
 
 ```yaml
 Type: String
@@ -71,10 +71,10 @@ Accept wildcard characters: False
 ```
 
 ### -FabricDetails
-{{ Fill FabricDetails Description }}
+The EnvironmentInfo derived from Get-SdnInfrastructureInfo.
 
 ```yaml
-Type: Object
+Type: SdnFabricInfrastructure
 Parameter Sets: (All)
 Aliases:
 
@@ -86,7 +86,8 @@ Accept wildcard characters: False
 ```
 
 ### -Credential
-{{ Fill Credential Description }}
+Specifies a user account that has permission to perform this action.
+The default is the current user
 
 ```yaml
 Type: PSCredential
@@ -96,21 +97,6 @@ Aliases:
 Required: False
 Position: 5
 Default value: [System.Management.Automation.PSCredential]::Empty
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
-### -ProgressAction
-{{ Fill ProgressAction Description }}
-
-```yaml
-Type: ActionPreference
-Parameter Sets: (All)
-Aliases: proga
-
-Required: False
-Position: Named
-Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
 ```

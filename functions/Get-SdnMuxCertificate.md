@@ -6,11 +6,12 @@ Returns the certificate used by the SDN Load Balancer Mux.
 ## SYNTAX
 
 ```
-Get-SdnMuxCertificate [-ProgressAction <ActionPreference>] [<CommonParameters>]
+Get-SdnMuxCertificate [-NetworkControllerOid] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
-{{ Fill in the Description }}
+Retrieves the certificate from the local machine's certificate store that is used by the SDN Load Balancer Mux.
+It reads the certificate's common name (CN) from the registry and searches for the corresponding certificate in the 'Cert:\LocalMachine\My' store.
 
 ## EXAMPLES
 
@@ -23,17 +24,17 @@ PS C:\> {{ Add example code here }}
 
 ## PARAMETERS
 
-### -ProgressAction
-{{ Fill ProgressAction Description }}
+### -NetworkControllerOid
+Switch to indicate if the certificate being retrieved uses the Network Controller OID.
 
 ```yaml
-Type: ActionPreference
+Type: SwitchParameter
 Parameter Sets: (All)
-Aliases: proga
+Aliases:
 
 Required: False
 Position: Named
-Default value: None
+Default value: False
 Accept pipeline input: False
 Accept wildcard characters: False
 ```

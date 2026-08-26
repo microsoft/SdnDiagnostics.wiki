@@ -8,21 +8,20 @@ Invokes a web request to SDN API for the requested resource.
 ### ResourceRef
 ```
 Get-SdnResource -NcUri <Uri> -ResourceRef <String> [-ConvertToJson] [-ApiVersion <String>]
- [-NcRestCredential <PSCredential>] [-NcRestCertificate <X509Certificate>] [-ProgressAction <ActionPreference>]
- [<CommonParameters>]
+ [-NcRestCredential <PSCredential>] [-NcRestCertificate <X509Certificate>] [<CommonParameters>]
 ```
 
 ### Resource
 ```
 Get-SdnResource -NcUri <Uri> -Resource <SdnApiResource> [-ResourceId <String>] [-ConvertToJson]
  [-ApiVersion <String>] [-NcRestCredential <PSCredential>] [-NcRestCertificate <X509Certificate>]
- [-ProgressAction <ActionPreference>] [<CommonParameters>]
+ [<CommonParameters>]
 ```
 
 ### InstanceID
 ```
 Get-SdnResource -NcUri <Uri> -InstanceId <String> [-ConvertToJson] [-NcRestCredential <PSCredential>]
- [-NcRestCertificate <X509Certificate>] [-ProgressAction <ActionPreference>] [<CommonParameters>]
+ [-NcRestCertificate <X509Certificate>] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -182,21 +181,6 @@ Enter a variable that contains a certificate or a command or expression that get
 Type: X509Certificate
 Parameter Sets: (All)
 Aliases:
-
-Required: False
-Position: Named
-Default value: None
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
-### -ProgressAction
-{{ Fill ProgressAction Description }}
-
-```yaml
-Type: ActionPreference
-Parameter Sets: (All)
-Aliases: proga
 
 Required: False
 Position: Named

@@ -7,8 +7,7 @@ Retrieves the virtual machine network adapters that are allocated on a hyper-v h
 
 ```
 Get-SdnVMNetworkAdapter [-All] [[-VMName] <String>] [[-Name] <String>] [[-MacAddress] <String>] [-ManagementOS]
- [[-SwitchName] <String>] [[-ComputerName] <String[]>] [[-Credential] <PSCredential>]
- [-ProgressAction <ActionPreference>] [<CommonParameters>]
+ [[-SwitchName] <String>] [[-ComputerName] <String[]>] [[-Credential] <PSCredential>] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -149,21 +148,6 @@ Aliases:
 Required: False
 Position: 6
 Default value: [System.Management.Automation.PSCredential]::Empty
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
-### -ProgressAction
-{{ Fill ProgressAction Description }}
-
-```yaml
-Type: ActionPreference
-Parameter Sets: (All)
-Aliases: proga
-
-Required: False
-Position: Named
-Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
 ```

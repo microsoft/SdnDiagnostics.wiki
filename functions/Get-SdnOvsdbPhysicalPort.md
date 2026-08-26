@@ -7,32 +7,31 @@ Gets the physical port table results from OVSDB MS_VTEP database.
 
 ### Default (Default)
 ```
-Get-SdnOvsdbPhysicalPort [-ComputerName <String[]>] [-Credential <PSCredential>]
- [-ProgressAction <ActionPreference>] [<CommonParameters>]
+Get-SdnOvsdbPhysicalPort [-ComputerName <String[]>] [-Credential <PSCredential>] [<CommonParameters>]
 ```
 
 ### PortName
 ```
 Get-SdnOvsdbPhysicalPort [-PortName <Guid>] [-ComputerName <String[]>] [-Credential <PSCredential>]
- [-ProgressAction <ActionPreference>] [<CommonParameters>]
+ [<CommonParameters>]
 ```
 
 ### Name
 ```
 Get-SdnOvsdbPhysicalPort [-Name <Guid>] [-ComputerName <String[]>] [-Credential <PSCredential>]
- [-ProgressAction <ActionPreference>] [<CommonParameters>]
+ [<CommonParameters>]
 ```
 
 ### VMName
 ```
 Get-SdnOvsdbPhysicalPort [-VMName <String>] [-ComputerName <String[]>] [-Credential <PSCredential>]
- [-ProgressAction <ActionPreference>] [<CommonParameters>]
+ [<CommonParameters>]
 ```
 
 ### MacAddress
 ```
 Get-SdnOvsdbPhysicalPort [-MacAddress <String>] [-ComputerName <String[]>] [-Credential <PSCredential>]
- [-ProgressAction <ActionPreference>] [<CommonParameters>]
+ [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -140,21 +139,6 @@ Aliases:
 Required: False
 Position: Named
 Default value: [System.Management.Automation.PSCredential]::Empty
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
-### -ProgressAction
-{{ Fill ProgressAction Description }}
-
-```yaml
-Type: ActionPreference
-Parameter Sets: (All)
-Aliases: proga
-
-Required: False
-Position: Named
-Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
 ```

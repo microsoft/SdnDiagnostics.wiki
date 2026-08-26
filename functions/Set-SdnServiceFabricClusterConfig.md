@@ -7,7 +7,7 @@ Gets Service Fabric Cluster Config Properties.
 
 ```
 Set-SdnServiceFabricClusterConfig [[-NetworkController] <String>] [-Uri] <String> [-Name] <String>
- [-Value] <Object> [[-Credential] <PSCredential>] [-ProgressAction <ActionPreference>] [<CommonParameters>]
+ [-Value] <Object> [[-Credential] <PSCredential>] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -96,21 +96,6 @@ Aliases:
 Required: False
 Position: 5
 Default value: [System.Management.Automation.PSCredential]::Empty
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
-### -ProgressAction
-{{ Fill ProgressAction Description }}
-
-```yaml
-Type: ActionPreference
-Parameter Sets: (All)
-Aliases: proga
-
-Required: False
-Position: Named
-Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
 ```

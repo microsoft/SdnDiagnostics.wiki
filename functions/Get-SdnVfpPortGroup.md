@@ -8,14 +8,13 @@ Enumerates the groups contained within the specific Virtual Filtering Platform (
 ### Default (Default)
 ```
 Get-SdnVfpPortGroup -PortName <Guid> -Layer <String> [-Direction <String>] [-Type <String>]
- [-ComputerName <String>] [-Credential <PSCredential>] [-ProgressAction <ActionPreference>]
- [<CommonParameters>]
+ [-ComputerName <String>] [-Credential <PSCredential>] [<CommonParameters>]
 ```
 
 ### Name
 ```
 Get-SdnVfpPortGroup -PortName <Guid> -Layer <String> [-Name <String>] [-ComputerName <String>]
- [-Credential <PSCredential>] [-ProgressAction <ActionPreference>] [<CommonParameters>]
+ [-Credential <PSCredential>] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -160,21 +159,6 @@ Aliases:
 Required: False
 Position: Named
 Default value: [System.Management.Automation.PSCredential]::Empty
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
-### -ProgressAction
-{{ Fill ProgressAction Description }}
-
-```yaml
-Type: ActionPreference
-Parameter Sets: (All)
-Aliases: proga
-
-Required: False
-Position: Named
-Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
 ```

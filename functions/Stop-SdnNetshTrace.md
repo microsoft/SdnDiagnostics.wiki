@@ -7,13 +7,12 @@ Disables netsh tracing.
 
 ### Local (Default)
 ```
-Stop-SdnNetshTrace [-ProgressAction <ActionPreference>] [<CommonParameters>]
+Stop-SdnNetshTrace [<CommonParameters>]
 ```
 
 ### Remote
 ```
-Stop-SdnNetshTrace [-ComputerName <String[]>] [-Credential <PSCredential>] [-ProgressAction <ActionPreference>]
- [<CommonParameters>]
+Stop-SdnNetshTrace [-ComputerName <String[]>] [-Credential <PSCredential>] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -59,21 +58,6 @@ Aliases:
 Required: False
 Position: Named
 Default value: [System.Management.Automation.PSCredential]::Empty
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
-### -ProgressAction
-{{ Fill ProgressAction Description }}
-
-```yaml
-Type: ActionPreference
-Parameter Sets: (All)
-Aliases: proga
-
-Required: False
-Position: Named
-Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
 ```

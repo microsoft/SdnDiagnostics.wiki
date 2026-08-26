@@ -6,11 +6,12 @@ Returns the certificate used by the SDN Host Agent.
 ## SYNTAX
 
 ```
-Get-SdnServerCertificate [-ProgressAction <ActionPreference>] [<CommonParameters>]
+Get-SdnServerCertificate [-NetworkControllerOid] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
-{{ Fill in the Description }}
+This cmdlet retrieves the certificate used by the SDN Host Agent from the local machine's personal certificate store.
+It reads the certificate's common name (CName) from the registry and searches for the corresponding certificate in the 'Cert:\LocalMachine\My' store.
 
 ## EXAMPLES
 
@@ -23,17 +24,17 @@ PS C:\> {{ Add example code here }}
 
 ## PARAMETERS
 
-### -ProgressAction
-{{ Fill ProgressAction Description }}
+### -NetworkControllerOid
+Switch indicating to include the Network Controller OID when searching for the certificate.
 
 ```yaml
-Type: ActionPreference
+Type: SwitchParameter
 Parameter Sets: (All)
-Aliases: proga
+Aliases:
 
 Required: False
 Position: Named
-Default value: None
+Default value: False
 Accept pipeline input: False
 Accept wildcard characters: False
 ```

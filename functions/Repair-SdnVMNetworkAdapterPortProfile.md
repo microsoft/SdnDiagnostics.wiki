@@ -8,11 +8,12 @@ Repairs the port profile applied to the virtual machine network interfaces.
 ```
 Repair-SdnVMNetworkAdapterPortProfile [-VMName] <String> [-MacAddress] <String> [-NcUri] <Uri>
  [[-NcRestCredential] <PSCredential>] [[-NcRestCertificate] <X509Certificate>] [-HyperVHost] <String>
- [[-Credential] <PSCredential>] [-ProgressAction <ActionPreference>] [<CommonParameters>]
+ [[-Credential] <PSCredential>] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
 This cmdlet repairs the port profile applied to the virtual machine network interfaces by retrieving the network interface from Network Controller and applying the port profile to the VM network adapter.
+Any VLAN configuration detected on the VM network adapter is also removed, as it conflicts with the isolation settings that VFP programs once the port profile has been applied.
 
 ## EXAMPLES
 
@@ -127,21 +128,6 @@ Aliases:
 Required: False
 Position: 7
 Default value: [System.Management.Automation.PSCredential]::Empty
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
-### -ProgressAction
-{{ Fill ProgressAction Description }}
-
-```yaml
-Type: ActionPreference
-Parameter Sets: (All)
-Aliases: proga
-
-Required: False
-Position: Named
-Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
 ```
